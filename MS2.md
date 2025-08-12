@@ -42,9 +42,14 @@ Finally, nowadays the most powerful way in which a place can make itself known i
 ### Questions for Problem 3: Brodelivery
 ### Questions for Problem 4: University marketplace/ bartering app
 #### Version implemented by Gabriela Zambrano
-| Step | Question | Purpose |
-|--|--|--|
-| **Introduction** | - What’s your name?<br>- How long have you been at the university?<br>- What are you studying? <br>| - Gather basic participant identification. <br> - Understand participant’s experience level and familiarity with the university environment. <br> -  Contextualize responses based on academic field. |
+|Step | Question | Purpose|
+|-- | -- | --|
+|**Introduction** | - What’s your name? <br>- How long have you been at the university? <br>- What are you studying? | - Gather basic participant identification.  <br>- Understand participant’s experience level and familiarity with the university environment.  <br>- Contextualize responses based on academic field.|
+|**Context & Habits** | - What kinds of academic materials do you usually buy during a semester? (e.g., books, lab tools, art supplies) <br> - How do you usually handle materials you no longer need after a course ends? | - Learn about typical material needs. <br> - Identify current disposal, resale, or reuse habits.|
+|**Challenges** | - Are there times you’ve decided not to get something because it was too expensive or hard to find? <br> - Have you ever tried to find a second-hand academic material from another student? | - Understand purchasing barriers and challenges. <br> - Learn about experience with peer-to-peer exchanges.
+|**Current Alternatives** | - What platforms, groups, or methods do you currently know that can be used to exchange or buy/sell materials? | - Identify existing solutions and awareness level.|
+|**Needs & Expectations** | - If there were a marketplace just for your university, what features would make you want to use it? <br> - Would you be open to exchanging items/services instead of paying money? Why or why not? <br> - Would you be open to the use of tokens instead of money in some cases? <br> - How important is trust and safety in these transactions? What would make you feel secure using such a platform? | - Gather feature preferences for a potential platform. Understand willingness to barter.<br> - Gauge openness to alternative payment systems. <br> - Identify trust and safety concerns.|
+|**Closing** | - Finally, if a new app for students to buy, sell, or trade materials launched tomorrow, what’s the first thing you would try to do with it? | - Understand immediate expectations and potential first actions.|
 
 ## 3. Interviews
 
