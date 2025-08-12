@@ -44,7 +44,7 @@ Finally, nowadays the most powerful way in which a place can make itself known i
 #### Version implemented by Gabriela Zambrano
 | Step | Question | Purpose |
 |--|--|--|
-| **Introduction (Salute, Warm-up & Demographics)** | - Thank you for taking the time to participate in this interview. To begin, could you please tell me your name?<br>- May I record this interview for research purposes?<br>- What academic program are you currently enrolled in?<br>- How long have you been studying at this university?<br>- What semester are you currently in?<br>- How old are you?<br>- Do you live near campus or commute from another location?<br>- What is your usual mode of transportation to campus? (walking, bicycle, public transportation, private vehicle, other) |  |
+| **Introduction ** | - What’s your name?<br>- How long have you been at the university?<br>- What are you studying? <br>| - Gather basic participant identification. <br> - Understand participant’s experience level and familiarity with the university environment. <br> -  Contextualize responses based on academic field. |
 
 ## 3. Interviews
 
