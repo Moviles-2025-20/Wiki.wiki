@@ -44,7 +44,7 @@ Finally, nowadays the most powerful way in which a place can make itself known i
 #### Version implemented by Gabriela Zambrano
 | Step | Question | Purpose |
 |--|--|--|
-| **Introduction ** | - What’s your name?<br>- How long have you been at the university?<br>- What are you studying? <br>| - Gather basic participant identification. <br> - Understand participant’s experience level and familiarity with the university environment. <br> -  Contextualize responses based on academic field. |
+| **Introduction** | - What’s your name?<br>- How long have you been at the university?<br>- What are you studying? <br>| - Gather basic participant identification. <br> - Understand participant’s experience level and familiarity with the university environment. <br> -  Contextualize responses based on academic field. |
 
 ## 3. Interviews
 
