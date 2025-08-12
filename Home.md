@@ -12,3 +12,8 @@
 | [Sprint 1]() | date |
 
 # Repositories
+* Link Swift:
+* Link Flutter:
+* Kanban Board:
+
+# Additional Information
