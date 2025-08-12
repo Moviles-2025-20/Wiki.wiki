@@ -38,22 +38,27 @@ Finally, nowadays the most powerful way in which a place can make itself known i
 | **Feedback and Improvement** | - What specific features would make this application more useful or appealing to you?<br>- To what extent do you think this tool could help you make better use of your free time at university?<br>- What would be your preferred way to access this application? (mobile app, web platform, integration with university systems, other)<br>- How often do you think you would realistically use such an application?<br>- What additional recommendations would you suggest to improve its functionality or adoption? |  |
 | **Closing** | - Thank you for sharing your time and insights. Is there anything else you would like to add regarding how students could make better use of their free periods on campus?<br>- If you had one hour of free time on campus right now, what would your ideal activity be? |  |
 
-### Questions for Problem 2: Restaurants near campus
+### Questions for Problem 2: University gastronomic offer
 ### Questions for Problem 3: Brodelivery
 ### Questions for Problem 4: University marketplace/ bartering app
 
 ## 3. Interviews
 
+Evidence is provided for each interview conducted, one per team member. The evidence includes at least the full audio recording of the interview and a full transcript of the interview.
 
-> [3.2 Campus Free-Time Discovery - Carol](https://github.com/Moviles-2025-20/Documentation/wiki/Campus-Free%E2%80%90Time-Discovery-%E2%80%90-Carol)
+Additionally, for each interview, a summary is provided in the form of an audio of no more than 5 minutes.
 
-> [3.3 ]()
+Disclaimer: Even though it could be interpreted from the original instruction that a single summary that encompassed all interviews was expected, professors Camilo Escobar specified that a summary per interview was the expected deliverable.
 
-> [3.4 ]()
-
-> [3.5 ]()
-
-> [3.6 ]()
+| № | Interviewer | Interviewee | Problem | Full Interview | Interview Summary |
+|---|-------------|-------------|---------|----------------|-------------------|
+| 1 | Anderson Arévalo Mendoza | John Doe | Campus Free-Time Discovery | [Full audio]()<br> [Interview transcript]() | [Interview Summary]() |
+| 2 | Carol Sofía Florido Castro | William... | Campus Free-Time Discovery | [Full audio]()<br> [Interview transcript]()| [Interview Summary]() |
+| 3 | María José Mantilla Vargas | John Doe | University gastronomic offer | [Full audio]()<br> [Interview transcript]() | Audio with key information |
+| 4 | Juan Esteban Vásquez Parra | John Doe | Brodelivery | [Full audio]()<br> [Interview transcript]() | [Interview Summary]() |
+| 5 | Natalia Villegas Calderón | Mariana Ruiz Giraldo | University gastronomic offer | [Full audio](https://uniandes-my.sharepoint.com/:u:/g/personal/n_villegasc_uniandes_edu_co/ETaiOCl-nVtHmDa2HvF7-G4BlHKE6Ft8JfRLmsOb5GGjVg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Xouj69
+)<br> [Interview transcript]() | [Interview Summary]() |
+| 6 | Gabriela Zambrano Zuluaga | John Doe | University Marketplace/Bartending App | [Full audio]()<br>[Interview transcript]() | [Interview Summary]() |
 
 ## 4. Interview Situations
 
