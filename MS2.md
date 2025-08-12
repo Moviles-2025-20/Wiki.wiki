@@ -41,6 +41,10 @@ Finally, nowadays the most powerful way in which a place can make itself known i
 ### Questions for Problem 2: University gastronomic offer
 ### Questions for Problem 3: Brodelivery
 ### Questions for Problem 4: University marketplace/ bartering app
+#### Version implemented by Gabriela Zambrano
+| Step | Question | Purpose |
+|--|--|--|
+| **Introduction (Salute, Warm-up & Demographics)** | - Thank you for taking the time to participate in this interview. To begin, could you please tell me your name?<br>- May I record this interview for research purposes?<br>- What academic program are you currently enrolled in?<br>- How long have you been studying at this university?<br>- What semester are you currently in?<br>- How old are you?<br>- Do you live near campus or commute from another location?<br>- What is your usual mode of transportation to campus? (walking, bicycle, public transportation, private vehicle, other) |  |
 
 ## 3. Interviews
 
