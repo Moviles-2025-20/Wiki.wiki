@@ -7,17 +7,18 @@
 * **Other** bla bla bla
 * **Other** bla bla bla
 
-# 2. Interviews 
-> [2.1 Campus Free-Time Discovery - Anderson Arevalo](https://github.com/Moviles-2025-20/Documentation/wiki/Campus-Free%E2%80%90Time-Discovery-%E2%80%90-Anderson-Arevalo)
+# 2. Interview Structure
+# 3. Interviews
+> [3.1 Campus Free-Time Discovery - Anderson Arevalo](https://github.com/Moviles-2025-20/Documentation/wiki/Campus-Free%E2%80%90Time-Discovery-%E2%80%90-Anderson-Arevalo)
 
-> [2.2 Campus Free-Time Discovery - Carol](https://github.com/Moviles-2025-20/Documentation/wiki/Campus-Free%E2%80%90Time-Discovery-%E2%80%90-Carol)
+> [3.2 Campus Free-Time Discovery - Carol](https://github.com/Moviles-2025-20/Documentation/wiki/Campus-Free%E2%80%90Time-Discovery-%E2%80%90-Carol)
 
-> [2.3 ]()
+> [3.3 ]()
 
-> [2.4 ]()
+> [3.4 ]()
 
-> [2.5 ]()
+> [3.5 ]()
 
-> [2.6 ]()
+> [3.6 ]()
 
 
