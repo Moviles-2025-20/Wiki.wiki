@@ -6,7 +6,7 @@
 
 | Micro-Sprint | Due Date |
 |--------------|----------|
-| [MS1]() | (Optional)August 9th, 5:00 h |
+| [MS1](https://github.com/Moviles-2025-20/Wiki/wiki/MS1) | (Optional)August 9th, 5:00 h |
 | [MS2](https://github.com/Moviles-2025-20/Wiki/wiki/MS2) | date |
 | [MS3]() | date |
 | [MS4]() | date |
