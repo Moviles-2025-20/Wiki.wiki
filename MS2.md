@@ -172,14 +172,14 @@ Situation | What? | How? | Why? | Who?
 
 ### Interview 6 Situations 
 * Interviewer: Gabriela Zambrano Zuluaga
-* Interviewee: John Doe
+* Interviewee: Lina Ramirez
 
 Situation | What? | How? | Why? | Who?
 -- | -- | -- | -- | --
-1 | bla bla bla | bla bla bla | bla bla bla | bla bla bla
-2 | bla bla bla | bla bla bla | bla bla bla | bla bla bla
-3 | bla bla bla | bla bla bla | bla bla bla | bla bla bla
-4 | bla bla bla | bla bla bla | bla bla bla | bla bla bla
+1 | Types of materials purchased. <br> Lina usually buys art supplies, lab goggles and electronic components. | She purchases them when required, in the stores nearby the university.  | The materials are necessary to complete class projects and meet course requirements. | Lina
+2 | Handling unused materials. <br> She usually saves or discard materials after a course or assignment ends. | The craft materials are thrown away or stored for later projects, while the lab tools and electronics are stored for future use. | For not spending money on stuff that can be used again, but not keeping materials that can’t be used again.| Lina
+3 | Choosing not to buy something. <br> She decided not to get an easel for a design project and a capacitor for an electrocardiograph project. | She was stressed at the moment, but she found other ways to resolve not buying the elements.| Both items were too expensive or difficult to obtain, so she opted for alternative solutions.| Lina
+4 | Experience with second-hand materials.<br> She has used second-hand lab coats and goggles. | She borrowed them from friends when she forgot hers.  | Her friends usually have their materials in good condition and she can ask them easily, making it a safe and practical solution. | Lina
 
 
 ## 5. Journey Maps
