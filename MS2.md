@@ -1,5 +1,31 @@
 # Micro-Sprint 2 Deliverable
 ## Index
+- [Micro-Sprint 2 Deliverable](#micro-sprint-2-deliverable)
+  * [Index](#index)
+  * [1.Selection of Problems](#1selection-of-problems)
+  * [2. Interview Structure](#2-interview-structure)
+    + [Questions for Problem 1: Campus Free-Time Discovery](#questions-for-problem-1--campus-free-time-discovery)
+      - [Version implemented by Anderson Arevalo](#version-implemented-by-anderson-arevalo)
+      - [Version implemented by Carol Florido](#version-implemented-by-carol-florido)
+    + [Questions for Problem 2: University gastronomic offer](#questions-for-problem-2--university-gastronomic-offer)
+    + [Questions for Problem 3: Brodelivery](#questions-for-problem-3--brodelivery)
+    + [Questions for Problem 4: University marketplace/ bartering app](#questions-for-problem-4--university-marketplace--bartering-app)
+      - [Version implemented by Gabriela Zambrano](#version-implemented-by-gabriela-zambrano)
+  * [3. Interviews](#3-interviews)
+  * [4. Interview Situations](#4-interview-situations)
+    + [Interview 1 Situations](#interview-1-situations)
+    + [Interview 2 Situations](#interview-2-situations)
+    + [Interview 3 Situations](#interview-3-situations)
+    + [Interview 4 Situations](#interview-4-situations)
+    + [Interview 5 Situations](#interview-5-situations)
+    + [Interview 6 Situations](#interview-6-situations)
+  * [5. Journey Maps](#5-journey-maps)
+    + [Journey Map for Campus Free-Time Discovery](#journey-map-for-campus-free-time-discovery)
+    + [Journey Map for University gastronomic Offer](#journey-map-for-university-gastronomic-offer)
+  * [6. Brainstorming Process](#6-brainstorming-process)
+    + [Divergence](#divergence)
+    + [Convergence](#convergence)
+  * [7. Video of the solution prototype](#7-video-of-the-solution-prototype)
 
 ## 1.Selection of Problems
 Four problems were selected from the [Problems 202520 Padlet](https://uniandes.padlet.org/vn_gomez/problems-202520-za8pe2nmg9x79idu). The selected problems are titled:
