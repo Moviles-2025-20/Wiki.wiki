@@ -66,7 +66,7 @@ Finally, nowadays the most powerful way in which a place can make itself known i
 | **Closing** | - Thank you for sharing your time and insights. Is there anything else you would like to add regarding how students could make better use of their free periods on campus?<br>- If you had one hour of free time on campus right now, what would your ideal activity be? |  |
 
 ### Questions for Problem 2: University gastronomic offer
-#### Version implemented by Maria Jose Mantilla 
+#### Version implemented by Maria Jose Mantilla and Natalia Villegas
 |Step | Question | Purpose|
 |-- | -- | --|
 |**Introduction** | - What’s your name? <br>-How old are you? <br>-Where do you study? <br>-What do you study and for how long?| - Gather basic participant identification.  <br>- Understand participant’s experience level and familiarity with the university environment.|
@@ -77,6 +77,8 @@ Finally, nowadays the most powerful way in which a place can make itself known i
 |**Proposed solution** | -If there was a platform showing all nearby food options, what features would you want it to have? <br>-How would you like the information to be displayed — map, list, recommendations?<br>-What type of details would be most important for you to see (menu, prices, reviews, photos, opening hours)? | -To collect feature ideas directly from potential users. <br> -To know exactly what information is critical for decision-making. |
 
 ### Questions for Problem 3: Brodelivery
+#### Version implemented by Juan Esteban Vásquez
+
 ### Questions for Problem 4: University marketplace/ bartering app
 #### Version implemented by Gabriela Zambrano
 |Step | Question | Purpose|
