@@ -4,7 +4,7 @@
   * [Index](#index)
   * [1.Selection of Problems](#1selection-of-problems)
   * [2. Interview Structure](#2-interview-structure)
-    + [Questions for Problem 1: Campus Free-Time Discovery](#questions-for-problem-1--campus-free-time-discovery)(Questions-for-Problem-1: -Campus-Free-Time-Discovery)
+    + [Questions for Problem 1: Campus Free-Time Discovery](Questions-for-Problem-1: -Campus-Free-Time-Discovery)
       - [Version implemented by Anderson Arevalo](#version-implemented-by-anderson-arevalo)
       - [Version implemented by Carol Florido](#version-implemented-by-carol-florido)
     + [Questions for Problem 2: University gastronomic offer](#questions-for-problem-2--university-gastronomic-offer)
