@@ -135,14 +135,14 @@ Situation | What? | How? | Why? | Who?
 
 ### Interview 3 Situations
 * Interviewer: María José Mantilla
-* Interviewee: John Doe
+* Interviewee: Valeria Lemus 
 
 Situation | What? | How? | Why? | Who?
 -- | -- | -- | -- | --
-1 | bla bla bla | bla bla bla | bla bla bla | bla bla bla
-2 | bla bla bla | bla bla bla | bla bla bla | bla bla bla
-3 | bla bla bla | bla bla bla | bla bla bla | bla bla bla
-4 | bla bla bla | bla bla bla | bla bla bla | bla bla bla
+1 | Searching for a place to have lunch around the campus, but having problems because of the unclear information of the available restaurants offering. | Valeria and her friends walk around several restaurants, unable to decide, and finally end up at the usual restaurant (One burrito). | They needed something open, affordable, and decent, but lacked a clear list of all options.| Valeria and her university friends.
+2 | Getting lost while looking for a recommended restaurant, because se can't identify easily it's location.| She walks quickly, looking around with growing frustration, and ends up losing her lunch break. | She trusted a classmate’s recommendation but the unclear directions made it impossible to find.| Valeria
+3 | Visiting multiple restaurants during peak hours, an abrupt amount of students go to the most popular restaurants, which are the only ones she knows.| She checks three different places, scanning the crowd, and moves on if the waiting line is too long. | She wants to eat quickly without wasting study time, avoiding long queues. | Valeria, surrounded by other students in a rush.
+4 | Imagining a tech solution for the food search problem. | She enthusiastically describes an app with menus, prices, photos, reviews, waiting times, and maps. | She wants to solve the lack of centralized information and save time choosing where to eat. | Valeria, as a potential user representing students with similar needs.
 
 
 ### Interview 4 Situations 
