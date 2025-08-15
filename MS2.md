@@ -196,10 +196,11 @@ Situation | What? | How? | Why? | Who?
 
 ## 5. Journey Maps
 ### Journey Map for Campus Free-Time Discovery
-<img width="2926" height="1541" alt="Journey Map - Free time" src="https://github.com/user-attachments/assets/aaffac50-cc48-4ad6-9f15-d0d2e431ff65" />
+![Journey Map - Gastronomic Offer](https://github.com/user-attachments/assets/57ec7a03-f9e8-4ea5-a6b2-16e95bdf2722)
+
 
 ### Journey Map for University gastronomic Offer
-<img width="2944" height="1605" alt="Journey Map - Gastronomic Offer" src="https://github.com/user-attachments/assets/57ec7a03-f9e8-4ea5-a6b2-16e95bdf2722" />
+![Journey Map - Gastronomic Offer](https://github.com/user-attachments/assets/57ec7a03-f9e8-4ea5-a6b2-16e95bdf2722)
 
 
 ## 6. Brainstorming Process
