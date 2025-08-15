@@ -42,6 +42,13 @@ Finally, nowadays the most powerful way in which a place can make itself known i
 * **University marketplace/ bartering app:** In the university communities there is usually a waste of resources, (i.e.) the academic materials required for the courses. Since frequently, these are bought for a class and once the course is over, they are never used again and instead they are kept and forgotten or thrown away. Additionally, it is sometimes hard to find these resources and buying them brand-new can be very expensive and many students are willing to use second-hand materials provided by their peers. The existing marketplaces do not provide the required alternatives to find the specific elements for the courses, at least not to the extent at which a university community itself can. Currently used alternatives, such as groups in social networks are not organized nor trustworthy enough. 
 
 ## 2. Interview Structure
+
+To better understand the problems selected, we designed a set of interviews, each focused on a specific topic. These interviews helped us explore students’ thoughts, habits, challenges, and needs in more depth. Each team member was in charge of one interview, and each interview followed a clear structure to guide the conversation and get relevant insights.
+
+The structure is divided into steps that go from a simple introduction, where we build trust and collect some background information, to more detailed questions about the topic, ending with feedback on a proposed solution. This format helped us stay consistent while also giving each interviewer some flexibility to adapt the questions naturally during the conversation.
+
+Below, we present the structure used for each interview, including the questions and their purpose. While the introductions are slightly different depending on the interviewer, they all serve the same goal: to make the interviewee feel comfortable and explain what the interview is about.
+
 ### Questions for Problem 1: Campus Free-Time Discovery
 #### Version implemented by Anderson Arevalo
 | Step | Question | Purpose |
