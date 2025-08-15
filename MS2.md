@@ -212,7 +212,12 @@ Situation | What? | How? | Why? | Who?
 
 ## 5. Journey Maps
 
-[Canva Journey Maps Link](https://www.canva.com/design/DAGv9zMbdsQ/n6Xn3GsvjSmBQEz8oGbmIA/view?utm_content=DAGv9zMbdsQ&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=ha7e175bd58)
+To visualize the experience students go through in relation to each problem, we created two journey maps based on our interviews.  
+You can view both maps in detail [at this Canva link](https://www.canva.com/design/DAGv9zMbdsQ/n6Xn3GsvjSmBQEz8oGbmIA/view?utm_content=DAGv9zMbdsQ&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=ha7e175bd58).
+
+We chose to focus on the **Campus Free-Time Discovery** and **University Gastronomic Offer** problems because each of them had **two separate interviews** conducted by different team members. Having multiple perspectives gave us more detailed and reliable information to build the journey maps.
+
+These visualizations help us understand how students currently experience these situations, what challenges they face, and where there are opportunities to improve their experience.
 
 ### Journey Map for Campus Free-Time Discovery
 ![Journey Map - Free time](https://github.com/user-attachments/assets/be783a15-4f1b-48f9-bf83-624f4439fb2b)
