@@ -198,10 +198,9 @@ Situation | What? | How? | Why? | Who?
 
 ## 6. Brainstorming Process
 ### Divergence
-[Divergence.pdf](https://github.com/user-attachments/files/21802588/Divergence.pdf)
+<img width="701" height="418" alt="Captura de pantalla 2025-08-15 a la(s) 15 16 36" src="https://github.com/user-attachments/assets/a2e6b198-8484-4f2f-9197-53280895a92a" />
 
-dede
-<img width="4621" height="1481" alt="Divergence" src="https://github.com/user-attachments/assets/42d3b115-29f8-4f77-8b0d-3bd3f54dffc2" />
+<img width="597" height="405" alt="Captura de pantalla 2025-08-15 a la(s) 15 16 52" src="https://github.com/user-attachments/assets/e577ecc8-1d4e-4c5a-ba23-4e6a6ac32a99" />
 
 ### Convergence
 
