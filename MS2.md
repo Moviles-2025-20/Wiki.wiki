@@ -78,6 +78,13 @@ Finally, nowadays the most powerful way in which a place can make itself known i
 
 ### Questions for Problem 3: Brodelivery
 #### Version implemented by Juan Esteban Vásquez
+|Step | Question | Purpose|
+|-- | -- | --|
+|**Introduction** | - Good afternoon, do you mind if I record this conversation? <br>- What’s your name and how old are you? <br>- Where do you study and for how long? | - Gather basic participant identification.  <br>- Acquire permission to record someone's voice.  <br>- Contextualize responses based on academic field. |
+|**Context & Habits** | - What do you prioritize to make your schedule work for you? <br> - How much do you spend on a regular meal during a school day? | - To understand priorities, whether the interviewee has large class blocks. <br> - Understanding customer practices. |
+|**Challenges** | - Have you or any of your acquaintances ever had a block that lasted for more than 4 hours? <br> - Have you ever had to skip class in order to eat something or simply ignored your stomach rumbling of hunger? | - To quantify whether it is common for students to have long class blocks. <br> - To understand whether it is a real necessity and the app may be of use. |
+|**Needs & Expectations** | - Do you think you’d utilize an app meant to work as an internal delivery service? <br> - Would you trust other students to bring you your food? | - Understand whether the idea could be of use or not. <br> Understands the expectations of the delivery. |
+|**Closing** | - Thank you so much. | - General closing words. |
 
 ### Questions for Problem 4: University marketplace/ bartering app
 #### Version implemented by Gabriela Zambrano
