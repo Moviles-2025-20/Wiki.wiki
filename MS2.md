@@ -212,8 +212,7 @@ Situation | What? | How? | Why? | Who?
 
 ## 5. Journey Maps
 
-To visualize the experience students go through in relation to each problem, we created two journey maps based on our interviews.  
-You can view both maps in detail [at this Canva link](https://www.canva.com/design/DAGv9zMbdsQ/n6Xn3GsvjSmBQEz8oGbmIA/view?utm_content=DAGv9zMbdsQ&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=ha7e175bd58).
+To visualize the experience students go through in relation to each problem, we created two journey maps based on our interviews. You can view both maps in detail [at this Canva link](https://www.canva.com/design/DAGv9zMbdsQ/n6Xn3GsvjSmBQEz8oGbmIA/view?utm_content=DAGv9zMbdsQ&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=ha7e175bd58).
 
 We chose to focus on the **Campus Free-Time Discovery** and **University Gastronomic Offer** problems because each of them had **two separate interviews** conducted by different team members. Having multiple perspectives gave us more detailed and reliable information to build the journey maps.
 
@@ -229,17 +228,21 @@ These visualizations help us understand how students currently experience these 
 
 ## 6. Brainstorming Process
 
-The brainstorming session took place on Thursday, August 14, through a **Zoom meeting**. Our goal was to generate ideas for the two problems previously selected in the journey maps: **Campus Free-Time Discovery** and **University Gastronomic Offer**. We chose these because they had more available information from the interviews and we were already more familiar with them after constructing the journey maps.
+The brainstorming session took place on Thursday, August 14, and was conducted through a **Zoom meeting**. Our objective was to generate ideas for the two problems previously developed in the journey maps: **Campus Free-Time Discovery** and **University Gastronomic Offer**. We selected these topics because each had two interviews conducted by different team members, which provided us with more detailed insights. In addition, working on the journey maps had already given us a better understanding of these problems, making them ideal for this creative stage.
 
-Following the **Ideate** stage of the Design Thinking process, we structured the session using the **divergence–convergence** approach. You can see the complete brainstorming boards in [this Canva file](https://www.canva.com/design/DAGv98xk8RI/UOBvFRlPsn5FbSIxwd9DUg/view?utm_content=DAGv98xk8RI&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hcdc8d74f97).
+This activity is part of the **Ideate** stage in the Design Thinking process. In the previous stages, we had already conducted interviews and synthesized the information gathered, which served as the foundation for the ideas we generated here. We followed the **divergence–convergence** pattern, allowing us to first think broadly and then focus on the most promising ideas. You can view the complete brainstorming boards in [this Canva file](https://www.canva.com/design/DAGv98xk8RI/UOBvFRlPsn5FbSIxwd9DUg/view?utm_content=DAGv98xk8RI&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hcdc8d74f97).
+
 
 ### Divergence
-In the first stage, the focus was on generating as many ideas as possible without restrictions. Every team member could freely contribute proposals, without judgment or refusal, encouraging creativity and variety.  
-We used an online collaborative board (Canva) where each participant posted their ideas in the form of digital sticky notes. The Zoom call allowed us to comment and build on each other's contributions in real time.
 
-The image below shows the complete brainstorming board with all proposed ideas:
+The first stage of the process was **Divergence**, where the goal was to generate as many ideas as possible without limits or restrictions. During this phase:
+- Every participant could freely propose ideas.
+- No idea was rejected or criticized, ensuring an open and creative environment.
+- We encouraged both practical and unconventional solutions to explore a wide range of possibilities.
 
-![Divergence](https://github.com/user-attachments/assets/282d6895-c514-47a1-b2bf-055bc473724b)
+We used an **online collaborative board in Canva**, where each participant created digital sticky notes in different colors. This helped to visually differentiate contributions and later allowed us to identify the author of each idea. While adding the notes, we discussed them in real time on Zoom, which helped us clarify concepts and inspire new ones. This is the legend to understand the different post-it colours and the team members:
+
+**Legend – Post-it Colors and Team Members**
 
 | Post-it Color | Contributor(s) |
 |---------------|----------------|
@@ -251,6 +254,11 @@ The image below shows the complete brainstorming board with all proposed ideas:
 | Grey       |Anderson|
 
 
+The image below shows the full brainstorming board with all proposed ideas:
+
+![Divergence](https://github.com/user-attachments/assets/282d6895-c514-47a1-b2bf-055bc473724b)
+
+To make the information easier to read, we also separated the boards by problem area:
 
 #### Problem 1 - Campus Free-Time Discovery
 ![Brainstorm - Campus Free time](https://github.com/user-attachments/assets/b93ab3c8-cc9e-4967-91ce-58aa79f61fee)
