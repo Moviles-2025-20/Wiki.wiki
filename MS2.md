@@ -197,6 +197,9 @@ Situation | What? | How? | Why? | Who?
 
 
 ## 5. Journey Maps
+
+[Canva Journey Maps Link](https://www.canva.com/design/DAGv9zMbdsQ/n6Xn3GsvjSmBQEz8oGbmIA/view?utm_content=DAGv9zMbdsQ&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=ha7e175bd58)
+
 ### Journey Map for Campus Free-Time Discovery
 ![Journey Map - Free time](https://github.com/user-attachments/assets/be783a15-4f1b-48f9-bf83-624f4439fb2b)
 
@@ -206,6 +209,9 @@ Situation | What? | How? | Why? | Who?
 
 
 ## 6. Brainstorming Process
+
+[Canva Divergence and Convergence phase Link](https://www.canva.com/design/DAGv98xk8RI/UOBvFRlPsn5FbSIxwd9DUg/view?utm_content=DAGv98xk8RI&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hcdc8d74f97)
+
 ### Divergence
 ![Divergence](https://github.com/user-attachments/assets/282d6895-c514-47a1-b2bf-055bc473724b)
 
