@@ -198,6 +198,9 @@ Situation | What? | How? | Why? | Who?
 
 ## 6. Brainstorming Process
 ### Divergence
+<img width="4621" height="1481" alt="Divergence" src="https://github.com/user-attachments/assets/5c059bb2-3f58-4e98-bf43-0eba6bc49561" />
+[Divergence.pdf](https://github.com/user-attachments/files/21802556/Divergence.pdf)
+
 ### Convergence
 
 ## 7. Video of the solution prototype
