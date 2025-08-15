@@ -246,12 +246,12 @@ We used an **online collaborative board in Canva**, where each participant creat
 
 | Post-it Color | Contributor |
 |---------------|----------------|
-| 🐥 Yellow 💛     |Juan Esteban|
-| 🦖 Green 💚       |Natalia|
-| 🐳 Blue 💙      |María José|
-| 🦄 Purple 💜     |Gabriela|
-| 🐙 Magenta 🩷    |Carol|
-| 🦈 Grey 🩶      |Anderson|
+| 🐥 Yellow     |Juan Esteban|
+| 🦖 Green       |Natalia|
+| 🐳 Blue      |María José|
+| 🦄 Purple     |Gabriela|
+| 🐙 Magenta    |Carol|
+| 🦈 Grey      |Anderson|
 
 
 The image below shows the full brainstorming board with all proposed ideas:
