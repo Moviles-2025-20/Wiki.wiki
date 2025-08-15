@@ -237,7 +237,7 @@ This activity is part of the **Ideate** stage in the Design Thinking process. In
 
 The first stage of the process was **Divergence**, where the goal was to generate as many ideas as possible without limits or restrictions. During this phase:
 - Every participant could freely propose ideas.
-- No idea was rejected or criticized, ensuring an open and creative environment.
+- No idea was rejected or criticised, ensuring an open and creative environment.
 - We encouraged both practical and unconventional solutions to explore a wide range of possibilities.
 
 We used an **online collaborative board in Canva**, where each participant created digital sticky notes in different colors. This helped to visually differentiate contributions and later allowed us to identify the author of each idea. While adding the notes, we discussed them in real time on Zoom, which helped us clarify concepts and inspire new ones. This is the legend to understand the different post-it colours and the team members:
@@ -269,7 +269,23 @@ To make the information easier to read, we also separated the boards by problem 
 
 
 ### Convergence
+After generating a wide variety of ideas during the Divergence stage, the team decided to focus the Convergence process on the **Campus Free-Time Discovery** problem. This topic was chosen because it showed a high potential for impact and had a large number of creative ideas that could be combined into meaningful solutions.
+
+The **Convergence** stage was not about removing ideas but about organizing them so we could better understand the possible directions for our solution. All ideas were kept, as none were considered unfeasible or irrelevant. Instead, our goal was to find connections and patterns that could make the final concept stronger.
+
+Our approach in this stage included:
+- Reviewing every idea from the Divergence board.
+- Grouping ideas with similar themes or goals.
+- Identifying recurring concepts that appeared across multiple contributions.
+- Creating broader categories that could represent potential features or solution areas.
+
+To make this process easier, we used a **new board on Canva ** (under the Divergence board), where we moved the original ideas into clusters according to their theme. This visual grouping allowed us to clearly see how different contributions could work together and which directions had the most potential.
+
+The image below shows the Convergence board, where all ideas have been grouped into related categories:
+
 ![Convergence](https://github.com/user-attachments/assets/938e8dfd-8d2e-486e-85fe-e749e7c13835)
+
+This method helped us transform a large pool of individual ideas into an organized set of themes that will guide the next stages of our design process.
 
 ## 7. Video of the solution prototype
 
