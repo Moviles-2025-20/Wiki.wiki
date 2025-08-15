@@ -225,6 +225,7 @@ Situation | What? | How? | Why? | Who?
 
 
 ### Convergence
+![Convergence](https://github.com/user-attachments/assets/938e8dfd-8d2e-486e-85fe-e749e7c13835)
 
 ## 7. Video of the solution prototype
 
