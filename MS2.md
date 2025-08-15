@@ -112,11 +112,18 @@ Step | Question | Purpose
 
 ## 3. Interviews
 
-Evidence is provided for each interview conducted, one per team member. The evidence includes at least the full audio recording of the interview and a full transcript of the interview.
+To explore each of the selected problems, every team member conducted one in-depth interview. These interviews helped us better understand the experiences, frustrations, and expectations of university students in their own words.
 
-Additionally, for each interview, a summary is provided in the form of an audio of no more than 5 minutes.
+For each interview, we’ve included the following materials:
+- The full audio recording  
+- A full transcript 
+- A short summary in audio format (no longer than 5 minutes)
 
-Disclaimer: Even though it could be interpreted from the original instruction that a single summary that encompassed all interviews was expected, professors Camilo Escobar specified that a summary per interview was the expected deliverable.
+This structure allowed us to keep the interviews focused while giving participants the space to speak freely and share personal stories or opinions about the selected problems.
+
+> **Note:** Although the original instructions might suggest that only one general summary was needed, Professors Camilo later clarified that each interview should have its own individual summary (which is what we’ve done here).
+
+The table below lists each interview along with links to all supporting materials.
 
 | № | Interviewer | Interviewee | Problem | Full Interview | Interview Summary |
 |---|-------------|-------------|---------|----------------|-------------------|
