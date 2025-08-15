@@ -229,10 +229,27 @@ These visualizations help us understand how students currently experience these 
 
 ## 6. Brainstorming Process
 
-[Canva Divergence and Convergence phase Link](https://www.canva.com/design/DAGv98xk8RI/UOBvFRlPsn5FbSIxwd9DUg/view?utm_content=DAGv98xk8RI&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hcdc8d74f97)
+The brainstorming session took place on Thursday, August 14, through a **Zoom meeting**. Our goal was to generate ideas for the two problems previously selected in the journey maps: **Campus Free-Time Discovery** and **University Gastronomic Offer**. We chose these because they had more available information from the interviews and we were already more familiar with them after constructing the journey maps.
+
+Following the **Ideate** stage of the Design Thinking process, we structured the session using the **divergence–convergence** approach. You can see the complete brainstorming boards in [this Canva file](https://www.canva.com/design/DAGv98xk8RI/UOBvFRlPsn5FbSIxwd9DUg/view?utm_content=DAGv98xk8RI&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hcdc8d74f97).
 
 ### Divergence
+In the first stage, the focus was on generating as many ideas as possible without restrictions. Every team member could freely contribute proposals, without judgment or refusal, encouraging creativity and variety.  
+We used an online collaborative board (Canva) where each participant posted their ideas in the form of digital sticky notes. The Zoom call allowed us to comment and build on each other's contributions in real time.
+
+The image below shows the complete brainstorming board with all proposed ideas:
+
 ![Divergence](https://github.com/user-attachments/assets/282d6895-c514-47a1-b2bf-055bc473724b)
+
+| Post-it Color | Contributor(s) |
+|---------------|----------------|
+| Yellow     |Juan Esteban|
+| Green        |Natalia|
+| Blue       |Maria José|
+| Purple      |Gabriela|
+| Magenta     |Carol|
+| Grey       |Anderson|
+
 
 
 #### Problem 1 - Campus Free-Time Discovery
