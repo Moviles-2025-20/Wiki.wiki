@@ -244,7 +244,7 @@ We used an **online collaborative board in Canva**, where each participant creat
 
 **Legend – Post-it Colors and Team Members**
 
-| Post-it Color | Contributor(s) |
+| Post-it Color | Contributor |
 |---------------|----------------|
 | 🐥 Yellow     |Juan Esteban|
 | 🦖 Green        |Natalia|
