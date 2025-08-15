@@ -217,8 +217,12 @@ Situation | What? | How? | Why? | Who?
 
 
 #### Problem 1 - Campus Free-Time Discovery
+![Brainstorm - Campus Free time](https://github.com/user-attachments/assets/b93ab3c8-cc9e-4967-91ce-58aa79f61fee)
+
 
 #### Problem 2 - University gastronomic Offer
+![Brainstorm - Gastronomic Offer](https://github.com/user-attachments/assets/e6cf9018-d60d-4d61-a894-2a16dc60881a)
+
 
 ### Convergence
 
