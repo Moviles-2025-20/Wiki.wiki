@@ -215,6 +215,11 @@ Situation | What? | How? | Why? | Who?
 ### Divergence
 ![Divergence](https://github.com/user-attachments/assets/282d6895-c514-47a1-b2bf-055bc473724b)
 
+
+#### Problem 1 - Campus Free-Time Discovery
+
+#### Problem 2 - University gastronomic Offer
+
 ### Convergence
 
 ## 7. Video of the solution prototype
