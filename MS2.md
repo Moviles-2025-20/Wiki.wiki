@@ -248,7 +248,7 @@ We used an **online collaborative board in Canva**, where each participant creat
 |---------------|----------------|
 | 🐥 Yellow     |Juan Esteban|
 | 🦖 Green        |Natalia|
-| 🐳 Blue       |Maria José|
+| 🐳 Blue       |María José|
 | 🦄 Purple      |Gabriela|
 | 🐙 Magenta     |Carol|
 | 🦈 Grey       |Anderson|
