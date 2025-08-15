@@ -205,6 +205,7 @@ Situation | What? | How? | Why? | Who?
 
 ## 6. Brainstorming Process
 ### Divergence
+![Divergence](https://github.com/user-attachments/assets/282d6895-c514-47a1-b2bf-055bc473724b)
 
 ### Convergence
 
