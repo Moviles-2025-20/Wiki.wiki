@@ -194,13 +194,13 @@ Situation | What? | How? | Why? | Who?
 
 ## 5. Journey Maps
 ### Journey Map for Campus Free-Time Discovery
+
 ### Journey Map for University gastronomic Offer
+<img width="2944" height="1605" alt="Journey Map - Gastronomic Offer" src="https://github.com/user-attachments/assets/57ec7a03-f9e8-4ea5-a6b2-16e95bdf2722" />
+
 
 ## 6. Brainstorming Process
 ### Divergence
-<img width="701" height="418" alt="Captura de pantalla 2025-08-15 a la(s) 15 16 36" src="https://github.com/user-attachments/assets/a2e6b198-8484-4f2f-9197-53280895a92a" />
-
-<img width="597" height="405" alt="Captura de pantalla 2025-08-15 a la(s) 15 16 52" src="https://github.com/user-attachments/assets/e577ecc8-1d4e-4c5a-ba23-4e6a6ac32a99" />
 
 ### Convergence
 
