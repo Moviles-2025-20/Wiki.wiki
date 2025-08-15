@@ -118,12 +118,13 @@ Disclaimer: Even though it could be interpreted from the original instruction th
 
 ### Interview 1 Situations
 * Interviewer: Anderson Arévalo
-* Interviewee: John Doe
+* Interviewee: Maria Juliana
 
 Situation | What? | How? | Why? | Who?
 -- | -- | -- | -- | --
-1 | bla bla bla | bla bla bla | bla bla bla | bla bla bla
-2 | bla bla bla | bla bla bla | bla bla bla | bla bla bla
+1 | 
+1 | A college student looks for activities available in their free time. This way, they entertain themselves with hobbies or activities they enjoy. |  They mostly use Instagram (about 30–40% of the time) to see university or departmental activities. | Social media is convenient, but it doesn't have all the information about university events. | Students looking to entertain themselves in their free time through the university's offerings
+2 | Missing out on opportunities to socialize, explore new hobbies, or interact with other students at college by not easily finding events and activities in their free time | Due to their academic load, they look for activities close to their free time. This makes it difficult to find available activities or activities that take place in their free time. In addition to searching for them on multiple platforms such as Instagram profiles, websites, and email, they can find them on multiple platforms. | The information is not centralized, making it difficult to find and wasting time, preventing you from enjoying the events. | College students who want to take advantage of their free time on hobbies, activities, or events near the university |
 3 | bla bla bla | bla bla bla | bla bla bla | bla bla bla
 4 | bla bla bla | bla bla bla | bla bla bla | bla bla bla
 
