@@ -290,7 +290,7 @@ This method helped us transform a large pool of individual ideas into an organiz
 ## 7. Video of the solution prototype
 
 * [Figma Prototype](https://www.figma.com/proto/MqhdE6wGHF2ou3ItFLV3AC/Wireframe-app-Moviles?node-id=1728-2983&m=dev&scaling=scale-down&content-scaling=fixed&page-id=1%3A94&starting-point-node-id=18%3A384&t=8Ighpo2DgwiekdLp-1)
-* [Video](url)
+* [Video](https://youtu.be/YOiuWbOP51I)
 
 To make sure you can see all the buttons in the design, click on the **scaling options icon** (shown above) and select **“Fit width and height.”**  
 
