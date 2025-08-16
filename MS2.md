@@ -279,7 +279,7 @@ Our approach in this stage included:
 - Identifying recurring concepts that appeared across multiple contributions.
 - Creating broader categories that could represent potential features or solution areas.
 
-To make this process easier, we used a **new board on Canva ** (under the Divergence board), where we moved the original ideas into clusters according to their theme. This visual grouping allowed us to clearly see how different contributions could work together and which directions had the most potential.
+To make this process easier, we used a **new board on Canva** (under the Divergence board), where we moved the original ideas into clusters according to their theme. This visual grouping allowed us to clearly see how different contributions could work together and which directions had the most potential.
 
 The image below shows the Convergence board, where all ideas have been grouped into related categories:
 
