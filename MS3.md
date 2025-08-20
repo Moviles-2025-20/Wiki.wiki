@@ -15,5 +15,5 @@ Based on Daniel Muñoz – First semester student, new on campus with few friend
 
 Based on Andres Diaz – First semester student, new on campus. He wants to try new activities and spend his free time as producitve as possible, but he doesn't find information on how to do it. With this in mind, here is an empathy map for Andres, given the application context:
 
-![EmpathyMapAndres]("https://github.com/user-attachments/assets/82f742aa-1af0-481e-870e-38746b1ef0ef")
+![EmpathyMapAndres](https://github.com/user-attachments/assets/82f742aa-1af0-481e-870e-38746b1ef0ef)
 
