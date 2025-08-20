@@ -17,3 +17,8 @@ Based on Andres Diaz – First semester student, new on campus. He wants to try 
 
 ![EmpathyMapAndres](https://github.com/user-attachments/assets/82f742aa-1af0-481e-870e-38746b1ef0ef)
 
+Based on Anne Dubois - Fifth semester student, new on campus doing her exchange semester in university of Los Andes. She is going to stay here only for one semester so she wants to make the most of her time here, by connecting with new people, trying different activities and discovering the university. However, because she hasn't been here before she doesn't know what to do or where to find information about it. 
+
+![EmpathyMapAnne](https://github.com/user-attachments/assets/5f5b881f-e498-4809-b7a2-92614b330cbb)
+
+
