@@ -22,3 +22,20 @@ Based on Anne Dubois - Fifth semester student, new on campus doing her exchange 
 ![EmpathyMapAnne](https://github.com/user-attachments/assets/5f5b881f-e498-4809-b7a2-92614b330cbb)
 
 
+## Persona's
+
+After doing the emphathy maps, we came to 3 different persona's.
+
+- First semester student
+
+
+![PersonaProfileAndres](https://github.com/user-attachments/assets/652cc4a8-80e7-4718-a662-b03f67fc1a75)
+
+
+- Exchange student 
+
+- Last semester student 
+
+
+
+
