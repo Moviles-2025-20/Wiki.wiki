@@ -22,9 +22,10 @@ Based on Anne Dubois - Fifth semester student, new on campus doing her exchange 
 
 ![EmpathyMapAnne](https://github.com/user-attachments/assets/5f5b881f-e498-4809-b7a2-92614b330cbb)
 
-Based on Gorge Miles - This empathy map is based on an international student who is studying at a foreign university. The student often has free time between classes and wants to make the most of it by exploring the city, attending cultural events, and connecting with the local environment. However, language barriers, scattered information, and lack of clear guidance make it challenging to know where to go or what to do. The map reflects the student’s thoughts, feelings, observations, and actions to better understand their needs and improve their overall experience.
+Based on Gorge Miles - This empathy map is based on an international student who is studying at Los Andes University. The student often has free time between classes and wants to make the most of it by exploring, attending cultural events, and connecting with the environment. However, language barriers, scattered information, and lack of clear guidance make it challenging to know where to go or what to do. Based on the previous context, here is an empathy map for George.
 
-<img width="758" height="417" alt="Captura de pantalla 2025-08-20 165711" src="https://github.com/user-attachments/assets/433cf663-f298-48ce-b84e-40e333eadd07" />
+![EmpathyMapGeorge](https://github.com/user-attachments/assets/433cf663-f298-48ce-b84e-40e333eadd07)
+
 
 ## Persona Profiles
 
