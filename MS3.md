@@ -37,6 +37,9 @@ Taking into account Daniel and Andres' empathy maps, we developed the following 
 ![PersonaProfileAndres](https://github.com/user-attachments/assets/652cc4a8-80e7-4718-a662-b03f67fc1a75)
 
 - Exchange student
+Considering Anne and George' empathy maps, we developed the following persona profile:
+
+![PersonaProfileValentina](https://github.com/user-attachments/assets/e0f6e159-a390-4f05-9f8a-6d75d4229361)
 
 - Last-year student
 
