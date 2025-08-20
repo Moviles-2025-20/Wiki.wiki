@@ -39,7 +39,6 @@ Taking into account Daniel and Andres' empathy maps, we developed the following 
 
 In regard to our last-year student, we took into account mostly Valentina's empathy map, and added a few bits that include other people that may be related to this person. Thus, we have:
 
-<img width="1521" height="1636" alt="Valentina Rodriguez drawio" src="https://github.com/user-attachments/assets/35e03f52-11fd-4488-979d-7d10c5a8719a"/>
-
+![PersonaProfileValentina](https://github.com/user-attachments/assets/35e03f52-11fd-4488-979d-7d10c5a8719a)
 
 
