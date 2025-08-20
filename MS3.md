@@ -24,8 +24,7 @@ Based on Anne Dubois - Fifth semester student, new on campus doing her exchange 
 
 Based on Gorge Miles - This empathy map is based on an international student who is studying at Los Andes University. The student often has free time between classes and wants to make the most of it by exploring, attending cultural events, and connecting with the environment. However, language barriers, scattered information, and lack of clear guidance make it challenging to know where to go or what to do. Based on the previous context, here is an empathy map for George.
 
-![EmpathyMapGeorge](https://github.com/user-attachments/assets/433cf663-f298-48ce-b84e-40e333eadd07)
-
+![EmpathyMapGeorge](https://github.com/user-attachments/assets/633d293c-2812-402a-aa68-f9f199a90b94)
 
 ## Persona Profiles
 
