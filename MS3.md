@@ -11,6 +11,6 @@ Based on Valentina Rodriguez - Seventh semester student that lives somewhat far 
 
 Based on Daniel Muñoz – First semester student, new on campus with few friends. He wants to explore university life, meet people, and find activities that help him feel part of the community. With this in mind, here is an empathy map for Daniel, given the application context:
 
-![EmpathyMapDaniel](https://github.com/user-attachments/assets/e4feb040-b69f-4ec5-99a1-9805e4989039)
+![EmpathyMapDaniel](https://github.com/user-attachments/assets/6b4265a9-10e3-4cae-b9a6-3a14503c1837)
 
 
