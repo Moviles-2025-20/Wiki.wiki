@@ -26,7 +26,7 @@ Based on Anne Dubois - Fifth semester student, new on campus doing her exchange 
 
 After doing the emphathy maps, we came to 3 different persona's.
 
-- First semester student
+- First semester student, having into account the empathy maps of Daniel and Andres, we developed the next persona profile:
 
 
 ![PersonaProfileAndres](https://github.com/user-attachments/assets/652cc4a8-80e7-4718-a662-b03f67fc1a75)
