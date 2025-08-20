@@ -3,6 +3,7 @@
 - [Micro-Sprint 3 Deliverable](#micro-sprint-3-deliverable)
   * [Index](#index)
   * [Empathy Maps](#empathy-maps)
+  * [Persona Profiles](#persona-profiles)
 
 ## Empathy Maps
 Based on Valentina Rodriguez - Seventh semester student that lives somewhat far away and likes to go out and get to know other people. She desires to enjoy her last year of university to the maximum, but doesn't often know how. With this in mind, here's an empathy map for Valentina, given the application context:
@@ -22,20 +23,23 @@ Based on Anne Dubois - Fifth semester student, new on campus doing her exchange 
 ![EmpathyMapAnne](https://github.com/user-attachments/assets/5f5b881f-e498-4809-b7a2-92614b330cbb)
 
 
-## Persona's
+## Persona Profiles
 
-After doing the emphathy maps, we came to 3 different persona's.
+With the empathy maps finalized, we decided to go for 3 different personas, which we see summarized just below.
 
-- First semester student, having into account the empathy maps of Daniel and Andres, we developed the next persona profile:
+- First-semester student. 
 
+Taking into account Daniel and Andres' empathy maps, we developed the following persona profile:
 
 ![PersonaProfileAndres](https://github.com/user-attachments/assets/652cc4a8-80e7-4718-a662-b03f67fc1a75)
 
+- Exchange student
 
-- Exchange student 
+- Last-year student
 
-- Last semester student 
+In regard to our last-year student, we took into account mostly Valentina's empathy map, and added a few bits that include other people that may be related to this person. Thus, we have:
 
+<img width="1521" height="1636" alt="Valentina Rodriguez drawio" src="https://github.com/user-attachments/assets/35e03f52-11fd-4488-979d-7d10c5a8719a"/>
 
 
 
