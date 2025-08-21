@@ -10,7 +10,7 @@
 
 ## Convergence
 The brainstorming that we created, based on what was proposed and our previous micro sprint, is as follows:
-!(alt)[url]
+![alt](url)
 
 ## Decision Process
 We decided to use the process of The _Four Categories_, in which as a group we classified the ideas we created in the form of post-its, so we could better understand which features were especially feasible. Then, we categorize whether the rest count as features which would be appealing to customers; appealing to the group itself; or even an incredible idea was there to be a lot of time and resources available to the group. For instance, the idea of listing and filtering activities counts as a _Rational Choice_. The idea of creating a roulette of options for people who are indecisive or who are not sure what they wish to do; we decided to count as part of the _Most Likely to Delight_ category. The idea of a personality quiz to recommend better plans for you: a feature of the _Darling_ category, and finally, ideas like announcing the events and the application per se with drones or banners around campus would be categorized as a _Long Shot_. With this in mind, we then continued with our procedure.
