@@ -9,10 +9,12 @@
   * [Planned Solution](#planned-solution)
 
 ## Convergence
+The brainstorming that we created, based on what was proposed and our previous micro sprint, is as follows:
 
+## Decision Process
+We decided to use the process of The _Four Categories_, in which as a group we classified the ideas we created in the form of post-its, so we could better understand which features were especially feasible. Then, we categorize whether the rest count as features which would be appealing to customers; appealing to the group itself; or even an incredible idea was there to be a lot of time and resources available to the group. For instance, the idea of listing and filtering activities counts as a _Rational Choice_.
 
-##Decision Process
-
+To begin, we must start by creating the features and writing the code related to the section titled 'The Rational Choice'; for instance, the ability to list the activities and to filter them out via a search bar and other advanced filtering options. Then, after an essentials application is developed, we must start plotting the activity detailing (everything related to an activity; including its information and reviews and comments left by people who've attended the event previously) and the corresponding smart feature to make user experience as enjoyable and easily understandable as is possible. 
 
 ## Empathy Maps
 Based on Valentina Rodriguez - Seventh semester student that lives somewhat far away and likes to go out and get to know other people. She desires to enjoy her last year of university to the maximum, but doesn't often know how. With this in mind, here's an empathy map for Valentina, given the application context:
