@@ -12,9 +12,19 @@
 The brainstorming that we created, based on what was proposed and our previous micro sprint, is as follows:
 
 ## Decision Process
-We decided to use the process of The _Four Categories_, in which as a group we classified the ideas we created in the form of post-its, so we could better understand which features were especially feasible. Then, we categorize whether the rest count as features which would be appealing to customers; appealing to the group itself; or even an incredible idea was there to be a lot of time and resources available to the group. For instance, the idea of listing and filtering activities counts as a _Rational Choice_.
+We decided to use the process of The _Four Categories_, in which as a group we classified the ideas we created in the form of post-its, so we could better understand which features were especially feasible. Then, we categorize whether the rest count as features which would be appealing to customers; appealing to the group itself; or even an incredible idea was there to be a lot of time and resources available to the group. For instance, the idea of listing and filtering activities counts as a _Rational Choice_. The idea of creating a roulette of options for people who are indecisive or who are not sure what they wish to do; we decided to count as part of the _Most Likely to Delight_ category. The idea of a personality quiz to recommend better plans for you: a feature of the _Darling_ category, and finally, ideas like announcing the events and the application per se with drones or banners around campus would be categorized as a _Long Shot_. With this in mind, we then continued with our procedure.
 
-To begin, we must start by creating the features and writing the code related to the section titled 'The Rational Choice'; for instance, the ability to list the activities and to filter them out via a search bar and other advanced filtering options. Then, after an essentials application is developed, we must start plotting the activity detailing (everything related to an activity; including its information and reviews and comments left by people who've attended the event previously) and the corresponding smart feature to make user experience as enjoyable and easily understandable as is possible. 
+With this in mind, we decided to ideate how we’d organize our information into the categories. As an example, we imagined what’d we have to do to properly categorize the first quadrant; where our vision came to mind: 
+- ”To begin, we must start by creating the features and writing the code related to the section titled 'The Rational Choice'; for instance, the ability to list the activities and to filter them out via a search bar and other advanced filtering options. Then, after an essentials application is developed, we must start plotting the activity detailing (everything related to an activity; including its information and reviews and comments left by people who've attended the event previously) and the corresponding smart feature to make user experience as enjoyable and easily understandable as is possible.“
+
+Somewhat similarly, we divided and classified the rest of our features and ideas into the other categories. Afterwards, we selected the smart features we considered to be the most important. We settled on 4 for the moment:
+
+- The interactive map
+- The weekly challenge
+- Personality Quiz
+- Recommendations and reviews from other students
+
+We saw how all of these - by using data points recovered from the app and users - could potentially solve problems that students saw the need to solve. Not only this, but they could also possibly be upgraded and made better by using machine learning algorithms in future development sprints (better understanding of user practices and preferences, as well as selecting the best activities, top-rated sites and comments, etc).
 
 ## Empathy Maps
 Based on Valentina Rodriguez - Seventh semester student that lives somewhat far away and likes to go out and get to know other people. She desires to enjoy her last year of university to the maximum, but doesn't often know how. With this in mind, here's an empathy map for Valentina, given the application context:
