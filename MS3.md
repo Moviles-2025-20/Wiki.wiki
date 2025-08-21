@@ -77,5 +77,55 @@ In regard to our last-year student, we took into account mostly Valentina's empa
 ![PersonaProfileValentina](https://github.com/user-attachments/assets/35e03f52-11fd-4488-979d-7d10c5a8719a)
 
 ## Planned Solution
+The result of this procedure allows us to propose a mobile application based on the students' needs. Similarly, through the divergence-convergence pattern, we were able to explore a wide variety of ideas and smart features that contribute to solving the students' identified pain points. The pain points identified are:
+
+## Key Pain Points:
+
+1. Students don’t know where to find reliable information about activities and events.
+
+2. They often find out about interesting activities too late.
+
+3. Free time ends up wasted in repetitive or unproductive routines (scrolling on the phone, staying in the cafeteria/library).
+
+4. Many feel shy, isolated, or unsure about how to join activities or meet new people.
+
+5. Students feel FOMO when friends are enjoying activities they didn’t know about.
+
+6. Lack of guidance or decision support makes it hard to choose which activity/ event to do.
+
+
+## Smart Features of the App:
+
+From the brainstorming, we identified the following smart features that contribute to improving the user experience:
+
+1. **Interactive Map & Filters:** Explore nearby events and activities with filters for type, duration, cost, location, availability, and travel time.
+
+2. **Personalized Recommendations:** A personality quiz and tailored suggestions help match activities with students’ unique interests.
+
+3. **Weekly Challenges:** Encourages exploration by suggesting fun challenges (e.g., visit a museum, try a new spot like Monserrate).
+
+4. **Community Sharing:** Students can post reviews, rank events, and leave comments to guide peers.
+
+
+## Final idea 
+
+The proposed solution is an interactive App that helps students discover and plan activities during their free time. It combines several features to make the experience personalized, fun, and easy to use:
+
+1. **Interactive Map & Filters:** Students can explore nearby events and activities using filters (type, duration, cost, location, availability, and displacement time).
+
+2. **Personalized Recommendations:** A personality quiz and tailored suggestions provide activities that fit students’ preferences and interests.
+
+3. **Challenges & Engagement:** Weekly challenges encourage students to try new activities, such as visiting a landmark or attending a cultural event.
+
+4. **Search & Categorization:** Events and activities are organized by categories, names, and types, with a searchable list filtered by time and area.
+
+5. **Activity Details:** Each listed activity includes key information such as duration, requirements, and additional details to help decision-making.
+
+6. **Community Features:** Students can post about the events they attend, share experiences, and recommend activities to others.
+
+7. **Decision Tools:** For indecisive users, a “roulette” feature suggests random options.
+
+8. **University Integration:** The system recommends campus-related events and activities that match similar categories.
+
 
 ![alt](url)
