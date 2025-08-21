@@ -24,7 +24,7 @@ Somewhat similarly, we divided and classified the rest of our features and ideas
 - Personality Quiz
 - Recommendations and reviews from other students
 
-We saw how all of these - by using data points recovered from the app and users - could potentially solve problems that students saw the need to solve. Not only this, but they could also possibly be upgraded and made better by using machine learning algorithms in future development sprints (better understanding of user practices and preferences, as well as selecting the best activities, top-rated sites and comments, etc).
+We saw how all of these - by using data points recovered from the app and users - could potentially solve problems that users thought important. Not only this, but they could also possibly be upgraded and made better by using machine learning algorithms in future development sprints (better understanding of user practices and preferences, as well as selecting the best activities, top-rated sites and comments, etc).
 
 ## Empathy Maps
 Based on Valentina Rodriguez - Seventh semester student that lives somewhat far away and likes to go out and get to know other people. She desires to enjoy her last year of university to the maximum, but doesn't often know how. With this in mind, here's an empathy map for Valentina, given the application context:
