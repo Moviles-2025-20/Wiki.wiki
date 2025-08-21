@@ -2,8 +2,17 @@
 ## Index
 - [Micro-Sprint 3 Deliverable](#micro-sprint-3-deliverable)
   * [Index](#index)
+  * [Convergence](#convergence)
+  * [Decision Process](#decision-process)
   * [Empathy Maps](#empathy-maps)
   * [Persona Profiles](#persona-profiles)
+  * [Planned Solution](#planned-solution)
+
+## Convergence
+
+
+##Decision Process
+
 
 ## Empathy Maps
 Based on Valentina Rodriguez - Seventh semester student that lives somewhat far away and likes to go out and get to know other people. She desires to enjoy her last year of university to the maximum, but doesn't often know how. With this in mind, here's an empathy map for Valentina, given the application context:
@@ -51,5 +60,7 @@ Considering Anne and George' empathy maps, we developed the following persona pr
 In regard to our last-year student, we took into account mostly Valentina's empathy map, and added a few bits that include other people that may be related to this person. Thus, we have:
 
 ![PersonaProfileValentina](https://github.com/user-attachments/assets/35e03f52-11fd-4488-979d-7d10c5a8719a)
+
+## Planned Solution
 
 
