@@ -1,4 +1,4 @@
-![alt](url)# Micro-Sprint 3 Deliverable
+# Micro-Sprint 3 Deliverable
 ## Index
 - [Micro-Sprint 3 Deliverable](#micro-sprint-3-deliverable)
   * [Index](#index)
