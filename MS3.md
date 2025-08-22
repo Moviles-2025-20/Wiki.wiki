@@ -7,6 +7,9 @@
   * [Empathy Maps](#empathy-maps)
   * [Persona Profiles](#persona-profiles)
   * [Planned Solution](#planned-solution)
+    + [Key Pain Points](#key-pain-points)
+    + [Smart Features of the App](#smart-features-of-the-app)
+    + [Final Idea](#final-idea)
 
 ## Convergence
 The brainstorming that we created, based on what was proposed and our previous micro sprint, is as follows:
@@ -79,7 +82,7 @@ In regard to our last-year student, we took into account mostly Valentina's empa
 ## Planned Solution
 The result of this procedure allows us to propose a mobile application based on the students' needs. Similarly, through the divergence-convergence pattern, we were able to explore a wide variety of ideas and smart features that contribute to solving the students' identified pain points. The pain points identified are:
 
-## Key Pain Points:
+### Key Pain Points:
 
 1. Students don’t know where to find reliable information about activities and events.
 
@@ -94,7 +97,7 @@ The result of this procedure allows us to propose a mobile application based on 
 6. Lack of guidance or decision support makes it hard to choose which activity/ event to do.
 
 
-## Smart Features of the App:
+### Smart Features of the App:
 
 From the brainstorming, we identified the following smart features that contribute to improving the user experience:
 
@@ -107,7 +110,7 @@ From the brainstorming, we identified the following smart features that contribu
 4. **Community Sharing:** Students can post reviews, rank events, and leave comments to guide peers.
 
 
-## Final idea 
+### Final idea 
 
 The proposed solution is an interactive App that helps students discover and plan activities during their free time. It combines several features to make the experience personalized, fun, and easy to use:
 
