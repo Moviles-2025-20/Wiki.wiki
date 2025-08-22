@@ -3,6 +3,8 @@
 - [Micro-Sprint 3 Deliverable](#micro-sprint-3-deliverable)
   * [Index](#index)
   * [Brainstorming](#brainstorming)
+    + [Divergence](#divergence)
+    + [Convergence](#convergence)
   * [Decision Process](#decision-process)
   * [Empathy Maps](#empathy-maps)
   * [Persona Profiles](#persona-profiles)
