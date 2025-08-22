@@ -135,7 +135,7 @@ In regard to our last-year student, we took into account mostly Valentina's empa
 ![PersonaProfileValentina](https://github.com/user-attachments/assets/35e03f52-11fd-4488-979d-7d10c5a8719a)
 
 ## Planned Solution
-The result of this procedure allows us to propose a mobile application based on the students' needs. Similarly, through the divergence-convergence pattern, we were able to explore a wide variety of ideas and smart features that contribute to solving the students' identified pain points. The pain points identified are:
+The result of this procedure allows us to propose a mobile application based on the student's needs. Similarly, through the divergence-convergence pattern, we were able to explore a wide variety of ideas and smart features that contribute to solving the student's identified pain points. The pain points identified are:
 
 ### Key Pain Points:
 
@@ -167,7 +167,7 @@ From the brainstorming, we identified the following smart features that contribu
 
 ### Final idea 
 
-The proposed solution is an interactive App that helps students discover and plan activities during their free time. It combines several features to make the experience personalized, fun, and easy to use:
+The proposed solution is an interactive App that helps students discover and plan activities during their free time on campus. It combines several features to make the experience personalized, fun, and easy to use:
 
 1. **Interactive Map & Filters:** Students can explore nearby events and activities using filters (type, duration, cost, location, availability, and displacement time).
 
