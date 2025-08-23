@@ -217,7 +217,6 @@ The mockup is not only a prototype but also a reflection of the app’s **identi
 
 By combining a lively color scheme, clear navigation, and interactive elements, the design ensures that users feel motivated to explore, participate, and immerse themselves in new experiences.
 
-
-<img width="131" height="286" alt="mock up 1" src="https://github.com/user-attachments/assets/aa087edc-b5dc-4035-a487-960d40cac911" />
-<img width="131" height="287" alt="mock up 2" src="https://github.com/user-attachments/assets/f6add422-b5e7-465f-9c5d-f623fe25a3c3" />
+![MockUp1](https://github.com/user-attachments/assets/aa087edc-b5dc-4035-a487-960d40cac911)
+![MockUp2](https://github.com/user-attachments/assets/f6add422-b5e7-465f-9c5d-f623fe25a3c3)
 
