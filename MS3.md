@@ -2,7 +2,7 @@
 ## Index
 - [Micro-Sprint 3 Deliverable](#micro-sprint-3-deliverable)
   * [Index](#index)
-  * [1. Brainstorming](1.Brainstorming Process)
+  * [1. Brainstorming](#1.Brainstorming Process)
     + [Divergence](#divergence)
     + [Convergence](#convergence)
   * [Decision Process](#decision-process)
