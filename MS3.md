@@ -239,11 +239,11 @@ The app combines essential functionalities with **smart features** that respond 
 8. **University Integration** *(Smart Feature)*  
    The app syncs with official university calendars to suggest events that align with users’ past interests or current availability.
 
+![ProposedSolution](https://github.com/user-attachments/assets/bf8f291d-6bc3-4b3b-924d-11d6c4decf14)
 
 ### Mobile Application Mockup
 
-![MockUp1](https://github.com/user-attachments/assets/aa087edc-b5dc-4035-a487-960d40cac911)  
-![MockUp2](https://github.com/user-attachments/assets/f6add422-b5e7-465f-9c5d-f623fe25a3c3)
+![MockUp1](https://github.com/user-attachments/assets/aa087edc-b5dc-4035-a487-960d40cac911)![MockUp2](https://github.com/user-attachments/assets/f6add422-b5e7-465f-9c5d-f623fe25a3c3)
 
 The mockup reflects our app’s goal to be **fun, social, and intuitive**. We used a vibrant and playful color palette centered on shades of pink and blue to represent creativity, friendliness, and clarity.
 
