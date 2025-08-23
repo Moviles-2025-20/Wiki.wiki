@@ -187,26 +187,29 @@ In regard to our last-year student, we took into account mostly Valentina's empa
 ![PersonaProfileValentina](https://github.com/user-attachments/assets/35e03f52-11fd-4488-979d-7d10c5a8719a)
 
 ## 5. Planned Solution
-The result of this procedure allows us to propose a mobile application based on the student's needs. Similarly, through the divergence-convergence pattern, we were able to explore a wide variety of ideas and smart features that contribute to solving the student's identified pain points. The pain points identified are:
 
-### Key Pain Points:
+After completing part of the design thinking cycle — including interviews, empathy maps, ideation, and the application of the Divergence–Convergence Pattern — we propose a **mobile application** designed to help students make the most of their free time on campus. Our process allowed us to identify key pain points shared across multiple types of users (first-year students, exchange students, last-year students) and explore smart features that would meaningfully address those challenges.
 
-1. Students don’t know where to find reliable information about activities and events.
+### Key pain points
 
-2. They often find out about interesting activities too late.
+Many students struggle to use their free time in a fulfilling way. Through interviews and empathy mapping, we found recurring issues that affect student life:
 
-3. Free time ends up wasted in repetitive or unproductive routines (scrolling on the phone, staying in the cafeteria/library).
+- Difficulty finding **reliable, updated information** about on-campus activities.
+- Often learning about **interesting events too late** to participate.
+- Spending free time in **unproductive routines**, such as scrolling on phones or staying in the cafeteria.
+- Feeling **shy or unsure** about joining new activities or meeting people.
+- **FOMO** when others attend events they never heard about.
+- **Lack of support** or direction in deciding which activities to join.
 
-4. Many feel shy, isolated, or unsure about how to join activities or meet new people.
+These insights informed our ideation process, helping us brainstorm and prioritize features based on their feasibility, delight factor, and long-term potential.
 
-5. Students feel FOMO when friends are enjoying activities they didn’t know about.
+### Final Solution: Interactive Campus Discovery App
 
-6. Lack of guidance or decision support makes it hard to choose which activity/ event to do.
+Our solution is a **mobile application for iOS and Android** that helps students explore and participate in on-campus activities and events based on their time, interests, and social context.
 
+It brings together a series of smart features that aim to make discovering activities easy, enjoyable, and personalized for each student. These features were identified during our brainstorming process and directly address the needs uncovered in our user research.
 
-### Smart Features of the App:
-
-From the brainstorming, we identified the following smart features that contribute to improving the user experience:
+#### Smart Features of the App
 
 1. **Interactive Map & Filters:** Explore nearby events and activities with filters for type, duration, cost, location, availability, and travel time.
 
