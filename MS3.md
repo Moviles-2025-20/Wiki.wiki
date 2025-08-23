@@ -210,7 +210,7 @@ This mockup was designed with the purpose of creating a **fun, engaging, and use
 
 ## Overall Concept
 
-The mockup is not only a functional prototype but also a reflection of the app’s **identity and purpose**:  
+The mockup is not only a prototype but also a reflection of the app’s **identity and purpose**:  
 - To connect users with nearby activities.  
 - To promote social and cultural interaction.  
 - To make discovery **fun, visual, and engaging**.
