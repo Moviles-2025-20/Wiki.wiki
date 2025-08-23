@@ -188,90 +188,82 @@ In regard to our last-year student, we took into account mostly Valentina's empa
 
 ## 5. Planned Solution
 
-After completing part of the design thinking cycle — including interviews, empathy maps, ideation, and the application of the Divergence–Convergence Pattern — we propose a **mobile application** designed to help students make the most of their free time on campus. Our process allowed us to identify key pain points shared across multiple types of users (first-year students, exchange students, last-year students) and explore smart features that would meaningfully address those challenges.
+After completing key stages of the design thinking cycle — including interviews, empathy maps, ideation, and the application of the Divergence–Convergence Pattern — we propose a **mobile application** designed to help students make the most of their free time on campus.
 
-### Key pain points
+This process allowed us to uncover **shared pain points** across a wide range of student profiles — from first-year students and exchange students to those in their final semesters. Through brainstorming and feature mapping, we developed a solution that directly addresses these challenges through a blend of core functionalities and innovative smart features.
 
-Many students struggle to use their free time in a fulfilling way. Through interviews and empathy mapping, we found recurring issues that affect student life:
+### Key Pain Points
 
-- Difficulty finding **reliable, updated information** about on-campus activities.
-- Often learning about **interesting events too late** to participate.
-- Spending free time in **unproductive routines**, such as scrolling on phones or staying in the cafeteria.
-- Feeling **shy or unsure** about joining new activities or meeting people.
-- **FOMO** when others attend events they never heard about.
-- **Lack of support** or direction in deciding which activities to join.
+Our user research revealed that many students struggle to make fulfilling use of their free time. The most common issues include:
 
-These insights informed our ideation process, helping us brainstorm and prioritize features based on their feasibility, delight factor, and long-term potential.
+- Difficulty finding **reliable and updated information** about on-campus events.
+- Learning about **interesting activities too late** to participate.
+- Spending free time in **repetitive or unproductive routines**, like scrolling through social media.
+- Feeling **shy, isolated, or unsure** about joining new activities or groups.
+- Experiencing **FOMO** when others attend events they never heard about.
+- Facing a **lack of decision support** when choosing what to do.
 
-### Final Solution: Interactive Campus Discovery App
+These insights guided our ideation and helped us prioritize solutions that balance feasibility, delight, and long-term value.
 
-Our solution is a **mobile application for iOS and Android** that helps students explore and participate in on-campus activities and events based on their time, interests, and social context.
+### Final Solution: Campus Discovery App
 
-It brings together a series of smart features that aim to make discovering activities easy, enjoyable, and personalized for each student. These features were identified during our brainstorming process and directly address the needs uncovered in our user research.
+The result of this exploration is an engaging and intuitive **mobile app** for iOS and Android that helps students discover, plan, and participate in nearby on-campus activities.
 
-#### Smart Features of the App
+This app is designed to empower students to make the most of their downtime, connect with campus life, and try new things, all through a simple and personalized digital experience.
 
-1. **Interactive Map & Filters:** Explore nearby events and activities with filters for type, duration, cost, location, availability, and travel time.
+### Key Features of the App
 
-2. **Personalized Recommendations:** A personality quiz and tailored suggestions help match activities with students’ unique interests.
+The app combines essential functionalities with **smart features** that respond to users' needs in innovative ways:
 
-3. **Weekly Challenges:** Encourages exploration by suggesting fun challenges (e.g., visit a museum, try a new spot like Monserrate).
+1. **Interactive Map & Filters** *(Smart Feature)*  
+   Students can explore nearby activities through an interactive campus map, applying filters for type, duration, cost, location, availability, and travel time. This helps them quickly identify events that match their schedule and interests.
 
-4. **Community Sharing:** Students can post reviews, rank events, and leave comments to guide peers.
+2. **Personalized Recommendations** *(Smart Feature)*  
+   A built-in personality quiz provides tailored activity suggestions based on student profiles and preferences, making discovery more meaningful and relevant.
+
+3. **Weekly Challenges** *(Smart Feature)*  
+   The app suggests themed weekly challenges (e.g., visiting Monserrate or attending a cultural event) to motivate students to step out of their routines and try new things.
+
+4. **Search & Categorization**  
+   Activities are organized by name, category, and type. A searchable list and area-based filters make it easy to browse relevant options.
+
+5. **Activity Details**  
+   Each event includes key information such as duration, cost, requirements, and location, helping students make informed decisions.
+
+6. **Community Sharing** *(Smart Feature)*  
+   Students can post reviews, rate activities, and leave comments — encouraging peer-to-peer support and community engagement.
+
+7. **Decision Tools: Activity Roulette** *(Smart Feature)*  
+   For indecisive users, a “Wish Me Luck” roulette suggests a random event based on filters, turning decision-making into a fun experience.
+
+8. **University Integration** *(Smart Feature)*  
+   The app syncs with official university calendars to suggest events that align with users’ past interests or current availability.
 
 
-### Final idea 
+### Mobile Application Mockup
 
-The proposed solution is an interactive App that helps students discover and plan activities during their free time on campus. It combines several features to make the experience personalized, fun, and easy to use:
-
-1. **Interactive Map & Filters:** Students can explore nearby events and activities using filters (type, duration, cost, location, availability, and displacement time).
-
-2. **Personalized Recommendations:** A personality quiz and tailored suggestions provide activities that fit students’ preferences and interests.
-
-3. **Challenges & Engagement:** Weekly challenges encourage students to try new activities, such as visiting a landmark or attending a cultural event.
-
-4. **Search & Categorization:** Events and activities are organized by categories, names, and types, with a searchable list filtered by time and area.
-
-5. **Activity Details:** Each listed activity includes key information such as duration, requirements, and additional details to help decision-making.
-
-6. **Community Features:** Students can post about the events they attend, share experiences, and recommend activities to others.
-
-7. **Decision Tools:** For indecisive users, a “roulette” feature suggests random options.
-
-8. **University Integration:** The system recommends campus-related events and activities that match similar categories.
-
-![ProposedSolution](https://github.com/user-attachments/assets/bf8f291d-6bc3-4b3b-924d-11d6c4decf14)
-
-# Mobile Application Mockup
-
-This mockup was designed with the purpose of creating a **fun, engaging, and user-friendly experience**. To achieve this, we carefully selected a **vibrant and playful color palette** dominated by shades of blue and pink. These colors are not only visually appealing but also help communicate the personality of the application: **dynamic, social, and interactive**.
-
-## Design Rationale
-
-- **Color Scheme**:  
-  The use of warm pinks combined with energetic blues is intentional. Pink conveys friendliness and creativity, while blue adds a sense of trust and clarity. Together, they create a balanced yet cheerful atmosphere that motivates users to explore the app.  
-
-- **Navigation**:  
-  The layout is designed for **simplicity and intuitiveness**. The main actions (Weekly Challenge, Personality Quiz, Wish Me Luck, and Map) are placed at the center with rounded, colorful buttons that draw immediate attention. This reduces friction and ensures that users can access the most important features without confusion.
-
-- **Daily Recommendations**:  
-  The "Recommendation of the Day" section provides curated events, highlighted with images and concise descriptions. This gives the app a sense of **personalization** and encourages users to engage with local activities.
-
-- **Nearby Activities**:  
-  The app emphasizes proximity and community by showcasing cultural events, such as theater plays and festivals. Each card includes time, distance, and key details, allowing users to make quick decisions.
-
-- **Interactive Map**:  
-  The second screen integrates a map with **visual markers** to guide users toward events. The map is enhanced with a colorful route line, making it easy to navigate. Below, event descriptions are paired with visuals, strengthening the connection between digital guidance and real-world experiences.
-
-## Overall Concept
-
-The mockup is not only a prototype but also a reflection of the app’s **identity and purpose**:  
-- To connect users with nearby activities.  
-- To promote social and cultural interaction.  
-- To make discovery **fun, visual, and engaging**.
-
-By combining a lively color scheme, clear navigation, and interactive elements, the design ensures that users feel motivated to explore, participate, and immerse themselves in new experiences.
-
-![MockUp1](https://github.com/user-attachments/assets/aa087edc-b5dc-4035-a487-960d40cac911)
+![MockUp1](https://github.com/user-attachments/assets/aa087edc-b5dc-4035-a487-960d40cac911)  
 ![MockUp2](https://github.com/user-attachments/assets/f6add422-b5e7-465f-9c5d-f623fe25a3c3)
 
+The mockup reflects our app’s goal to be **fun, social, and intuitive**. We used a vibrant and playful color palette centered on shades of pink and blue to represent creativity, friendliness, and clarity.
+
+#### Design Rationale
+
+- **Color Scheme**  
+  Warm pinks express friendliness and approachability, while energetic blues build trust and clarity.
+
+- **Navigation**  
+  Main actions (e.g., Weekly Challenge, Personality Quiz, Wish Me Luck, and Map) are placed at the center using rounded, colorful buttons to guide user flow effortlessly.
+
+- **Daily Recommendations**  
+  A featured "Recommendation of the Day" section highlights suggested events, supported by visuals and key descriptions, to create a sense of personalization and generate curiosity.
+
+- **Nearby Activities**  
+  A scrollable feed highlights local events with real-time info like time, location, and distance — making it easier to take spontaneous action.
+
+- **Interactive Map**  
+  Events are visually located on a map, with route lines and clear markers. Paired descriptions appear below the map for quick context.
+
+The Campus Discovery App is more than just a scheduling tool, it’s a social navigator for student life. By combining smart features, clear design, and real-time recommendations, the app turns free time into meaningful experiences and helps students: Discover new activities and spaces, build a stronger connection with their campus, overcome social and information barriers and make informed and spontaneous decisions with confidence.
+
+It ultimately enhances the student experience by fostering exploration, interaction, and well-being.
