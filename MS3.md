@@ -23,7 +23,7 @@
       + [Key Pain Points](#key-pain-points)
       + [Final Solution: Campus Discovery App](#final-solution-campus-discovery-app)
       + [Key Features of the App](#key-features-of-the-app)
-      + [Mobile Application Mockup](#mobile-application-mockup)
+      + [Mobile Application Prototype](#mobile-application-prototype)
          - [Design Rationale](#design-rationale)
 
 ## 1. Brainstorming Process
@@ -240,11 +240,11 @@ The app combines essential functionalities with **smart features** that respond 
 
 ![ProposedSolution](https://github.com/user-attachments/assets/bf8f291d-6bc3-4b3b-924d-11d6c4decf14)
 
-### Mobile Application Mockup
+### Mobile Application prototype
 
-![MockUp1](https://github.com/user-attachments/assets/aa087edc-b5dc-4035-a487-960d40cac911)&emsp;&emsp;&emsp;![MockUp2](https://github.com/user-attachments/assets/f6add422-b5e7-465f-9c5d-f623fe25a3c3)
+![Prototype1](https://github.com/user-attachments/assets/aa087edc-b5dc-4035-a487-960d40cac911)&emsp;&emsp;&emsp;![Prototype2](https://github.com/user-attachments/assets/f6add422-b5e7-465f-9c5d-f623fe25a3c3)
 
-The mockup reflects our app’s goal to be **fun, social, and intuitive**. We used a vibrant and playful color palette centered on shades of pink and blue to represent creativity, friendliness, and clarity.
+The idea's prototype reflects our app’s goal to be **fun, social, and intuitive**. We used a vibrant and playful color palette centered on shades of pink and blue to represent creativity, friendliness, and clarity.
 
 #### Design Rationale
 
