@@ -13,7 +13,7 @@
     + [Smart Features of the App](#smart-features-of-the-app)
     + [Final Idea](#final-idea)
 
-## Brainstorming
+## 1. Brainstorming Process
 
 The brainstorming session took place on Thursday, August 14, and was conducted through a **Zoom meeting**. Our objective was to generate ideas for the two problems previously developed in the journey maps: **Campus Free-Time Discovery** and **University Gastronomic Offer**. We selected these topics because each had two interviews conducted by different team members, which provided us with more detailed insights. In addition, working on the journey maps had already given us a better understanding of these problems, making them ideal for this creative stage.
 
@@ -70,7 +70,7 @@ The image below shows the Convergence board, where all ideas have been grouped i
 
 This method helped us transform a large pool of individual ideas into an organized set of themes that will guide the next stages of our design process.
 
-## Decision Process
+## 2. Decision Process
 We decided to use the process of The _Four Categories_, in which as a group we classified the ideas we created in the form of post-its, so we could better understand which features were especially feasible. Then, we categorize whether the rest count as features which would be appealing to customers; appealing to the group itself; or even an incredible idea was there to be a lot of time and resources available to the group. For instance, the idea of listing and filtering activities counts as a _Rational Choice_. The idea of creating a roulette of options for people who are indecisive or who are not sure what they wish to do; we decided to count as part of the _Most Likely to Delight_ category. The idea of a personality quiz to recommend better plans for you: a feature of the _Darling_ category, and finally, ideas like announcing the events and the application per se with drones or banners around campus would be categorized as a _Long Shot_. With this in mind, we then continued with our procedure.
 
 ![FourCategories](https://github.com/user-attachments/assets/e151c5b3-c713-4296-927e-8589cf13ec5a)
@@ -87,54 +87,66 @@ Somewhat similarly, we divided and classified the rest of our features and ideas
 
 We saw how all of these -by using data points recovered from the app and users- could potentially solve problems that users thought important. Not only this, but they could also possibly be upgraded and made better by using machine learning algorithms in future development sprints (better understanding of user practices and preferences, as well as selecting the best activities, top-rated sites and comments, etc).
 
-## Empathy Maps
+## 3. Empathy Maps
+
+### Empathy Map 1 - Valentina Rodriguez (Juan Esteban Vasquez)
 Based on Valentina Rodriguez - Seventh semester student that lives somewhat far away and likes to go out and get to know other people. She desires to enjoy her last year of university to the maximum, but doesn't often know how. With this in mind, here's an empathy map for Valentina, given the application context:
 
 ![EmpathyMapValentina](https://github.com/user-attachments/assets/6356e215-b723-4fa9-b6db-68c6b0bc6be5)
+
+### Empathy Map 2 - Daniel Muñoz (Natalia Villegas)
 
 Based on Daniel Muñoz – First semester student, new on campus with few friends. He wants to explore university life, meet people, and find activities that help him feel part of the community. With this in mind, here is an empathy map for Daniel, given the application context:
 
 ![EmpathyMapDaniel](https://github.com/user-attachments/assets/6b4265a9-10e3-4cae-b9a6-3a14503c1837)
 
-Based on Andres Diaz – First semester student, new on campus. He wants to try new activities and spend his free time as producitve as possible, but he doesn't find information on how to do it. With this in mind, here is an empathy map for Andres, given the application context:
+### Empathy Map 3 - Andres Diaz (Gabriela Zambrano)
+
+Based on Andres Diaz – First semester student, new on campus. He wants to try new activities and spend his free time as productive as possible, but he doesn't find information on how to do it. With this in mind, here is an empathy map for Andres, given the application context:
 
 ![EmpathyMapAndres](https://github.com/user-attachments/assets/82f742aa-1af0-481e-870e-38746b1ef0ef)
+
+### Empathy Map 4 - Anne Dubois (María José Mantilla)
 
 Based on Anne Dubois - Fifth semester student, new on campus doing her exchange semester in university of Los Andes. She is going to stay here only for one semester so she wants to make the most of her time here, by connecting with new people, trying different activities and discovering the university. However, because she hasn't been here before she doesn't know what to do or where to find information about it. 
 
 ![EmpathyMapAnne](https://github.com/user-attachments/assets/5f5b881f-e498-4809-b7a2-92614b330cbb)
 
-Based on Gorge Miles - This empathy map is based on an international student who is studying at Los Andes University. The student often has free time between classes and wants to make the most of it by exploring, attending cultural events, and connecting with the environment. However, language barriers, scattered information, and lack of clear guidance make it challenging to know where to go or what to do. Based on the previous context, here is an empathy map for George.
+### Empathy Map 5 - George Miles (Carol Florido)
+
+Based on George Miles - This empathy map is based on an international student who is studying at Los Andes University. The student often has free time between classes and wants to make the most of it by exploring, attending cultural events, and connecting with the environment. However, language barriers, scattered information, and lack of clear guidance make it challenging to know where to go or what to do. Based on the previous context, here is an empathy map for George.
 
 ![EmpathyMapGeorge](https://github.com/user-attachments/assets/633d293c-2812-402a-aa68-f9f199a90b94)
+
+### Empathy Map 6 - Maria Juliana (Anderson Arévalo)
 
 Based on Maria Juliana - She's  22 years old Biomedical Engineering student in her last semester who lives far from campus and drives to university. She enjoys painting, singing, and playing sports like volleyball and tennis. Although she has a lot of free time due to a light schedule, she often struggles to decide how to use it. She values cultural and innovative events at the university but tends to miss them when her friends aren’t interested or the timing doesn’t work. With this in mind, here’s an empathy map for Maria Juliana, given the application context:
 
 ![EmpathyMappJuliana](https://github.com/user-attachments/assets/0b22813f-c5c6-4cbf-8f7e-609dd3ec6afa)
 
 
-## Persona Profiles
+## 4. Persona Profiles
 
-With the empathy maps finalized, we decided to go for 3 different personas, which we see summarized just below.
+With the empathy maps finalized, we decided to build 3 different Personas Profiles, which we see summarized just below.
 
-- First-semester student. 
+### First-semester student 
 
 Taking into account Daniel and Andres' empathy maps, we developed the following persona profile:
 
 ![PersonaProfileAndres](https://github.com/user-attachments/assets/652cc4a8-80e7-4718-a662-b03f67fc1a75)
 
-- Exchange student
+### Exchange student
 Considering Anne and George' empathy maps, we developed the following persona profile:
 
 ![PersonaProfileValentina](https://github.com/user-attachments/assets/e0f6e159-a390-4f05-9f8a-6d75d4229361)
 
-- Last-year student
+### Last-year student
 
 In regard to our last-year student, we took into account mostly Valentina's empathy map, and added a few bits that include other people that may be related to this person. Thus, we have:
 
 ![PersonaProfileValentina](https://github.com/user-attachments/assets/35e03f52-11fd-4488-979d-7d10c5a8719a)
 
-## Planned Solution
+## 5. Planned Solution
 The result of this procedure allows us to propose a mobile application based on the student's needs. Similarly, through the divergence-convergence pattern, we were able to explore a wide variety of ideas and smart features that contribute to solving the student's identified pain points. The pain points identified are:
 
 ### Key Pain Points:
