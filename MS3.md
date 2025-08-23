@@ -186,3 +186,24 @@ The proposed solution is an interactive App that helps students discover and pla
 8. **University Integration:** The system recommends campus-related events and activities that match similar categories.
 
 ![ProposedSolution](https://github.com/user-attachments/assets/bf8f291d-6bc3-4b3b-924d-11d6c4decf14)
+
+# Mockup de Aplicación Móvil
+
+En este diseño buscamos transmitir una experiencia **amigable y divertida**, utilizando una paleta de colores **cálidos y vivos** que invitan al usuario a explorar las diferentes opciones de la aplicación.  
+
+Los botones principales están destacados en tonos **rosados y azules**, lo que facilita la navegación y da un aire dinámico. Además, se incluyen secciones como:
+
+- **Reto Semanal**  
+- **Quiz de Personalidad**  
+- **Mapa interactivo**  
+- **Recomendación del día**
+
+La interfaz combina elementos visuales llamativos con una estructura clara, permitiendo que el usuario encuentre actividades y eventos cercanos de forma sencilla.  
+
+El mapa ofrece una experiencia interactiva, señalando la ubicación de los eventos con íconos divertidos y fáciles de reconocer. También se incluyen recomendaciones como **festivales** y **obras de teatro**, reforzando el carácter social y cultural de la aplicación.
+
+En general, el diseño busca ser **moderno, accesible y entretenido**, generando una experiencia positiva para los usuarios.
+
+<img width="131" height="286" alt="mock up 1" src="https://github.com/user-attachments/assets/aa087edc-b5dc-4035-a487-960d40cac911" />
+<img width="131" height="287" alt="mock up 2" src="https://github.com/user-attachments/assets/f6add422-b5e7-465f-9c5d-f623fe25a3c3" />
+
