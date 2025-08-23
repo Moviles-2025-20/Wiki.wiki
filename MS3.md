@@ -187,22 +187,36 @@ The proposed solution is an interactive App that helps students discover and pla
 
 ![ProposedSolution](https://github.com/user-attachments/assets/bf8f291d-6bc3-4b3b-924d-11d6c4decf14)
 
-# Mockup de Aplicación Móvil
+# Mobile Application Mockup
 
-En este diseño buscamos transmitir una experiencia **amigable y divertida**, utilizando una paleta de colores **cálidos y vivos** que invitan al usuario a explorar las diferentes opciones de la aplicación.  
+This mockup was designed with the purpose of creating a **fun, engaging, and user-friendly experience**. To achieve this, we carefully selected a **vibrant and playful color palette** dominated by shades of blue and pink. These colors are not only visually appealing but also help communicate the personality of the application: **dynamic, social, and interactive**.
 
-Los botones principales están destacados en tonos **rosados y azules**, lo que facilita la navegación y da un aire dinámico. Además, se incluyen secciones como:
+## Design Rationale
 
-- **Reto Semanal**  
-- **Quiz de Personalidad**  
-- **Mapa interactivo**  
-- **Recomendación del día**
+- **Color Scheme**:  
+  The use of warm pinks combined with energetic blues is intentional. Pink conveys friendliness and creativity, while blue adds a sense of trust and clarity. Together, they create a balanced yet cheerful atmosphere that motivates users to explore the app.  
 
-La interfaz combina elementos visuales llamativos con una estructura clara, permitiendo que el usuario encuentre actividades y eventos cercanos de forma sencilla.  
+- **Navigation**:  
+  The layout is designed for **simplicity and intuitiveness**. The main actions (Weekly Challenge, Personality Quiz, Wish Me Luck, and Map) are placed at the center with rounded, colorful buttons that draw immediate attention. This reduces friction and ensures that users can access the most important features without confusion.
 
-El mapa ofrece una experiencia interactiva, señalando la ubicación de los eventos con íconos divertidos y fáciles de reconocer. También se incluyen recomendaciones como **festivales** y **obras de teatro**, reforzando el carácter social y cultural de la aplicación.
+- **Daily Recommendations**:  
+  The "Recommendation of the Day" section provides curated events, highlighted with images and concise descriptions. This gives the app a sense of **personalization** and encourages users to engage with local activities.
 
-En general, el diseño busca ser **moderno, accesible y entretenido**, generando una experiencia positiva para los usuarios.
+- **Nearby Activities**:  
+  The app emphasizes proximity and community by showcasing cultural events, such as theater plays and festivals. Each card includes time, distance, and key details, allowing users to make quick decisions.
+
+- **Interactive Map**:  
+  The second screen integrates a map with **visual markers** to guide users toward events. The map is enhanced with a colorful route line, making it easy to navigate. Below, event descriptions are paired with visuals, strengthening the connection between digital guidance and real-world experiences.
+
+## Overall Concept
+
+The mockup is not only a functional prototype but also a reflection of the app’s **identity and purpose**:  
+- To connect users with nearby activities.  
+- To promote social and cultural interaction.  
+- To make discovery **fun, visual, and engaging**.
+
+By combining a lively color scheme, clear navigation, and interactive elements, the design ensures that users feel motivated to explore, participate, and immerse themselves in new experiences.
+
 
 <img width="131" height="286" alt="mock up 1" src="https://github.com/user-attachments/assets/aa087edc-b5dc-4035-a487-960d40cac911" />
 <img width="131" height="287" alt="mock up 2" src="https://github.com/user-attachments/assets/f6add422-b5e7-465f-9c5d-f623fe25a3c3" />
