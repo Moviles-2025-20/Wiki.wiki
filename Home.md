@@ -9,12 +9,12 @@
 | [MS1](https://github.com/Moviles-2025-20/Wiki/wiki/MS1) | (Optional)August 9th, 5:00 h |
 | [MS2](https://github.com/Moviles-2025-20/Wiki/wiki/MS2) | August 16th, 5:00 h |
 | [MS3](https://github.com/Moviles-2025-20/Wiki/wiki/MS3) | August 23th, 5:00 h |
-| [MS4]() | date |
+| [MS4](https://github.com/Moviles-2025-20/Wiki/wiki/MS4) | Auguts 30th, 5:00 h |
 | [Sprint 1]() | date |
 
 # Repositories
-* Link Swift:
-* Link Flutter:
-* Kanban Board:
+* Link Swift: https://github.com/Moviles-2025-20/Swift
+* Link Flutter: https://github.com/Moviles-2025-20/Flutter
+* Kanban Board: https://github.com/orgs/Moviles-2025-20/projects/6
 
 # Additional Information
