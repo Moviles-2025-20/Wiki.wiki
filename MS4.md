@@ -83,10 +83,14 @@ To better understand the solution and contextualize our surrounding information 
 ### Type 4
 
 * **Which days and times see the highest user engagement on the app?**
-> **Reason:** It generates insights that are especially valuable for third parties, such as campus event organizers or sponsors. By understanding when students are most active on the app, these partners can strategically plan, promote, and time their events to align with peak engagement periods.
+> **Reason:** It helps third parties, like event organizers or sponsors, understand when users are most active. With this insight, they can better schedule and promote events to match peak engagement times.
 
 * **Which are the best and worst rated activities in a month and what are the reasons of this?**
-> **Reason:** It provides valuable performance feedback that can be shared with external activity organizers. By identifying which events were well-received and why others underperformed, organizers can improve future offerings and tailor them to student preferences.
+> **Reason:** This provides organizers with detailed feedback on what users enjoy or dislike. They can use this information to improve event quality and design future activities that better align with student preferences.
 
 ### Type *
+
+* **Which are the most common activity types preferred among the users?**
+> **Reason:** Helps personalize user recommendations based on popular preferences (Type 2), while also offering valuable insights to third parties (e.g., organizers or sponsors) about trending activity types to guide future event planning (Type 4).
+
 ## 6. VD Maps
