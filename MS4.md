@@ -60,11 +60,8 @@ To better understand the solution and contextualize our surrounding information 
 * **What type of events has the user attended most frequently in the past month?**
 > **Reason:** Identifying preferred event types allows the app to personalize suggestions, making it easier for users to discover activities they’re more likely to enjoy.
 
-* **Which filters (e.g., mood, location, duration) does the user most frequently apply when browsing for campus activities?**
-> **Reason:** This information allows the app to motivate the user with progress tracking, reminders, or small rewards, encouraging consistent participation.
-
 * **How many activities from the weekly challenge has the user completed in the last 30 days?**
-> **Reason:** Understanding the user's preferred filters helps personalize the search experience by pre-selecting or highlighting relevant options, making the app faster and more intuitive for daily use.
+> **Reason:** This information allows the app to motivate the user with progress tracking, reminders, or small rewards, encouraging consistent participation.
 
 * **Does the user usually prefer indoor or outdoor activities?**
 > **Reason:** Understanding this preference helps the app filter or prioritize event suggestions that match the user’s comfort or lifestyle.
