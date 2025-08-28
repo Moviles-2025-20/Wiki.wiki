@@ -87,7 +87,7 @@ To better understand the solution and contextualize our surrounding information 
 
 ### Type *
 
-* **Which are the most common activity types preferred among the users?**
+* **Which are the most common activity types preferred among the users in the past month?**
 > **Reason:** Helps personalize user recommendations based on popular preferences (Type 2), while also offering valuable insights to third parties (e.g., organizers or sponsors) about trending activity types to guide future event planning (Type 4).
 
 ## 6. VD Maps
