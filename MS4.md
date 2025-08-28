@@ -40,3 +40,36 @@ To better understand the solution and contextualize our surrounding information 
 | 10 | Students regret missing cultural or recreational events that could enrich their university life. | They focus only on academics or stick to routines. | Add weekly challenges that motivate them to try at least one new event or spot on campus. |
 | 11 | Students don’t know if an event is worth attending because there are no references or reviews. | They avoid going to prevent wasting time. | Add a peer review and rating system for events, including comments, photos, and rankings. |
 | 12 | Indecisive students waste too much time deciding what to do with their free periods. | They overthink until time runs out and end up doing nothing. | Add an “Activity Roulette” (Wish Me Luck) feature that randomly suggests an event based on their filters. |
+
+## 4. Context Canvas
+## 5. Business Questions
+### Type 1
+* **Which are the main exceptions that cause the app to crash per date?**
+> **Reason:** It focuses on identifying internal errors that affect app stability. It uses internal data collected from exception logs to detect recurring crash causes over time. This information is not shown to the user but is essential for the development team to diagnose problems, fix bugs, and ensure a smoother app experience.
+
+* **What is the device type and operating system that causes the most app crashes in the last month?**
+> **Reason:** It investigates technical factors (specifically, device models and OS versions) that contribute to app instability. It relies on crash reports from internal monitoring systems and helps the development team prioritize testing and fixes for problematic configurations. Like all telemetry data, the answer is for internal use only and not intended for end-user interaction.
+
+### Type 2
+
+
+### Type 3
+* **What percentage of users use the “Activity Roulette” feature compared to browsing the activity list manually?**
+> **Reason:** It evaluates how a feature is being used. If adoption is low, the team may consider improving or removing it.
+
+* **What is the average time spent on the map view versus the list view for discovering events?**
+> **Reason:** This helps assess which UI modality is more effective. It’s Type 3 because it supports decisions about enhancing or replacing features based on usage.
+
+* **Which smart features (roulette, reviews, personality quiz) have the lowest interaction rate per user segment?**
+> **Reason:** Identifies underused functionality across personas (e.g., shy students, exchange students). Can lead to UI/UX changes or features changes.
+
+### Type 4
+
+* **Which days and times see the highest user engagement on the app?**
+> **Reason:** It generates insights that are especially valuable for third parties, such as campus event organizers or sponsors. By understanding when students are most active on the app, these partners can strategically plan, promote, and time their events to align with peak engagement periods.
+
+* **Which are the best and worst rated activities in a month and what are the reasons of this?**
+> **Reason:** It provides valuable performance feedback that can be shared with external activity organizers. By identifying which events were well-received and why others underperformed, organizers can improve future offerings and tailor them to student preferences.
+
+### Type *
+## 6. VD Maps
