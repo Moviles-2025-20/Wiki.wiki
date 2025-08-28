@@ -45,10 +45,10 @@ To better understand the solution and contextualize our surrounding information 
 ## 5. Business Questions
 ### Type 1
 * **Which are the main exceptions that cause the app to crash per date?**
-> **Reason:** It focuses on identifying internal errors that affect app stability. It uses internal data collected from exception logs to detect recurring crash causes over time. This information is not shown to the user but is essential for the development team to diagnose problems, fix bugs, and ensure a smoother app experience.
+> **Reason:** It identifies recurring crash errors using internal exception logs to support backend debugging and app stability improvements.
 
 * **What is the device type and operating system that causes the most app crashes in the last month?**
-> **Reason:** It investigates technical factors (specifically, device models and OS versions) that contribute to app instability. It relies on crash reports from internal monitoring systems and helps the development team prioritize testing and fixes for problematic configurations. Like all telemetry data, the answer is for internal use only and not intended for end-user interaction.
+> **Reason:** It analyzes internal crash data to detect device and OS-related issues, helping the team target fixes without involving the end user.
 
 ### Type 2
 
