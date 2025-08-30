@@ -24,7 +24,7 @@ We devised the idea of an application that acts as a database containing the bes
 
 ## 2. Analytics Persona Profile
 
-To understand the needs of a user interested in the data collected through the app (including behaviors, preferences, profiles, and general event information) we created the persona profile of an analytics-oriented user. This persona, Carlos Iriarte, works as a data analyst for the DECA department at Los Andes, and represents the perspective of those who rely on structured information to design, evaluate, and improve campus activities. It is as follows:
+To understand the needs of a user interested in the data collected via the app (including user behaviors, preferences, profiles, and general events data) we designed the persona profile of an analytics-leaning user. Carlos Iriarte is a data analyst for the DECA department at Los Andes. It is as follows:
 
 ![AnalyticsPersonaProfile](https://github.com/user-attachments/assets/ba6b73ff-4c68-448f-b75f-c4380078bd53)
 
