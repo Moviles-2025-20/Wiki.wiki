@@ -59,9 +59,13 @@ The Context Canvas highlights the problem of students’ free time often being s
 Another key element is the integration of Firebase, which not only handles authentication and event storage but also provides analytics and push notifications. These are essential for offering personalized suggestions, sending reminders, and enabling administrators to understand usage trends to improve future features. Finally, practical constraints such as GPS, connectivity, and minimum RAM ensure that the app runs efficiently and remains accessible while delivering secure and relevant recommendations tailored to students’ needs.
 
 ## 5. Business Questions
+
+To ensure the app’s future, we formulated a set of business questions that guide both technical improvements and strategic decisions. These questions are categorized into five types, covering operational reliability, user engagement, feature effectiveness, event evaluation, and third-party relations. By addressing them, the development team can align the app’s functionality with student needs while also considering business sustainability.
+
 ### Type 1
 * **Which are the main exceptions that cause the app to crash per date?**
 > **Reason:** It identifies recurring crash errors using internal exception logs to support backend debugging and app stability improvements.
+
 
 ### Type 2
 * **How many days have passed since the user last interacted with the "Wish Me Luck" roulette feature?**
@@ -87,12 +91,14 @@ Another key element is the integration of Firebase, which not only handles authe
 * **Which smart features (roulette, reviews, personality quiz) have the lowest interaction rate per user segment?**
 > **Reason:** Identifies underused functionality across personas (e.g., shy students, exchange students). Can lead to UI/UX changes or features changes.
 
+
 ### Type 4
 
 * **Which are the best and worst rated activities in a month and what are the reasons of this?**
 > **Reason:** This provides organizers with detailed feedback on what users enjoy or dislike. They can use this information to improve event quality and design future activities that better align with student preferences.
 
-### Type *
+
+### Type * (Type 5)
 
 * **Which are the most common activity types preferred among the users in the past month?**
 > **Reason:** Helps personalize user recommendations based on popular preferences (Type 2), while also offering valuable insights to third parties (e.g., organizers or sponsors) about trending activity types to guide future event planning (Type 4).
