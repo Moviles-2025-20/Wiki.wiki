@@ -1,12 +1,19 @@
-# Micro Sprint 4 Deliverable
-## Index
 - [Micro Sprint 4 Deliverable](#micro-sprint-4-deliverable)
-  + [Index](#index)
-  + [1. Description of the Problem and Solution](#1.-description-of-the-problem-and-solution)
-    - [The Problem](#the-problem)
-    - [Proposed Solution](#proposed-solution)
-  + [2. Analytics Persona Profile](#analytics-persona-profile)
-  + [3. Problems Alternative Solution](#pas-list)
+   * [Index](#index)
+   * [1. Description of the Problem and Solution](#1-description-of-the-problem-and-solution)
+      + [The Problem](#the-problem)
+      + [Proposed Solution](#proposed-solution)
+   * [2. Analytics Persona Profile](#2-analytics-persona-profile)
+   * [3. Problems Alternative Solution](#3-problems-alternative-solution)
+      + [Problems–Alternatives–Solutions (PAS)](#problemsalternativessolutions-pas)
+   * [4. Context Canvas](#4-context-canvas)
+   * [5. Business Questions](#5-business-questions)
+      + [Type 1](#type-1)
+      + [Type 2](#type-2)
+      + [Type 3](#type-3)
+      + [Type 4](#type-4)
+      + [Type *](#type-)
+   * [6. VD Maps](#6-vd-maps)
 
 ## 1. Description of the Problem and Solution
 ### The Problem
