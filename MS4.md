@@ -55,18 +55,12 @@ To better understand the solution and contextualize our surrounding information 
 * **Which are the main exceptions that cause the app to crash per date?**
 > **Reason:** It identifies recurring crash errors using internal exception logs to support backend debugging and app stability improvements.
 
-* **What is the device type and operating system that causes the most app crashes in the last month?**
-> **Reason:** It analyzes internal crash data to detect device and OS-related issues, helping the team target fixes without involving the end user.
-
 ### Type 2
 * **How many days have passed since the user last interacted with the "Wish Me Luck" roulette feature?**
 > **Reason:** Knowing how long it has been since the user used this feature allows the app to suggest it again at the right time, improving engagement through reminders or notifications tailored to their usage behavior.
 
 * **Which filters (e.g., mood, location, duration) does the user most frequently apply when browsing for campus activities?**
 > **Reason:** Understanding the user's preferred filters helps personalize the search experience by pre-selecting or highlighting relevant options, making the app faster and more intuitive for daily use.
-
-* **What type of events has the user attended most frequently in the past month?**
-> **Reason:** Identifying preferred event types allows the app to personalize suggestions, making it easier for users to discover activities they’re more likely to enjoy.
 
 * **How many activities from the weekly challenge has the user completed in the last 30 days?**
 > **Reason:** This information allows the app to motivate the user with progress tracking, reminders, or small rewards, encouraging consistent participation.
@@ -86,9 +80,6 @@ To better understand the solution and contextualize our surrounding information 
 > **Reason:** Identifies underused functionality across personas (e.g., shy students, exchange students). Can lead to UI/UX changes or features changes.
 
 ### Type 4
-
-* **Which days and times see the highest user engagement on the app?**
-> **Reason:** It helps third parties, like event organizers or sponsors, understand when users are most active. With this insight, they can better schedule and promote events to match peak engagement times.
 
 * **Which are the best and worst rated activities in a month and what are the reasons of this?**
 > **Reason:** This provides organizers with detailed feedback on what users enjoy or dislike. They can use this information to improve event quality and design future activities that better align with student preferences.
