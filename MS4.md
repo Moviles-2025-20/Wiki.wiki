@@ -105,4 +105,4 @@ To ensure the app’s future, we formulated a set of business questions that gui
 
 ## 6. VD Maps
 
-![VDMap](https://github.com/user-attachments/assets/ed202344-9aa6-47a3-858c-0e4bf0d11a36)
+![VDMap](https://github.com/user-attachments/assets/35440c10-7f93-4f7a-be74-c1accda9272f)
