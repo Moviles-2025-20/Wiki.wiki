@@ -99,3 +99,5 @@ To better understand the solution and contextualize our surrounding information 
 > **Reason:** Helps personalize user recommendations based on popular preferences (Type 2), while also offering valuable insights to third parties (e.g., organizers or sponsors) about trending activity types to guide future event planning (Type 4).
 
 ## 6. VD Maps
+
+![alt](https://github.com/user-attachments/assets/4afad33f-166a-4195-9899-a703e5d49d82)
