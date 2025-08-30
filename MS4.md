@@ -104,5 +104,23 @@ To ensure the app’s future, we formulated a set of business questions that gui
 > **Reason:** Helps personalize user recommendations based on popular preferences (Type 2), while also offering valuable insights to third parties (e.g., organizers or sponsors) about trending activity types to guide future event planning (Type 4).
 
 ## 6. VD Maps
+Based on the defined business questions, we created a Visualization Data Map (VD Map) that illustrates how each question connects to the data sources and visualizations required to answer them. The data in this VD Map can be fully obtained from the designed solution through the app’s internal databases (Users, Events, and User Interaction & Performance DBs). This ensures that every insight is grounded in the actual usage and behavior captured within the application.
+
+The solution relies on three main databases: Users DB, Events DB, and User Interaction & Performance DB. Each one plays a critical role in answering the business questions and enabling the app to provide both reliable performance and personalized user experiences.
+
+* Users DB: Stores demographic information (e.g., age, program, etc.) as well as personality traits, past preferences, and behavior patterns. This data is key to tailoring recommendations, suggesting relevant activities, and displaying features like “recently used filters” or “preferred activity types.” It provides the backbone for personalization at the individual and segment level.
+
+* Events DB: Contains detailed information about every event, such as type, description, location, schedule, organizer, etc.. This database ensures that all recommendations, comparisons, and rankings are grounded in up-to-date activity information. It also allows the system to categorize events (e.g., indoor vs. outdoor, workshops vs. sports) for both user exploration and strategic analysis.
+
+* User Interaction & Performance DB: Records how users interact with the app (clicks, applied filters, time spent in features) and includes performance data such as crash logs and exceptions. This dual purpose makes it vital: it supports both user experience analysis (e.g., feature usage) and technical stability (e.g., identifying and fixing crashes).
+
+**Note:** In the VD Map, these databases appear more than once. To avoid tangled or overlapping lines, we represented repeated placements of the same database using dotted outlines. These dotted instances are not new data sources; they are visual duplicates placed strategically to improve readability while still pointing back to the same three core databases.
+
 
 ![VDMap](https://github.com/user-attachments/assets/8b180235-96c8-4a17-856e-2476e1d5fff2)
+
+Some clarifications for the map decision:
+
+* Best and worst rated activities: Here the Events DB gives context (what the activity is and who organizes it), while the Interaction & Performance DB provides the “voice of the users” through ratings and reviews. Linking both allows not just identifying which activities score higher or lower, but also understanding the underlying reasons behind those perceptions.
+
+* Most common activity types: All three databases are needed because each plays a unique role: events define what the activities are, users add segmentation details like demographics and preferences, and interactions show real engagement. Without this combination, we’d only know what activities exist or who the users are, but not how different groups actually behave.
