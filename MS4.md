@@ -42,6 +42,7 @@ To better understand the solution and contextualize our surrounding information 
 | 12 | Indecisive students waste too much time deciding what to do with their free periods. | They overthink until time runs out and end up doing nothing. | Add an “Activity Roulette” (Wish Me Luck) feature that randomly suggests an event based on their filters. |
 
 ## 4. Context Canvas
+![contextCanvas](https://github.com/user-attachments/assets/7e796d97-1047-42b7-b7d2-1221354f4dbf)
 ## 5. Business Questions
 ### Type 1
 * **Which are the main exceptions that cause the app to crash per date?**
