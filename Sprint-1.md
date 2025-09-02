@@ -16,7 +16,7 @@ Students can choose to watch short video ads (15–30 seconds) and earn **tokens
 For advertisers, this format guarantees completed views and higher engagement rates compared to traditional ad placements, while giving their brand a positive and rewarding association.
 
 #### Native Ads
-Native ads will appear seamlessly within the app, integrated into sections such as **“Activities Near You”**, **category recommendations**, or **event suggestions**. For example, a local coffee shop might appear as a sponsored option under “Food & Drinks,” or a gym promotion could be featured in “Wellness Activities.”  
+Native ads will appear seamlessly within the app, integrated into sections such as **“Activities Near You”**, **category recommendations**, or **event suggestions**. For example, a local coffee shop might appear as a sponsored option under “Food & Drinks”.
 This keeps the ad experience relevant and useful, helping students discover new options while businesses gain contextual exposure in the right categories.
 
 #### Why this model works
