@@ -34,7 +34,7 @@ Additionally, the **Rewarded Ads system** turns engagement into real benefits. B
 In short, the app transforms idle moments into **opportunities for fun, learning, and social connection**, making every free period more productive and enjoyable.
 
 
-## 8 Functional scenarios
+# 8. FS (Functional Scenarios)
 
 |id |Title | Precondition | Scenario | Interaction |
 |----|---------|-------------|----------|----------|
@@ -51,14 +51,14 @@ In short, the app transforms idle moments into **opportunities for fun, learning
 |11|Registration | User has the app installed and internet access is available. | As a new user, I want to register an account, so that I can access the app, save my preferences, and participate in activities. | User fills in the registration form and submits it, the system validates the input, creates the account if valid, and sends a confirmation via email|
 |12| | | | |
 
-### 9 QS quality scenarios
-|id |Scenario name | Quality attributes |  app status and context | changes in the context | System reaction |
+# 9. QS (Quality Scenarios)
+|id |Scenario name | Quality attributes | App status and context | Changes in the context | System reaction |
 |----|---------|-------------|----------|----------|----------|
 |1|  |  |  |  |  |
 |2|  |  |  |  |  |
 |3|  |  |  |  |  |
 |4|  |  |  |  |  |
-|5|  |  |  |  |  |
+|5| Device's battery is drained while user is leaving a review | Resilience, data integrity | A review is being left on the app, thus the review panel is active and then it shuts down | The phone where the review was being left runs out of battery, turning the device off | To secure data, a background copy of the current app state is created periodically to avoid data losses (small changes, whenever possible, stored on-device) |
 |6|  |  |  |  |  |
 |7|  |  |  |  |  |
 |8|  |  |  |  |  |
