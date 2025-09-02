@@ -1,7 +1,27 @@
 ## 1. Problem details
 ### 1.1 Problem
+
+Free periods are usually a good thing for students; whether it is used to have lunch, study or spend quality time with friends. However, we noticed that after a while of students repeating the exact same tasks, these become repetitive and usually not fulfilling. Thus, an activity-seeker or a database containing possible things you could do during free periods around campus. Essentially, somewhere plans and possibilities could be categorized and catalogued for the comfort of students in the search of the best thing to do during a free period for as long as it may be.
+
 ### 1.2 Proposed Solution
+
+We devised the idea of an application that acts as a database containing the best places, activities and events that occur around and in campus, utilizing personalized profiling to understand what the user would likely be interested in when looking for the ideal plan. We propose to develop a user-friendly app for iOS and Android aimed at students. We decided to make interactive features, like the search bar, the list of activities, detailed information for each addition to the database of activities and reviews of users who have already participated in these. Ideally, a map feature to locate and navigate towards the activity would also be implemented, and a scheduler to look for coinciding periods for your group of friends to participate in an event of your choosing. Thus, we proposed the application that could potentially solve these issues thoroughly by proposing and recommending these activities on the daily and being accessible and intuitive in its usage.
+
 ### 1.3 Revenue Model
+
+Our revenue model focuses on implementing advertising strategies that are non-intrusive, engaging, and valuable for both users and advertisers. We propose two main pillars: **Rewarded Video Ads** and **Native Ads**, designed to enhance the student experience while generating revenue for the platform.
+
+#### Rewarded Video Ads
+This feature allows users to voluntarily watch a short video advertisement (typically 15–30 seconds) in exchange for **tokens** within the app. These tokens can be redeemed for real benefits, such as discount coupons at campus cafés, event tickets, or exclusive promotions.  
+The user flow is simple: the student chooses to watch an ad, earns tokens, and later redeems them in the rewards section. This system encourages engagement without interrupting the experience, as participation is optional and reward-driven. Advertisers benefit because the model guarantees completed views, delivering higher impact and stronger engagement compared to traditional ad formats.
+
+#### Native Ads
+Native ads will seamlessly blend into the activity feed, appearing as **“sponsored suggestions”**. For example, a local café could appear as a recommended option in the “Food & Drinks” category, or a cultural event might show up in the suggested plans for the afternoon.  
+This approach maintains visual consistency within the app and avoids disrupting navigation, making ads feel like useful content rather than intrusive banners. Users discover new and relevant options, while businesses gain higher visibility in the right context.
+
+#### Why this model works
+This strategy monetizes the platform without imposing paywalls or mandatory subscriptions, while giving users tangible rewards and preserving a smooth experience. At the same time, advertisers gain effective segmentation by interest, location, and time, ensuring high return on their advertising investment.
+
 ### 1.4 Value proposal
 ### 1.5 Functional scenarios
 
