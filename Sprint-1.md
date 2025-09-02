@@ -34,7 +34,7 @@ Additionally, the **Rewarded Ads system** turns engagement into real benefits. B
 In short, the app transforms idle moments into **opportunities for fun, learning, and social connection**, making every free period more productive and enjoyable.
 
 
-### 1.5 Functional scenarios
+## 8 Functional scenarios
 
 |id |Title | Precondition | Scenario | Interaction |
 |----|---------|-------------|----------|----------|
@@ -50,3 +50,21 @@ In short, the app transforms idle moments into **opportunities for fun, learning
 |10| Login | User has a registered account and the app is installed. | As a user, I want to log in to the app, so that I can access my personal account, preferences, and saved activities. | User enters their username/email and password, the system verifies credentials and grants access if they are correct or shows an error message if they are invalid. |
 |11|Registration | User has the app installed and internet access is available. | As a new user, I want to register an account, so that I can access the app, save my preferences, and participate in activities. | User fills in the registration form and submits it, the system validates the input, creates the account if valid, and sends a confirmation via email|
 |12| | | | |
+
+### 9 QS quality scenarios
+|id |Scenario name | Quality attributes |  app status and context | changes in the context | System reaction |
+|----|---------|-------------|----------|----------|----------|
+|1|  |  |  |  |  |
+|1|  |  |  |  |  |
+|1|  |  |  |  |  |
+|1|  |  |  |  |  |
+|1|  |  |  |  |  |
+|1|  |  |  |  |  |
+|1|  |  |  |  |  |
+|1|  |  |  |  |  |
+|1|  |  |  |  |  |
+|1|  |  |  |  |  |
+|1|  |  |  |  |  |
+|1|  |  |  |  |  |
+
+
