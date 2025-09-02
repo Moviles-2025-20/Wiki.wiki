@@ -55,16 +55,16 @@ In short, the app transforms idle moments into **opportunities for fun, learning
 |id |Scenario name | Quality attributes |  app status and context | changes in the context | System reaction |
 |----|---------|-------------|----------|----------|----------|
 |1|  |  |  |  |  |
-|1|  |  |  |  |  |
-|1|  |  |  |  |  |
-|1|  |  |  |  |  |
-|1|  |  |  |  |  |
-|1|  |  |  |  |  |
-|1|  |  |  |  |  |
-|1|  |  |  |  |  |
-|1|  |  |  |  |  |
-|1|  |  |  |  |  |
-|1|  |  |  |  |  |
-|1|  |  |  |  |  |
+|2|  |  |  |  |  |
+|3|  |  |  |  |  |
+|4|  |  |  |  |  |
+|5|  |  |  |  |  |
+|6|  |  |  |  |  |
+|7|  |  |  |  |  |
+|8|  |  |  |  |  |
+|9|  |  |  |  |  |
+|10|  |  |  |  |  |
+|11|  |  |  |  |  |
+|12|  |  |  |  |  |
 
 
