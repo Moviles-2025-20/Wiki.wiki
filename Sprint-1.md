@@ -23,7 +23,16 @@ This keeps the ad experience relevant and useful, helping students discover new 
 This approach monetizes the app without creating paywalls or complex in-app purchase systems. It provides tangible rewards for students through campus partnerships and gives advertisers precise targeting by location, category, and user interest—resulting in higher engagement and measurable impact.
 
 
-### 1.4 Value proposal
+### 1.4 Value Proposal
+
+Our value proposal focuses on creating an engaging and practical solution for students looking to make the most out of their free time on campus. The application provides a **centralized, easy-to-use platform** that curates activities, events, and places based on user preferences and location, helping students discover new and meaningful experiences rather than repeating the same routines.
+
+By integrating features like personalized recommendations, categorized activities, and contextual ads, the app ensures that students not only find something to do but also **discover opportunities they wouldn’t have known about otherwise**. Additionally, through **Rewarded Ads**, users gain real benefits such as discounts at campus stores, making the experience both enjoyable and rewarding.
+
+For advertisers and campus businesses, the app offers **highly targeted exposure** to an active and relevant audience, ensuring that promotions are shown in the right context—such as in “Activities Near You” or within related categories. This creates a win-win ecosystem where students maximize their free time and businesses increase visibility and engagement without intrusive advertising.
+
+In essence, our proposal delivers **convenience, personalization, and value** for students, while offering **measurable results and brand alignment** for businesses and event organizers.
+
 ### 1.5 Functional scenarios
 
 |id |Title | Precondition | Scenario | Interaction |
