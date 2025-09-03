@@ -1,9 +1,17 @@
-## 1. Problem details
-### 1.1 Problem
+# **Sprint 1– Solution context and design**
+
+## Index
+[1. Problem details](#1)
+> [1.1 Problem](#11)
+> [1.2 Proposed Solution](#12)
+
+## <a id="1"></a>  1. Problem details
+### <a id="11"></a> 1.1 Problem
+
 
 Free periods are usually a good thing for students; whether it is used to have lunch, study or spend quality time with friends. However, we noticed that after a while of students repeating the exact same tasks, these become repetitive and usually not fulfilling. Thus, an activity-seeker or a database containing possible things you could do during free periods around campus. Essentially, somewhere plans and possibilities could be categorized and catalogued for the comfort of students in the search of the best thing to do during a free period for as long as it may be.
 
-### 1.2 Proposed Solution
+### <a id="12"></a> 1.2 Proposed Solution
 
 We devised the idea of an application that acts as a database containing the best places, activities and events that occur around and in campus, utilizing personalized profiling to understand what the user would likely be interested in when looking for the ideal plan. We propose to develop a user-friendly app for iOS and Android aimed at students. We decided to make interactive features, like the search bar, the list of activities, detailed information for each addition to the database of activities and reviews of users who have already participated in these. Ideally, a map feature to locate and navigate towards the activity would also be implemented, and a scheduler to look for coinciding periods for your group of friends to participate in an event of your choosing. Thus, we proposed the application that could potentially solve these issues thoroughly by proposing and recommending these activities on the daily and being accessible and intuitive in its usage.
 
