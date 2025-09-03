@@ -12,11 +12,14 @@
 + [2. PAS (Problems, Alternatives, Solutions)](#2)
 + [3. Context Canvas](#3)
 + [4. Persona Profiles](#4)
-  - [4.1. Persona Profile 1](#41)
-  - [4.2. Persona Profile 2](#42)
-  - [4.3. Persona Profile 3](#43)
   - [4.4. Persona Profile 4](#44)
 + [5. Empathy Maps](#5)
+  - [5.1. Empathy Map 1](#51)
+  - [5.2. Empathy Map 1](#52)
+  - [5.3. Empathy Map 1](#53)
+  - [5.4. Empathy Map 1](#54)
+  - [5.5. Empathy Map 1](#55)
+  - [5.6. Empathy Map 1](#56)
 + [6. Business Questions](#6)
 + [7. VD Map](#7)
 + [8. FS (Functional Scenarios)](#8)
@@ -80,29 +83,49 @@ In short, the app transforms idle moments into **opportunities for fun, learning
 
 # <a id="4"></a> 4. Persona Profiles
 
-The following six empathy maps, each one corresponding to a different prospective user, are presented below. Each map was developed based on interviews and team insights, using the official template provided by the course. The maps reflect diverse user types with different needs, behaviors, and expectations regarding how they spend their free time on campus. These perspectives helped us better understand our potential users and identify key opportunities to guide the design process.
-
-## <a id="41"></a> 4.1. Empathy Map 1 - Valentina Rodriguez
-Based on Valentina Rodriguez - Seventh semester student that lives somewhat far away and likes to go out and get to know other people. She desires to enjoy her last year of university to the maximum, but doesn't often know how. With this in mind, here's an empathy map for Valentina, given the application context:
-
-![EmpathyMapValentina](https://github.com/user-attachments/assets/6356e215-b723-4fa9-b6db-68c6b0bc6be5)
-
-## <a id="42"></a> 4.2. Empathy Map 2 - Daniel Muñoz
-Based on Daniel Muñoz – First semester student, new on campus with few friends. He wants to explore university life, meet people, and find activities that help him feel part of the community. With this in mind, here is an empathy map for Daniel, given the application context:
-
-![EmpathyMapDaniel](https://github.com/user-attachments/assets/6b4265a9-10e3-4cae-b9a6-3a14503c1837)
-
-## <a id="43"></a> 4.3. Empathy Map 3 - Andres Diaz
-Based on Andres Diaz – First semester student, new on campus. He wants to try new activities and spend his free time as productive as possible, but he doesn't find information on how to do it. With this in mind, here is an empathy map for Andres, given the application context:
-
-![EmpathyMapAndres](https://github.com/user-attachments/assets/82f742aa-1af0-481e-870e-38746b1ef0ef)
-
 ## <a id="44"></a> 4.4. Empathy Map 4 - Carlos Iriarte
 To understand the needs of a user interested in the data collected via the app (including user behaviors, preferences, profiles, and general events data) we designed the persona profile of an analytics-leaning user. Carlos Iriarte is a data analyst for the DECA department at Los Andes. It is as follows:
 
 ![AnalyticsPersonaProfile](https://github.com/user-attachments/assets/ba6b73ff-4c68-448f-b75f-c4380078bd53)
 
 # <a id="5"></a> 5. Empathy Maps
+
+The following six empathy maps, each one corresponding to a different prospective user, are presented below. Each map was developed based on interviews and team insights, using the official template provided by the course. The maps reflect diverse user types with different needs, behaviors, and expectations regarding how they spend their free time on campus. These perspectives helped us better understand our potential users and identify key opportunities to guide the design process.
+
+## <a id="51"></a> 5.1. Empathy Map 1 - Valentina Rodriguez (Juan Esteban Vasquez)
+Based on Valentina Rodriguez - Seventh semester student that lives somewhat far away and likes to go out and get to know other people. She desires to enjoy her last year of university to the maximum, but doesn't often know how. With this in mind, here's an empathy map for Valentina, given the application context:
+
+![EmpathyMapValentina](https://github.com/user-attachments/assets/6356e215-b723-4fa9-b6db-68c6b0bc6be5)
+
+## <a id="52"></a> 5.2. Empathy Map 2 - Daniel Muñoz (Natalia Villegas)
+
+Based on Daniel Muñoz – First semester student, new on campus with few friends. He wants to explore university life, meet people, and find activities that help him feel part of the community. With this in mind, here is an empathy map for Daniel, given the application context:
+
+![EmpathyMapDaniel](https://github.com/user-attachments/assets/6b4265a9-10e3-4cae-b9a6-3a14503c1837)
+
+## <a id="53"></a> 5.3. Empathy Map 3 - Andres Diaz (Gabriela Zambrano)
+
+Based on Andres Diaz – First semester student, new on campus. He wants to try new activities and spend his free time as productive as possible, but he doesn't find information on how to do it. With this in mind, here is an empathy map for Andres, given the application context:
+
+![EmpathyMapAndres](https://github.com/user-attachments/assets/82f742aa-1af0-481e-870e-38746b1ef0ef)
+
+## <a id="54"></a> 5.4. Empathy Map 4 - Anne Dubois (María José Mantilla)
+
+Based on Anne Dubois - Fifth semester student, new on campus doing her exchange semester in university of Los Andes. She is going to stay here only for one semester so she wants to make the most of her time here, by connecting with new people, trying different activities and discovering the university. However, because she hasn't been here before she doesn't know what to do or where to find information about it. 
+
+![EmpathyMapAnne](https://github.com/user-attachments/assets/5f5b881f-e498-4809-b7a2-92614b330cbb)
+
+## <a id="55"></a> 5.5. Empathy Map 5 - George Miles (Carol Florido)
+
+Based on George Miles - This empathy map is based on an international student who is studying at Los Andes University. The student often has free time between classes and wants to make the most of it by exploring, attending cultural events, and connecting with the environment. However, language barriers, scattered information, and lack of clear guidance make it challenging to know where to go or what to do. Based on the previous context, here is an empathy map for George.
+
+![EmpathyMapGeorge](https://github.com/user-attachments/assets/633d293c-2812-402a-aa68-f9f199a90b94)
+
+## <a id="56"></a> 5.6. Empathy Map 6 - Maria Juliana (Anderson Arévalo)
+
+Based on Maria Juliana - She's  22 years old Biomedical Engineering student in her last semester who lives far from campus and drives to university. She enjoys painting, singing, and playing sports like volleyball and tennis. Although she has a lot of free time due to a light schedule, she often struggles to decide how to use it. She values cultural and innovative events at the university but tends to miss them when her friends aren’t interested or the timing doesn’t work. With this in mind, here’s an empathy map for Maria Juliana, given the application context:
+
+![EmpathyMapJuliana](https://github.com/user-attachments/assets/0b22813f-c5c6-4cbf-8f7e-609dd3ec6afa)
 
 # <a id="6"></a> 6. Business Questions
 
