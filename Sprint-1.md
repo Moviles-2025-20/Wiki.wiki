@@ -2,8 +2,22 @@
 
 ## Index
 [1. Problem details](#1)
+
 > [1.1 Problem](#11)
+
 > [1.2 Proposed Solution](#12)
+
+> [1.3 Revenue Model](#13)
+
+> [1.4 Value Proposal](#14)
+
+[8. FS (Functional Scenarios)](#8)
+
+[9. QS (Quality Scenarios)](#9)
+
+
+
+
 
 ## <a id="1"></a>  1. Problem details
 ### <a id="11"></a> 1.1 Problem
@@ -15,11 +29,11 @@ Free periods are usually a good thing for students; whether it is used to have l
 
 We devised the idea of an application that acts as a database containing the best places, activities and events that occur around and in campus, utilizing personalized profiling to understand what the user would likely be interested in when looking for the ideal plan. We propose to develop a user-friendly app for iOS and Android aimed at students. We decided to make interactive features, like the search bar, the list of activities, detailed information for each addition to the database of activities and reviews of users who have already participated in these. Ideally, a map feature to locate and navigate towards the activity would also be implemented, and a scheduler to look for coinciding periods for your group of friends to participate in an event of your choosing. Thus, we proposed the application that could potentially solve these issues thoroughly by proposing and recommending these activities on the daily and being accessible and intuitive in its usage.
 
-### 1.3 Revenue Model
+### <a id="13"></a> 1.3 Revenue Model
 
 Our revenue model is based on integrating advertising in a way that feels natural, rewarding, and valuable for students while offering strong opportunities for advertisers. The two main strategies are **Rewarded Video Ads** and **Native Ads**, both designed to enhance the user experience without interruptions.
 
-#### Rewarded Video Ads
+### <a id="14"></a> 1.4 Rewarded Video Ads
 Students can choose to watch short video ads (15–30 seconds) and earn **tokens** as a reward. These tokens can later be **redeemed at participating stores on campus** for benefits like discounts, special deals, or free items. This approach motivates students to engage with ads voluntarily, ensuring they see real value in their participation.  
 For advertisers, this format guarantees completed views and higher engagement rates compared to traditional ad placements, while giving their brand a positive and rewarding association.
 
@@ -42,7 +56,7 @@ Additionally, the **Rewarded Ads system** turns engagement into real benefits. B
 In short, the app transforms idle moments into **opportunities for fun, learning, and social connection**, making every free period more productive and enjoyable.
 
 
-# 8. FS (Functional Scenarios)
+# <a id="8"></a> 8. FS (Functional Scenarios)
 
 |id |Title | Precondition | Scenario | Interaction |
 |----|---------|-------------|----------|----------|
@@ -59,7 +73,7 @@ In short, the app transforms idle moments into **opportunities for fun, learning
 |11|Registration | User has the app installed and internet access is available. | As a new user, I want to register an account, so that I can access the app, save my preferences, and participate in activities. | User fills in the registration form and submits it, the system validates the input, creates the account if valid, and sends a confirmation via email|
 |12| | | | |
 
-# 9. QS (Quality Scenarios)
+# <a id="9"></a> 9. QS (Quality Scenarios)
 |id |Scenario name | Quality attributes | App status and context | Changes in the context | System reaction |
 |----|---------|-------------|----------|----------|----------|
 |1|Protect personal information| Security, privacy | A user adds their personal information, schedule, preferences and favorites| A user adds personal information such as University schedule or contact information. | Data is encrypted at saved and not shared with third parties without consent.|
