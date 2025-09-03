@@ -55,7 +55,7 @@ In short, the app transforms idle moments into **opportunities for fun, learning
 |id |Scenario name | Quality attributes | App status and context | Changes in the context | System reaction |
 |----|---------|-------------|----------|----------|----------|
 |1|Protect personal information| Security, privacy | A user adds their personal information, schedule, preferences and favorites| A user adds personal information such as University schedule or contact information. | Data is encrypted at saved and not shared with third parties without consent.|
-|2|  |  |  |  |  |
+|2| Secure login | Security | User logs in with credentials. |Credentials are incorrect or system detects suspicious activity. |  The system rejects the login, but displays an alert about incorrect credentials. The system allows the user to log in again, but sends a notification of possible suspicious activity to their contact information. |
 |3|  |  |  |  |  |
 |4|  |  |  |  |  |
 |5| Device's battery is drained while user is leaving a review | Resilience, data integrity | A review is being left on the app, thus the review panel is active and then it shuts down | The phone where the review was being left runs out of battery, turning the device off | To secure data, a background copy of the current app state is created periodically to avoid data losses (small changes, whenever possible, stored on-device) |
