@@ -160,6 +160,9 @@ To ensure the app’s future, we formulated a set of business questions that gui
 * **Which smart features (roulette, reviews, personality quiz) have the lowest interaction rate per user segment?**
 > **Reason:** Identifies underused functionality across personas (e.g., shy students, exchange students). Can lead to UI/UX changes or features changes.
 
+* **What percentage of users interact with  reviews before joining an event?**
+> **Reason:** Shows the importance of user-generated content in decision-making.
+
 
 ### Type 4
 
