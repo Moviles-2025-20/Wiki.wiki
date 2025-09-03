@@ -76,6 +76,10 @@ In short, the app transforms idle moments into **opportunities for fun, learning
 
 # <a id="4"></a> 4. Persona Profiles
 
+To understand the needs of a user interested in the data collected via the app (including user behaviors, preferences, profiles, and general events data) we designed the persona profile of an analytics-leaning user. Carlos Iriarte is a data analyst for the DECA department at Los Andes. It is as follows:
+
+![AnalyticsPersonaProfile](https://github.com/user-attachments/assets/ba6b73ff-4c68-448f-b75f-c4380078bd53)
+
 # <a id="5"></a> 5. Empathy Maps
 
 # <a id="6"></a> 6. Business Questions
