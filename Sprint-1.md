@@ -59,9 +59,9 @@ In short, the app transforms idle moments into **opportunities for fun, learning
 |3|  |  |  |  |  |
 |4|  |  |  |  |  |
 |5| Device's battery is drained while user is leaving a review | Resilience, data integrity | A review is being left on the app, thus the review panel is active and then it shuts down | The phone where the review was being left runs out of battery, turning the device off | To secure data, a background copy of the current app state is created periodically to avoid data losses (small changes, whenever possible, stored on-device) |
-|6|  |  |  |  |  |
-|7|  |  |  |  |  |
-|8|  |  |  |  |  |
+|6| User is unsure of what they want to do today | Usability, predictability | The app is currently running as expected and on its home screen | After logging in, the user finds themselves unable to decide on what to do, searching the app and starting to get fed up | The app needs to check for elapsed time, the amount of activity detailed seen and time spent scrolling and act when appropriate to suggest an activity based on preferences, previously collected data and more to avoid boredom |
+|7| The window where the application is being shown was expanded by the user | Performance, resilience, responsiveness | The application was put on a small screen due to being used for multitasking in the current device (like in iPad OS) | The window was expanded because the user no longer needed the other app that was open | The application must respond correctly to being resized and adapt perfectly to its new format |
+|8| App opens up and needs to load its data | Performance, availability | The application was not launched as of that moment of the day and its data is not currently in the devices RAM | The user decides to open up the app to check available activities around them | The app must load as fast as is possible to avoid "rage-quitting" the app for not loading as fast as expected (this clearly depends on the device, but optimizing it to work as fast as possible on the current device is necessary) |
 |9|  |  |  |  |  |
 |10|  |  |  |  |  |
 |11|  |  |  |  |  |
