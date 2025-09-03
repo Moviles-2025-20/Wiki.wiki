@@ -129,6 +129,50 @@ Based on Maria Juliana - She's  22 years old Biomedical Engineering student in h
 
 # <a id="6"></a> 6. Business Questions
 
+To ensure the app’s future, we formulated a set of business questions that guide both technical improvements and strategic decisions. These questions are categorized into five types, covering operational reliability, user engagement, feature effectiveness, event evaluation, and third-party relations. By addressing them, the development team can align the app’s functionality with student needs while also considering business sustainability.
+
+### Type 1
+* **Which are the main exceptions that cause the app to crash per date?**
+> **Reason:** It identifies recurring crash errors using internal exception logs to support backend debugging and app stability improvements.
+
+
+### Type 2
+* **How many days have passed since the user last interacted with the "Wish Me Luck" roulette feature?**
+> **Reason:** Knowing how long it has been since the user used this feature allows the app to suggest it again at the right time, improving engagement through reminders or notifications tailored to their usage behavior.
+
+* **Which filters (e.g., mood, location, duration) does the user most frequently apply when browsing for campus activities?**
+> **Reason:** Understanding the user's preferred filters helps personalize the search experience by pre-selecting or highlighting relevant options, making the app faster and more intuitive for daily use.
+
+* **How many activities from the weekly challenge has the user completed in the last 30 days?**
+> **Reason:** This information allows the app to motivate the user with progress tracking, reminders, or small rewards, encouraging consistent participation.
+
+* **Does the user usually prefer indoor or outdoor activities?**
+> **Reason:** Understanding this preference helps the app filter or prioritize event suggestions that match the user’s comfort or lifestyle.
+
+
+### Type 3
+* **What percentage of users use the “Activity Roulette” feature compared to browsing the activity list manually?**
+> **Reason:** It evaluates how a feature is being used. If adoption is low, the team may consider improving or removing it.
+
+* **What is the average time spent on the map view versus the list view for discovering events?**
+> **Reason:** This helps assess which UI modality is more effective. It’s Type 3 because it supports decisions about enhancing or replacing features based on usage.
+
+* **Which smart features (roulette, reviews, personality quiz) have the lowest interaction rate per user segment?**
+> **Reason:** Identifies underused functionality across personas (e.g., shy students, exchange students). Can lead to UI/UX changes or features changes.
+
+
+### Type 4
+
+* **Which are the best and worst rated activities in a month and what are the reasons of this?**
+> **Reason:** This provides organizers with detailed feedback on what users enjoy or dislike. They can use this information to improve event quality and design future activities that better align with student preferences.
+
+
+### Type * (Type 5)
+
+* **Which are the most common activity types preferred among the users in the past month?**
+> **Reason:** Helps personalize user recommendations based on popular preferences (Type 2), while also offering valuable insights to third parties (e.g., organizers or sponsors) about trending activity types to guide future event planning (Type 4).
+
+
 # <a id="7"></a> 7. VD Map
 
 # <a id="8"></a> 8. FS (Functional Scenarios)
