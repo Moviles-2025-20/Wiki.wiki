@@ -54,7 +54,7 @@ In short, the app transforms idle moments into **opportunities for fun, learning
 # 9. QS (Quality Scenarios)
 |id |Scenario name | Quality attributes | App status and context | Changes in the context | System reaction |
 |----|---------|-------------|----------|----------|----------|
-|1|  |  |  |  |  |
+|1|Protect personal information| Security, privacy | A user adds their personal information, schedule, preferences and favorites| A user adds personal information such as University schedule or contact information. | Data is encrypted at saved and not shared with third parties without consent.|
 |2|  |  |  |  |  |
 |3|  |  |  |  |  |
 |4|  |  |  |  |  |
