@@ -33,15 +33,15 @@ We devised the idea of an application that acts as a database containing the bes
 
 Our revenue model is based on integrating advertising in a way that feels natural, rewarding, and valuable for students while offering strong opportunities for advertisers. The two main strategies are **Rewarded Video Ads** and **Native Ads**, both designed to enhance the user experience without interruptions.
 
-### <a id="14"></a> 1.4 Rewarded Video Ads
+#### <a id="14"></a> 1.3.1 Rewarded Video Ads
 Students can choose to watch short video ads (15–30 seconds) and earn **tokens** as a reward. These tokens can later be **redeemed at participating stores on campus** for benefits like discounts, special deals, or free items. This approach motivates students to engage with ads voluntarily, ensuring they see real value in their participation.  
 For advertisers, this format guarantees completed views and higher engagement rates compared to traditional ad placements, while giving their brand a positive and rewarding association.
 
-#### Native Ads
+#### 1.3.2 Native Ads
 Native ads will appear seamlessly within the app, integrated into sections such as **“Activities Near You”**, **category recommendations**, or **event suggestions**. For example, a local coffee shop might appear as a sponsored option under “Food & Drinks”.
 This keeps the ad experience relevant and useful, helping students discover new options while businesses gain contextual exposure in the right categories.
 
-#### Why this model works
+#### 1.3.3 Why this model works
 This approach monetizes the app without creating paywalls or complex in-app purchase systems. It provides tangible rewards for students through campus partnerships and gives advertisers precise targeting by location, category, and user interest—resulting in higher engagement and measurable impact.
 
 
