@@ -1,6 +1,6 @@
-# **Sprint 1– Solution context and design**
-
+# <a id="0"></a> **Sprint 1– Solution context and design**
 ## Index
+[Sprint 1 - Home](#0)
 + [1. Problem details](#1)
   - [1.1 Problem](#11)
   - [1.2 Proposed Solution](#12)
@@ -17,9 +17,7 @@
 + [7. VD Map](#7)
 + [8. FS (Functional Scenarios)](#8)
 + [9. QS (Quality Scenarios)](#9)
-+ [Ethics Video](#10)
-
-
++ [10. Ethics Video](#10)
 
 ## <a id="1"></a>  1. Problem details
 ### <a id="11"></a> 1.1 Problem
@@ -74,6 +72,16 @@ In short, the app transforms idle moments into **opportunities for fun, learning
 | 11 | Students don’t know if an event is worth attending because there are no references or reviews. | They avoid going to prevent wasting time. | Add a peer review and rating system for events, including comments, photos, and rankings. |
 | 12 | Indecisive students waste too much time deciding what to do with their free periods. | They overthink until time runs out and end up doing nothing. | Add an “Activity Roulette” (Wish Me Luck) feature that randomly suggests an event based on their filters. |
 
+# <a id="3"></a> 3. Context Canvas
+
+# <a id="4"></a> 4. Persona Profiles
+
+# <a id="5"></a> 5. Empathy Maps
+
+# <a id="6"></a> 6. Business Questions
+
+# <a id="7"></a> 7. VD Map
+
 # <a id="8"></a> 8. FS (Functional Scenarios)
 
 |id |Title | Precondition | Scenario | Interaction |
@@ -107,4 +115,4 @@ In short, the app transforms idle moments into **opportunities for fun, learning
 |11|  |  |  |  |  |
 |12|  |  |  |  |  |
 
-
+# <a id="10"></a> 10. Ethics Video
