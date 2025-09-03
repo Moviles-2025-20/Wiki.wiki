@@ -10,10 +10,14 @@
     * [1.3.3 Why this model works](#133)
   - [1.4 Value Proposal](#14)
 + [2. PAS (Problems, Alternatives, Solutions)](#2)
++ [3. Context Canvas](#3)
++ [4. Persona Profiles](#4)
++ [5. Empathy Maps](#5)
++ [6. Business Questions](#6)
++ [7. VD Map](#7)
 + [8. FS (Functional Scenarios)](#8)
 + [9. QS (Quality Scenarios)](#9)
-
-
++ [Ethics Video](#10)
 
 
 
