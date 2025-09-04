@@ -1,4 +1,4 @@
-# <a id="0"></a> **Sprint 1– Solution context and design**
+# <a id="0"></a> **Sprint 1 – Solution context and design**
 ## Index
 [Sprint 1 - Home](#0)
 + [1. Problem details](#1)
