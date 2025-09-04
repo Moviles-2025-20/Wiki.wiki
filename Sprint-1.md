@@ -219,7 +219,7 @@ NEW
 
 NEW
 * **Which filters (e.g., cost, location, duration) are most frequently applied before users mark an event as favorite?**
-> **Reason:** Helps personalize user recommendations by prioritizing the filters that matter most in decision-making (Type 2), while also offering valuable insights to third parties (e.g., organizers or sponsors) about which event attributes—such as affordability, proximity, or timing—are driving student interest (Type 4).
+> **Reason:** Helps personalize user recommendations by prioritizing the filters that matter most in decision-making (Type 2), while also offering valuable insights to third parties (e.g., organizers or sponsors) about which event attributes (e.g.affordability, proximity, or timing—are) driving student interest (Type 4).
 
 
 # <a id="7"></a> 7. VD Map
