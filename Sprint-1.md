@@ -80,6 +80,13 @@ In short, the app transforms idle moments into **opportunities for fun, learning
 | 12 | Indecisive students waste too much time deciding what to do with their free periods. | They overthink until time runs out and end up doing nothing. | Add an “Activity Roulette” (Wish Me Luck) feature that randomly suggests an event based on their filters. |
 
 # <a id="3"></a> 3. Context Canvas
+To better show the environment and structure of our proposed solution, we designed a Context Canvas for the selected problem. The image is high-resolution and can be zoomed in. To take a better look at the image, left-click on it and select “Open image in new tab.”
+
+![contextCanvas](https://github.com/user-attachments/assets/7e796d97-1047-42b7-b7d2-1221354f4dbf)
+
+The Context Canvas highlights the problem of students’ free time often being spent on repetitive activities and proposes a platform that helps them easily discover diverse and engaging events on campus. It outlines the app’s core features, technical requirements, constraints, and backend services. For instance, we included a comment and photo section, which requires access to the phone’s camera and gallery so that students can share authentic reviews and experiences of activities, adding a more personal and trustworthy layer to the app.
+
+Another key element is the integration of Firebase, which not only handles authentication and event storage but also provides analytics and push notifications. These are essential for offering personalized suggestions, sending reminders, and enabling administrators to understand usage trends to improve future features. Finally, practical constraints such as GPS, connectivity, and minimum RAM ensure that the app runs efficiently and remains accessible while delivering secure and relevant recommendations tailored to students’ needs.
 
 # <a id="4"></a> 4. Persona Profiles
 
