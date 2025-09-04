@@ -89,7 +89,32 @@ The Context Canvas highlights the problem of students’ free time often being s
 Another key element is the integration of Firebase, which not only handles authentication and event storage but also provides analytics and push notifications. These are essential for offering personalized suggestions, sending reminders, and enabling administrators to understand usage trends to improve future features. Finally, practical constraints such as GPS, connectivity, and minimum RAM ensure that the app runs efficiently and remains accessible while delivering secure and relevant recommendations tailored to students’ needs.
 
 # <a id="4"></a> 4. Persona Profiles
+Following the class guidelines, we developed a total of three personas, each representing a key user group for our solution. These personas were created using the course-provided template and based on the empathy maps our team constructed earlier in the process. Each persona captures unique characteristics, motivations, goals, and pain points identified during the previous phase.
 
+
+### First-semester student 
+
+Taking into account Daniel and Andres' empathy maps, we developed the following persona profile:
+
+* Andres is an 18-year-old student in his first semester at the university. Friendly and proactive, he wants to make the most of his early university experience by exploring opportunities, meeting people, and trying new activities.
+
+![PersonaProfileAndres](https://github.com/user-attachments/assets/652cc4a8-80e7-4718-a662-b03f67fc1a75)
+
+### Exchange student
+
+Considering Anne and George' empathy maps, we developed the following persona profile:
+
+* Fatima is a 21-year-old law student from the US currently doing an exchange semester. She's extroverted and curious, eager to dive into new experiences and explore local culture. She seeks meaningful academic and cultural activities but finds it hard to locate up-to-date, reliable information.
+
+![PersonaProfileValentina](https://github.com/user-attachments/assets/e0f6e159-a390-4f05-9f8a-6d75d4229361)
+
+### Last-year student
+
+In regard to our last-year student, we took into account mostly Valentina's empathy map, and added a few bits that include other people that may be related to this person. Thus, we have:
+
+* Valentina is in her seventh semester of a biology major and wants to make the most of her last year at university. She loves going out and socializing but lives far from campus and often misses out on events due to scattered or incomplete information.
+
+![PersonaProfileValentina](https://github.com/user-attachments/assets/35e03f52-11fd-4488-979d-7d10c5a8719a)
 ## <a id="44"></a> 4.4. Empathy Map 4 - Carlos Iriarte
 To understand the needs of a user interested in the data collected via the app (including user behaviors, preferences, profiles, and general events data) we designed the persona profile of an analytics-leaning user. Carlos Iriarte is a data analyst for the DECA department at Los Andes. It is as follows:
 
