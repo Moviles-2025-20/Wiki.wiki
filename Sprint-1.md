@@ -171,6 +171,10 @@ To ensure the app’s future, we formulated a set of business questions that gui
 * **Which are the main exceptions that cause the app to crash per date?**
 > **Reason:** It identifies recurring crash errors using internal exception logs to support backend debugging and app stability improvements.
 
+PREVIOUSLY 
+* **What is the device type and operating system that causes the most app crashes in the last month?**
+> **Reason:** It analyzes internal crash data to detect device and OS-related issues, helping the team target fixes without involving the end user.
+
 NEW
 * **What percentage of attempts to add an activity to favorites fail due to network or server issues?**
 > **Reason:** Ensures that the “favorites” feature works reliably and detects possible outages.
@@ -188,7 +192,6 @@ NEW
 
 * **How many activities from the weekly challenge has the user completed in the last 30 days?**
 > **Reason:** This information allows the app to motivate the user with progress tracking, reminders, or small rewards, encouraging consistent participation.
-
 
 * **Does the user usually prefer indoor or outdoor activities?**
 > **Reason:** Understanding this preference helps the app filter or prioritize event suggestions that match the user’s comfort or lifestyle.
@@ -215,6 +218,9 @@ NEW
 * **Which are the best and worst rated activities in a month and what are the reasons of this?**
 > **Reason:** This provides organizers with detailed feedback on what users enjoy or dislike. They can use this information to improve event quality and design future activities that better align with student preferences.
 
+PREVIOUSLY:
+* **Which days and times see the highest user engagement on the app?**
+> **Reason:** It helps third parties, like event organizers or sponsors, understand when users are most active. With this insight, they can better schedule and promote events to match peak engagement times.
 
 NEW
 * **Which events are favorited by diverse groups (e.g., multiple faculties, international students)?**
