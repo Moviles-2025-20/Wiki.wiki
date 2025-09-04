@@ -153,7 +153,7 @@ NEW
 * **How many activities from the weekly challenge has the user completed in the last 30 days?**
 > **Reason:** This information allows the app to motivate the user with progress tracking, reminders, or small rewards, encouraging consistent participation.
 
-NEW
+
 * **Does the user usually prefer indoor or outdoor activities?**
 > **Reason:** Understanding this preference helps the app filter or prioritize event suggestions that match the user’s comfort or lifestyle.
 
