@@ -199,11 +199,12 @@ To ensure the app’s future, we formulated a set of business questions that gui
 > **Reason:** Identifies underused functionality across personas (e.g., shy students, exchange students). Can lead to UI/UX changes or features changes.
 
 NATALIA PROPOSES:
+
 Which app features (favorites, filters, reviews, roulette) show the highest drop-off during use?
-Reason: Identifies where users abandon an action midway (e.g., start applying filters but don’t finish, begin writing a review but don’t post). This helps the team refine or simplify features that may feel confusing or cumbersome.
+> Reason: Identifies where users abandon an action midway (e.g., start applying filters but don’t finish, begin writing a review but don’t post). This helps the team refine or simplify features that may feel confusing or cumbersome.
 
 Which activity discovery method (map view, list view, roulette, or recommendations) leads to the highest user return rate in the following week?
-Reason: Evaluates which discovery features encourage sustained engagement, helping decide whether to enhance, simplify, or phase out underperforming options.
+> Reason: Evaluates which discovery features encourage sustained engagement, helping decide whether to enhance, simplify, or phase out underperforming options.
 
 
 NEW
