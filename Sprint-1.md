@@ -208,8 +208,9 @@ NEW
 * **Which are the best and worst rated activities in a month and what are the reasons of this?**
 > **Reason:** This provides organizers with detailed feedback on what users enjoy or dislike. They can use this information to improve event quality and design future activities that better align with student preferences.
 
-* **Which activity types are most frequently marked as favorites by different user segments (e.g., faculties, exchange students, last-year students)?**
-> **Reason:** This information provides third parties, such as event organizers or sponsors, with a clear picture of which groups are drawn to particular activity categories. By selling these insights, the app enables organizers to design tailored events and targeted promotions that resonate with specific student segments, ultimately increasing attendance and sponsor value.
+NEW
+* **Which events receive the most comments and reviews from different user segments (e.g., faculties, exchange students, last-year students)?**
+> Reason: This data shows third parties which activities spark the most engagement and discussion among diverse groups. Selling these insights allows organizers and sponsors to identify what resonates with each segment, helping them create tailored events and more effective targeted promotions.
 
 ### Type * (Type 5)
 
