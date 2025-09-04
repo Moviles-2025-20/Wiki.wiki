@@ -207,6 +207,13 @@ NEW
 * **Which smart features (roulette, reviews, personality quiz) have the lowest interaction rate per user segment?**
 > **Reason:** Identifies underused functionality across personas (e.g., shy students, exchange students). Can lead to UI/UX changes or features changes.
 
+NATALIA PROPOSES:
+Which app features (favorites, filters, reviews, roulette) show the highest drop-off during use?
+Reason: Identifies where users abandon an action midway (e.g., start applying filters but don’t finish, begin writing a review but don’t post). This helps the team refine or simplify features that may feel confusing or cumbersome.
+
+Which activity discovery method (map view, list view, roulette, or recommendations) leads to the highest user return rate in the following week?
+Reason: Evaluates which discovery features encourage sustained engagement, helping decide whether to enhance, simplify, or phase out underperforming options.
+
 
 NEW
 * **What percentage of users interact with reviews before marking an event as a favorite?**
@@ -232,6 +239,31 @@ NEW
 * **Which are the most common activity types preferred among the users in the past month?**
 > **Reason:** Helps personalize user recommendations based on popular preferences (Type 2), while also offering valuable insights to third parties (e.g., organizers or sponsors) about trending activity types to guide future event planning (Type 4).
 
+
+NATALIA PROPOSES:
+At what times of the week do students most often save activities as favorites, and how does this pattern differ by activity type?
+> Reason: This helps users (Type 2) by showing when activities are most popular and encouraging timely participation, while also giving organizers and sponsors (Type 4) insights into peak demand periods to schedule or promote their events more effectively.
+
+Which campus activities generate the highest social interactions (e.g., comments, reviews, photo uploads) and how does this vary across different user segments?
+> Reason: From the user side (Type 2), this helps surface engaging and socially vibrant events, motivating participation through visible peer activity. From the third-party side (Type 4), it provides organizers and sponsors with insights into which event formats spark the most community interaction, guiding them to design more attractive activities.
+
+At what times of the day are users most likely to engage with the app, and which activities do they favor during those periods?
+> Reason: For the user (Type 2), this enables the app to offer timely, context-aware recommendations that match their daily routines. For third parties (Type 4), such as event organizers or sponsors, this information highlights the best times to schedule or promote events to maximize attendance and visibility.
+
+Which activities show both high user participation and strong peer reviews in the same month?
+> Reason: For users (Type 2), this highlights trusted and popular activities they are likely to enjoy. For third parties (Type 4), such as sponsors or organizers, it identifies high-impact events that can be promoted, repeated, or expanded, combining engagement metrics with satisfaction levels.
+
+At what times of the day are the most popular and highest-rated activities happening on campus?
+> Reason: For users (Type 2), this helps them plan their free periods around times when engaging activities are more likely to occur. For organizers and sponsors (Type 4), it provides insight into peak hours of participation and satisfaction, guiding better event scheduling and promotion.
+
+Which activity locations, both on and off campus, generate the highest levels of engagement and satisfaction among users?
+> Reason: For users (Type 2), this helps identify reliable spots where activities are consistently enjoyable, guiding their decisions on where to go during free periods. For organizers and sponsors (Type 4), it reveals whether on-campus or external venues are more effective at attracting students, supporting strategic partnerships and event planning.
+
+At what times of the day do users most actively join on-campus vs. off-campus activities?
+> Reason: For users (Type 2), this helps the app recommend activities at the right moment based on typical participation patterns. For organizers and third parties (Type 4), it provides insights on peak hours to schedule or promote events more effectively, both inside and outside campus.
+
+At what times of day are on-campus vs. off-campus activities most frequently attended by users?
+> Reason: For users (Type 2), this helps the app recommend activities that better match their typical free periods. For third parties (Type 4), such as event organizers or sponsors, it provides insights into when to schedule or promote activities to maximize participation.
 
 NEW
 * **Which campus zones have the most events marked as favorites?**
