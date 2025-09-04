@@ -167,6 +167,8 @@ NEW
 
 * **Which smart features (roulette, reviews, personality quiz) have the lowest interaction rate per user segment?**
 > **Reason:** Identifies underused functionality across personas (e.g., shy students, exchange students). Can lead to UI/UX changes or features changes.
+
+
 NEW
 * **What percentage of users interact with reviews before marking an event as a favorite?**
 > **Reason:** Shows the importance of user-generated content in decision-making.
@@ -176,6 +178,8 @@ NEW
 
 * **Which are the best and worst rated activities in a month and what are the reasons of this?**
 > **Reason:** This provides organizers with detailed feedback on what users enjoy or dislike. They can use this information to improve event quality and design future activities that better align with student preferences.
+
+
 NEW
 * **Which events are favorited by diverse groups (e.g., multiple faculties, international students)?**
 > **Reason:** Identifies events with broad appeal that can be promoted as “community-building” activities.
@@ -185,6 +189,8 @@ NEW
 
 * **Which are the most common activity types preferred among the users in the past month?**
 > **Reason:** Helps personalize user recommendations based on popular preferences (Type 2), while also offering valuable insights to third parties (e.g., organizers or sponsors) about trending activity types to guide future event planning (Type 4).
+
+
 NEW
 * **Which campus zones have the most events marked as favorites?**
 > **Reason:** Identifies which areas of campus are most attractive to students, helping organizers plan more activities in popular spots.
