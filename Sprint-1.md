@@ -12,6 +12,9 @@
 + [2. PAS (Problems, Alternatives, Solutions)](#2)
 + [3. Context Canvas](#3)
 + [4. Persona Profiles](#4)
+  - [4.1. Persona Profile 1](#41)
+  - [4.2. Persona Profile 2](#42)
+  - [4.3. Persona Profile 3](#43)
   - [4.4. Persona Profile 4](#44)
 + [5. Empathy Maps](#5)
   - [5.1. Empathy Map 1](#51)
@@ -92,7 +95,7 @@ Another key element is the integration of Firebase, which not only handles authe
 Following the class guidelines, we developed a total of three personas, each representing a key user group for our solution. These personas were created using the course-provided template and based on the empathy maps our team constructed earlier in the process. Each persona captures unique characteristics, motivations, goals, and pain points identified during the previous phase.
 
 
-## <a id="41"></a> 4.1. First-semester student  - Andres
+## <a id="41"></a> 4.1. First-semester student  - Andres Gomez
 
 Taking into account Daniel and Andres' empathy maps, we developed the following persona profile:
 
@@ -100,7 +103,7 @@ Taking into account Daniel and Andres' empathy maps, we developed the following 
 
 ![PersonaProfileAndres](https://github.com/user-attachments/assets/652cc4a8-80e7-4718-a662-b03f67fc1a75)
 
-## <a id="42"></a> 4.2. Exchange student - Fatima  
+## <a id="42"></a> 4.2. Exchange student - Fatima Smith
 
 Considering Anne and George' empathy maps, we developed the following persona profile:
 
@@ -108,7 +111,7 @@ Considering Anne and George' empathy maps, we developed the following persona pr
 
 ![PersonaProfileValentina](https://github.com/user-attachments/assets/e0f6e159-a390-4f05-9f8a-6d75d4229361)
 
-## <a id="43"></a> 4.3. Last-year student - Valentina 
+## <a id="43"></a> 4.3. Last-year student - Valentina Rodriguez
 
 In regard to our last-year student, we took into account mostly Valentina's empathy map, and added a few bits that include other people that may be related to this person. Thus, we have:
 
