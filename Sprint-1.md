@@ -171,17 +171,8 @@ To ensure the app’s future, we formulated a set of business questions that gui
 * **Which are the main exceptions that cause the app to crash per date?**
 > **Reason:** It identifies recurring crash errors using internal exception logs to support backend debugging and app stability improvements.
 
-PREVIOUSLY 
 * **What is the device type and operating system that causes the most app crashes in the last month?**
 > **Reason:** It analyzes internal crash data to detect device and OS-related issues, helping the team target fixes without involving the end user.
-
-NEW
-* **What percentage of attempts to add an activity to favorites fail due to network or server issues?**
-> **Reason:** Ensures that the “favorites” feature works reliably and detects possible outages.
-
-* **How long does it take, on average, for a favorite action to sync between devices (phone ↔ tablet)?**
-> **Reason:** Measures responsiveness of the backend and real-time sync quality.
-
 
 ### Type 2
 * **How many days have passed since the user last interacted with the "Wish Me Luck" roulette feature?**
