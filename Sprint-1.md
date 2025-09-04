@@ -135,6 +135,13 @@ To ensure the app’s future, we formulated a set of business questions that gui
 * **Which are the main exceptions that cause the app to crash per date?**
 > **Reason:** It identifies recurring crash errors using internal exception logs to support backend debugging and app stability improvements.
 
+NEW
+* **What percentage of attempts to add an activity to favorites fail due to network or server issues?**
+> **Reason:** Ensures that the “favorites” feature works reliably and detects possible outages.
+
+* **How long does it take, on average, for a favorite action to sync between devices (phone ↔ tablet)?**
+> **Reason:** Measures responsiveness of the backend and real-time sync quality.
+
 
 ### Type 2
 * **How many days have passed since the user last interacted with the "Wish Me Luck" roulette feature?**
@@ -146,6 +153,7 @@ To ensure the app’s future, we formulated a set of business questions that gui
 * **How many activities from the weekly challenge has the user completed in the last 30 days?**
 > **Reason:** This information allows the app to motivate the user with progress tracking, reminders, or small rewards, encouraging consistent participation.
 
+NEW
 * **Does the user usually prefer indoor or outdoor activities?**
 > **Reason:** Understanding this preference helps the app filter or prioritize event suggestions that match the user’s comfort or lifestyle.
 
@@ -159,8 +167,8 @@ To ensure the app’s future, we formulated a set of business questions that gui
 
 * **Which smart features (roulette, reviews, personality quiz) have the lowest interaction rate per user segment?**
 > **Reason:** Identifies underused functionality across personas (e.g., shy students, exchange students). Can lead to UI/UX changes or features changes.
-
-* **What percentage of users interact with  reviews before joining an event?**
+NEW
+* **What percentage of users interact with reviews before marking an event as a favorite?**
 > **Reason:** Shows the importance of user-generated content in decision-making.
 
 
@@ -168,12 +176,19 @@ To ensure the app’s future, we formulated a set of business questions that gui
 
 * **Which are the best and worst rated activities in a month and what are the reasons of this?**
 > **Reason:** This provides organizers with detailed feedback on what users enjoy or dislike. They can use this information to improve event quality and design future activities that better align with student preferences.
+NEW
+* **Which events are favorited by diverse groups (e.g., multiple faculties, international students)?**
+> **Reason:** Identifies events with broad appeal that can be promoted as “community-building” activities.
 
 
 ### Type * (Type 5)
 
 * **Which are the most common activity types preferred among the users in the past month?**
 > **Reason:** Helps personalize user recommendations based on popular preferences (Type 2), while also offering valuable insights to third parties (e.g., organizers or sponsors) about trending activity types to guide future event planning (Type 4).
+NEW
+* **Which campus zones have the most events marked as favorites?**
+> **Reason:** Identifies which areas of campus are most attractive to students, helping organizers plan more activities in popular spots.
+
 
 
 # <a id="7"></a> 7. VD Map
@@ -194,7 +209,7 @@ To ensure the app’s future, we formulated a set of business questions that gui
 |9| Save Favorites | User is logged in and viewing an activity.| As a user, I want to save activities as favorites, **so that I can easily access them later.** | User taps the “Favorite” button on an activity; the system adds the activity to the user’s favorites list and confirms the action visually |
 |10| Login | User has a registered account and the app is installed. | As a user, I want to log in to the app, **so that I can access my personal account, preferences, and saved activities.** | User enters their username/email and password, the system verifies credentials and grants access if they are correct or shows an error message if they are invalid. |
 |11|Registration | User has the app installed and internet access is available. | As a new user, I want to register an account, **so that I can access the app, save my preferences, and participate in activities.** | User fills in the registration form and submits it, the system validates the input, creates the account if valid, and sends a confirmation via email|
-|12| | | | |
+|12| | | |
 
 # <a id="9"></a> 9. QS (Quality Scenarios)
 | id | Scenario name | Quality attributes | App status and context | Changes in the context | System reaction |
