@@ -48,8 +48,8 @@ Students can choose to watch short video ads (15–30 seconds) and earn **tokens
 For advertisers, this format guarantees completed views and higher engagement rates compared to traditional ad placements, while giving their brand a positive and rewarding association.
 
 #### <a id="132"></a> 1.3.2 Native Ads
-Native ads will appear seamlessly within the app, integrated into sections such as **“Activities Near You”**, **category recommendations**, or **event suggestions**. For example, a local coffee shop might appear as a sponsored option under “Food & Drinks”.
-This keeps the ad experience relevant and useful, helping students discover new options while businesses gain contextual exposure in the right categories.
+Native ads will be integrated seamlessly into the app’s content but with a clear focus on visibility and prioritization. Local businesses or event organizers will have the option to pay for greater exposure in high-impact sections such as “Recommendation of the Day”, category highlights, or event suggestions.
+For example, a local coffee shop could appear as a sponsored top recommendation under “Food & Drinks,” ensuring that it is seen first by students exploring options. This model gives advertisers direct visibility in the most relevant spaces, while students benefit from curated and relevant suggestions.
 
 #### <a id="133"></a> 1.3.3 Why this model works
 This approach monetizes the app without creating paywalls or complex in-app purchase systems. It provides tangible rewards for students through campus partnerships and gives advertisers precise targeting by location, category, and user interest—resulting in higher engagement and measurable impact.
