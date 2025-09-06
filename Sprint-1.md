@@ -303,17 +303,27 @@ Additionally, we created 12 quality scenarios for our solution. They are shown b
 
 # <a id="10"></a> 11. Contribution Table
 Given that some deliverables were developed collaboratively by the whole team, it may be misleading to assess individual contributions solely by looking at the number of commits. This is because some commits were larger and more comprehensive, while others were shorter and more frequent. As a result, the raw commit count may not accurately reflect the level of participation. To avoid this interpretation, the description of contributions for each deliverable in this Sprint is detailed in the following table, ensuring that the active involvement of all team members in creating the deliverables is made explicit.
+# **Contribution Table**
 
-| Section | Deliverable                         | Description of contribution |
-|---------|--------------------------------------|-----------------------------|
-| 1       | Problem, Proposed Solution & Revenue Model | All members participated in drafting and refining the problem statement, brainstorming the solution, and shaping the revenue model. Contributions included writing, editing, and validating consistency across subsections. |
-| 2       | PAS (Problems, Alternatives, Solutions) | Each team member proposed alternatives and helped define solutions. Evidence of input is reflected in issue discussions and drafts. |
-| 3       | Context Canvas                      | The team collaboratively designed the canvas, with members contributing different dimensions (problems, actors, constraints, etc.) and reviewing the final layout. |
-| 4       | Persona Profiles                    | Personas were divided among members, with each person drafting at least one profile and collectively refining tone and consistency across all. |
-| 5       | Empathy Maps                        | Each member created or contributed to at least one empathy map, later reviewed and edited together to ensure alignment with personas. |
-| 6       | Business Questions                  | Business questions were proposed by all members. The team collectively refined them into their final form, ensuring coverage of all required types. |
-| 7       | VD Map                              | All members contributed to building and refining the Visualization Data Map, either drafting nodes, defining DB relations, or reviewing clarity and layout. |
-| 8       | Functional Scenarios (FS)           | Team members drafted functional scenarios individually and later discussed and refined them together for completeness. |
-| 9       | Quality Scenarios (QS)              | The group collaborated to define and improve quality scenarios, ensuring they addressed reliability, usability, and performance. |
-| 10      | Ethics Video                        | Each member participated in scripting, recording, or editing. The final video was reviewed and validated by the team before submission. |
-| All     | Final Consolidation & Wiki Upload   | All members ensured documents were formatted, uploaded, and organized in the wiki. Final reviews were conducted together to guarantee consistency across deliverables. |
+| Section   | Deliverable             | Description of contribution |
+|-----------|--------------------------|-----------------------------|
+| MS2       | Interview scripts        | Each team member developed either individually or in pairs a script for each of the problems selected. |
+| MS2       | Interviews               | Each team member made an interview. Evidence is presented in each of the audios presented in MS2. |
+| MS2       | Journey maps             | After selecting our favorite problems based on the interviews done (the problems that had more interviews were the ones selected because we had more information to use), we divided in teams (3 for each problem) and made a meeting to develop the journey maps together in Canva. Every team member participated in this activity. |
+| MS2       | Brainstorming            | The brainstorming process was made during a Zoom call by all of the members of the team. Everybody contributed ideas, voted for the ones they liked the most and helped organize them based on common functionalities. |
+| MS2       | Prototype                | Each member described a part of the solution. Evidence of this can be found in the video of the prototype in MS2. |
+| MS3       | Brainstorming            | The brainstorming process was made during a Zoom call by all of the members of the team, where we created more smart features and did a convergence of selecting into 4 categories the proposals. |
+| MS3       | Decision process         | The decision process was made at the same Zoom call of the brainstorming process. Everybody contributed ideas and voted for the ones they liked the most. |
+| MS3       | Empathy maps             | Each member of the group did a new interview to develop an empathy map. And each one created their own empathy map and uploaded it to the MS3 deliverable. |
+| MS3       | Personas                 | We divided the group in teams of two and each one of these teams created a persona based on the empathy maps previously created. The result was three highly detailed prospective personas. |
+| MS3       | Description of solution  | The description of the solution was discussed during a team meeting. Everyone contributed to the discussion. |
+| MS4       | Analytics persona        | The discussion of the Analytics persona was done in a Zoom call and the diagram created in draw.io (using the course template). All of the teammates participated in the discussion. |
+| MS4       | PAS                      | The PAS was divided as asynchronous work for each team member. Every team member developed 2 PAS rows and then we made a team meeting to discuss and check every PAS. |
+| MS4       | Context canvas           | The context canvas was made by all team members collaborating in a draw.io diagram (based on the course template). All of the teammates contributed to the diagram. |
+| MS4       | Business questions       | The business questions were divided as asynchronous work for each team member. Every teammate did 2 questions and then we made a Zoom meeting to discuss and correct them. (In MS4 the deliverable asked for 10, so we selected the 10 we were more confident about. For the Sprint the requirement was 14, so the extra 4 were selected from a new pool of questions, where each team member proposed 1 extra question of the missing type). |
+| MS4       | VD Map                   | The VD Map was done during a Zoom meeting in a draw.io file (based on the course template). Every team member helped in the diagram, edited the question, organized and debated the different decisions. |
+| Sprint 1  | Value proposition        | The value proposition was discussed during a Zoom meeting. Every teammate contributed. |
+| Sprint 1  | Revenue model            | All members participated in drafting and refining the problem statement, brainstorming the solution, and shaping the revenue model. Contributions included writing, editing, and validating consistency across subsections. |
+| Sprint 1  | Scenarios                | The scenarios were assigned as asynchronous work. Each member did 2 functional scenarios and 2 quality scenarios. |
+| Sprint 1  | Ethics Video             | Each member participated in scripting, recording, or editing. The final video was reviewed and validated by the team before submission. |
+| Sprint 1  | Final Consolidation & Wiki Upload | All members ensured documents were formatted, uploaded, and organized in the wiki. Final reviews were conducted together to guarantee consistency across deliverables. |
