@@ -52,8 +52,11 @@ Native ads will be integrated seamlessly into the app’s content but with a cle
 For example, a local coffee shop could appear as a sponsored top recommendation under “Food & Drinks,” ensuring that it is seen first by students exploring options. This model gives advertisers direct visibility in the most relevant spaces, while students benefit from curated and relevant suggestions.
 
 #### <a id="133"></a> 1.3.3 Why this model works
-This approach monetizes the app without creating paywalls or complex in-app purchase systems. It provides tangible rewards for students through campus partnerships and gives advertisers precise targeting by location, category, and user interest—resulting in higher engagement and measurable impact.
+This model succeeds because it creates a triple benefit ecosystem where students, businesses, and the app all gain value. For students, ads are no longer intrusive but instead become part of the experience, as they provide real rewards (tokens, discounts, or free items) and highlight relevant opportunities on or near campus. Unlike traditional ads that feel disruptive, these placements actually enrich decision-making by surfacing options that fit into students’ free periods.
 
+For local businesses and event organizers, the model offers targeted visibility to a highly engaged, location-based audience. They can promote their services or events directly to students based on interests, categories, or even time of day (e.g., food ads around lunch hours, cultural events in the evening). This ensures higher conversion rates compared to generic digital advertising channels.
+
+Finally, for the app, this strategy is scalable and sustainable. By avoiding subscription fees or paywalls, the platform remains accessible to all students, encouraging mass adoption. As user engagement grows, advertisers benefit from better audience segmentation and analytics powered by the app’s interaction data. This feedback (positive) loop strengthens the app’s value proposition: the more students use it, the more precise and appealing the ad opportunities become, leading to a self-sustaining cycle of engagement, monetization, and continuous improvement.
 
 ### <a id="14"></a> 1.4 Value Proposal
 
@@ -61,9 +64,9 @@ Our value proposal is centered on helping students make the most out of their fr
 
 The app delivers **convenience and variety**, allowing users to explore new opportunities such as events, activities, or places they might not have discovered otherwise. Personalized recommendations ensure that each student receives suggestions that truly fit their preferences, creating a more enjoyable and meaningful use of their free time.
 
-Additionally, the **Rewarded Ads system** turns engagement into real benefits. By watching short, optional ads, students can earn tokens that can be redeemed at participating campus stores for discounts or special offers—adding extra value to the experience without any cost to the user.
+Additionally, the **Rewarded Ads system** turns engagement into real benefits. By watching short, optional ads, students can earn tokens that can be redeemed at participating campus stores for discounts or special offers, adding extra value to the experience without any cost to the user.
 
-In short, the app transforms idle moments into **opportunities for fun, learning, and social connection**, making every free period more productive and enjoyable.
+For all the previous reasons, the app transforms idle moments into **opportunities for fun, learning, and social connection**, making every free period more productive and enjoyable.
 
 # <a id="2"></a> 2. PAS (Problems, Alternatives, Solutions)
 
