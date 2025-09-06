@@ -221,6 +221,18 @@ To ensure the app’s future, we formulated a set of business questions that gui
 
 
 # <a id="7"></a> 7. VD Map
+Based on the defined business questions, we created a Visualization Data Map (VD Map) that illustrates how each question connects to the data sources and visualizations required to answer them. The data in this VD Map can be fully obtained from the designed solution through the app’s internal databases (Users, Events, and User Interaction & Telemetry DBs). This ensures that every insight is grounded in the actual usage and behavior captured within the application.
+
+The solution relies on three main databases: Users DB, Events DB, and User Interaction & Performance DB. Each one plays a critical role in answering the business questions and enabling the app to provide both reliable performance and personalized user experiences.
+
+* Users DB: Stores demographic information (e.g., age, program, etc.) as well as personality traits, past preferences, and behavior patterns. This database contains more static or semi-static profile information that does not change frequently, such as declared preferences or inferred habits. This data is key to tailoring recommendations, suggesting relevant activities, and displaying features like “recently used filters” or “preferred activity types.” It provides the backbone for personalization at the individual and segment level.
+
+* Events DB: Contains detailed information about every event, such as type, description, location, schedule, organizer, etc.. This database ensures that all recommendations, comparisons, and rankings are grounded in up-to-date activity information. It also allows the system to categorize events (e.g., indoor vs. outdoor, workshops vs. sports) for both user exploration and strategic analysis.
+
+* User Interaction & Telemetry DB: Records how users interact with the app (clicks, applied filters, time spent in features) and includes telemetry data such as crash logs and exceptions. Unlike the Users DB, this database manages dynamic and frequently changing information based on user actions, such as every click, search, or interaction with a feature. This dual purpose makes it vital: it supports both user experience analysis (e.g., feature usage) and technical stability (e.g., identifying and fixing crashes).
+
+Note: In the VD Map, these databases appear more than once. To avoid tangled or overlapping lines, we represented repeated placements of the same database using dotted outlines. These dotted instances are not new data sources; they are visual duplicates placed strategically to improve readability while still pointing back to the same three core databases.
+
 ![VDMap](https://github.com/user-attachments/assets/505fc3fe-39e1-49a4-80a2-ad24cf5225b9)
 
 # <a id="8"></a> 8. FS (Functional Scenarios)
