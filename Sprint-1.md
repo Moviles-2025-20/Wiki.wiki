@@ -98,7 +98,7 @@ The Context Canvas highlights the problem of students’ free time often being s
 Another key element is the integration of Firebase, which not only handles authentication and event storage but also provides analytics and push notifications. These are essential for offering personalized suggestions, sending reminders, and enabling administrators to understand usage trends to improve future features. Finally, practical constraints such as GPS, connectivity, and minimum RAM ensure that the app runs efficiently and remains accessible while delivering secure and relevant recommendations tailored to students’ needs.
 
 # <a id="4"></a> 4. Persona Profiles
-Following the class guidelines, we developed a total of three prospective personas and 1 analytics persona, each representing a key user group for our solution. These personas were created using the course-provided template and based on the empathy maps our team constructed earlier in the process ([MS3-EmpathyMaps](https://github.com/Moviles-2025-20/Wiki/wiki/MS3#3-empathy-maps). Each persona captures unique characteristics, motivations, goals, and pain points identified during the previous phase.
+Following the class guidelines, we developed a total of three prospective personas and 1 analytics persona, each representing a key user group for our solution. These personas were created using the course-provided template and based on the empathy maps our team constructed earlier in the process ([MS3-EmpathyMaps](https://github.com/Moviles-2025-20/Wiki/wiki/MS3#3-empathy-maps)). Each persona captures unique characteristics, motivations, goals, and pain points identified during the previous phase.
 
 ## <a id="41"></a> 4.1. First-semester student  - Andres Gomez
 
