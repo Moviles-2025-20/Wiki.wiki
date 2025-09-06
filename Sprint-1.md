@@ -303,3 +303,17 @@ Additionally, we created 12 quality scenarios for our solution. They are shown b
 
 # <a id="10"></a> 11. Contribution Table
 Given that some deliverables were developed collaboratively by the whole team, it may be misleading to assess individual contributions solely by looking at the number of commits. This is because some commits were larger and more comprehensive, while others were shorter and more frequent. As a result, the raw commit count may not accurately reflect the level of participation. To avoid this interpretation, the description of contributions for each deliverable in this Sprint is detailed in the following table, ensuring that the active involvement of all team members in creating the deliverables is made explicit.
+
+| Section | Deliverable                         | Description of contribution |
+|---------|--------------------------------------|-----------------------------|
+| 1       | Problem, Proposed Solution & Revenue Model | All members participated in drafting and refining the problem statement, brainstorming the solution, and shaping the revenue model. Contributions included writing, editing, and validating consistency across subsections. |
+| 2       | PAS (Problems, Alternatives, Solutions) | Each team member proposed alternatives and helped define solutions. Evidence of input is reflected in issue discussions and drafts. |
+| 3       | Context Canvas                      | The team collaboratively designed the canvas, with members contributing different dimensions (problems, actors, constraints, etc.) and reviewing the final layout. |
+| 4       | Persona Profiles                    | Personas were divided among members, with each person drafting at least one profile and collectively refining tone and consistency across all. |
+| 5       | Empathy Maps                        | Each member created or contributed to at least one empathy map, later reviewed and edited together to ensure alignment with personas. |
+| 6       | Business Questions                  | Business questions were proposed by all members. The team collectively refined them into their final form, ensuring coverage of all required types. |
+| 7       | VD Map                              | All members contributed to building and refining the Visualization Data Map, either drafting nodes, defining DB relations, or reviewing clarity and layout. |
+| 8       | Functional Scenarios (FS)           | Team members drafted functional scenarios individually and later discussed and refined them together for completeness. |
+| 9       | Quality Scenarios (QS)              | The group collaborated to define and improve quality scenarios, ensuring they addressed reliability, usability, and performance. |
+| 10      | Ethics Video                        | Each member participated in scripting, recording, or editing. The final video was reviewed and validated by the team before submission. |
+| All     | Final Consolidation & Wiki Upload   | All members ensured documents were formatted, uploaded, and organized in the wiki. Final reviews were conducted together to guarantee consistency across deliverables. |
