@@ -70,6 +70,9 @@ For all the previous reasons, the app transforms idle moments into **opportuniti
 
 # <a id="2"></a> 2. PAS (Problems, Alternatives, Solutions)
 
+To better understand the solution and contextualize our surrounding information of interest, we summarized the problems, alternatives and our proposed solutions for each point in the following artifact (the PAS list).
+
+
 | No.  | Problem | Alternative | Solution |
 |----|---------|-------------|----------|
 | 1  | The user cannot find affordable activities to do during their free period. | They’ll usually partake in a low-cost activity or none at all (library, spending time with friends, etc). | A filtering option to obtain the activities that are just in the right range of pricing the user decides on. |
@@ -95,8 +98,7 @@ The Context Canvas highlights the problem of students’ free time often being s
 Another key element is the integration of Firebase, which not only handles authentication and event storage but also provides analytics and push notifications. These are essential for offering personalized suggestions, sending reminders, and enabling administrators to understand usage trends to improve future features. Finally, practical constraints such as GPS, connectivity, and minimum RAM ensure that the app runs efficiently and remains accessible while delivering secure and relevant recommendations tailored to students’ needs.
 
 # <a id="4"></a> 4. Persona Profiles
-Following the class guidelines, we developed a total of three personas, each representing a key user group for our solution. These personas were created using the course-provided template and based on the empathy maps our team constructed earlier in the process. Each persona captures unique characteristics, motivations, goals, and pain points identified during the previous phase.
-
+Following the class guidelines, we developed a total of three prospective personas and 1 analytics persona, each representing a key user group for our solution. These personas were created using the course-provided template and based on the empathy maps our team constructed earlier in the process ([MS3-EmpathyMaps](https://github.com/Moviles-2025-20/Wiki/wiki/MS3#3-empathy-maps). Each persona captures unique characteristics, motivations, goals, and pain points identified during the previous phase.
 
 ## <a id="41"></a> 4.1. First-semester student  - Andres Gomez
 
@@ -108,7 +110,7 @@ Taking into account Daniel and Andres' empathy maps, we developed the following 
 
 ## <a id="42"></a> 4.2. Exchange student - Fatima Smith
 
-Considering Anne and George' empathy maps, we developed the following persona profile:
+Considering Anne and George's empathy maps, we developed the following persona profile:
 
 * Fatima is a 21-year-old law student from the US currently doing an exchange semester. She's extroverted and curious, eager to dive into new experiences and explore local culture. She seeks meaningful academic and cultural activities but finds it hard to locate up-to-date, reliable information.
 
@@ -210,7 +212,6 @@ To ensure the app’s future, we formulated a set of business questions that gui
 * **What is the ranking of activities from best to worst for each user segment (e.g., faculties, exchange students, last-year students)?**
 > **Reason:** A full ranking reveals preferences across all segments, giving organizers and sponsors deeper insights to refine activities, improve weak spots, and target promotions effectively.
 
-
 * **What are the most common sentiments expressed in event comments and reviews across different user segments (e.g., faculties, exchange students, last-year students)?**
 > Reason: Beyond just counting comments, analyzing sentiment provides richer insights into how each segment perceives activities. Selling this data allows organizers and sponsors to understand both positive and negative engagement, helping them design experiences and campaigns that better align with student emotions and expectations.
 
@@ -220,7 +221,7 @@ To ensure the app’s future, we formulated a set of business questions that gui
 > **Reason:** By considering each user’s unique preferences while avoiding bias from repeated participation, the app can use collective/popular trends to refine individual recommendations (Type 2). At the same time, these aggregated insights provide third parties (e.g., organizers, sponsors) with a clear view of popular activity types to better plan future events (Type 4).
 
 * **Which filters (e.g., cost, location, duration) are most frequently applied before users mark an event as favorite?**
-> **Reason:** Helps personalize user recommendations by prioritizing the filters that matter most in decision-making (Type 2), while also offering valuable insights to third parties (e.g., organizers or sponsors) about which event attributes (e.g.affordability, proximity, or timing) are driving student interest (Type 4).
+> **Reason:** Helps personalize user recommendations by prioritizing the filters that matter most in decision-making (Type 2), while also offering valuable insights to third parties (e.g. organizers or sponsors) about which event attributes (e.g.affordability, proximity, or timing) are driving student interest (Type 4).
 
 
 # <a id="7"></a> 7. VD Map
@@ -249,6 +250,8 @@ Some clarifications for the map decision:
 * Indoor vs. Outdoor Preference: This relates to the User Database because the user’s general preference (indoor vs. outdoor) can be inferred once and stored as a persistent attribute in their profile. While it is derived from previous interactions, it becomes a stable characteristic that informs future recommendations without recalculating patterns every time. In essence, it becomes part of the user’s static or semi-static preferences.
 
 # <a id="8"></a> 8. FS (Functional Scenarios)
+We created 12 functional scenarios for our solution. They are shown below:
+
 **Note:** the value of the FS, related to the solution and the users, is in **Bold**.
 
 |id |Title | Precondition | Scenario | Interaction |
@@ -267,6 +270,8 @@ Some clarifications for the map decision:
 |12|View User Interactions with Activities|User has the Analytics(DECA) role and is logged in. |As an analytics persona, I want to see statistics about how users interact with activities (e.g., views, favorites, reviews, participation), **so that I can analyze trends and understand user engagement.** |The analytics persona navigates to the analytics section, the system displays aggregated statistics and visualizations (charts, tables, or graphs) of user interactions with activities. |
 
 # <a id="9"></a> 9. QS (Quality Scenarios)
+Additionally, we created 12 quality scenarios for our solution. They are shown below:
+
 | id | Scenario name | Quality attributes | App status and context | Changes in the context | System reaction |
 |----|---------|-------------|----------|----------|----------|
 |1| Quick response when making inquiries and filters for available events and activities | Performance, Scalability| User opens the app and searches for activities using filters. | The database contains  events and user applies multiple filters. | System processes the request and returns the filtered list of activities in less than 5 seconds. |
