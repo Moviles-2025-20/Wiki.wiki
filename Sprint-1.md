@@ -307,7 +307,7 @@ Given that some deliverables were developed collaboratively by the whole team, i
 | Section   | Deliverable             | Description of contribution |
 |-----------|--------------------------|-----------------------------|
 | MS2       | Interview scripts        | Each team member developed either individually or in pairs a script for each of the problems selected. |
-| MS2       | Interviews               | Each team member made an interview. Evidence is presented in each of the audios presented in MS2. |
+| MS2       | Interviews               | Each team member made an interview. Evidence is presented in each of the audios presented in [MS2](https://github.com/Moviles-2025-20/Wiki/wiki/MS2#3-interviews). |
 | MS2       | Journey maps             | After selecting our favorite problems based on the interviews done (the problems that had more interviews were the ones selected because we had more information to use), we divided in teams (3 for each problem) and made a meeting to develop the journey maps together in Canva. Every team member participated in this activity. |
 | MS2       | Brainstorming            | The brainstorming process was made during a Zoom call by all of the members of the team. Everybody contributed ideas, voted for the ones they liked the most and helped organize them based on common functionalities. |
 | MS2       | Prototype                | Each member described a part of the solution. Evidence of this can be found in the video of the prototype in MS2. |
