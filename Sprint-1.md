@@ -259,3 +259,4 @@ NEW
 |12| Automatic cleanup of outdated event data | Data integrity, Performance | It's been a few days without the user using the app | the user enters the app to check some events| The app checks local cache for actualizing the information, like remove outdated events and expired suggestions.
 
 # <a id="10"></a> 10. Ethics Video
+[Ethics video link](https://youtu.be/MKh8UTQMzNo)
