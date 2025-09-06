@@ -221,7 +221,7 @@ To ensure the app’s future, we formulated a set of business questions that gui
 
 
 # <a id="7"></a> 7. VD Map
-![VDMap](https://github.com/user-attachments/assets/8e5bfef7-a885-4ee3-bb5a-e5f83fafb075)
+![VDMap](https://github.com/user-attachments/assets/50f62fe0-abcc-4eae-8ca6-8e6e7ff8eb4b)
 
 # <a id="8"></a> 8. FS (Functional Scenarios)
 **Note:** the value of the FS, related to the solution and the users, is in **Bold**.
