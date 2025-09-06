@@ -223,7 +223,7 @@ To ensure the app’s future, we formulated a set of business questions that gui
 # <a id="7"></a> 7. VD Map
 Based on the defined business questions, we created a Visualization Data Map (VD Map) that illustrates how each question connects to the data sources and visualizations required to answer them. The data in this VD Map can be fully obtained from the designed solution through the app’s internal databases (Users, Events, and User Interaction & Telemetry DBs). This ensures that every insight is grounded in the actual usage and behavior captured within the application.
 
-The solution relies on three main databases: Users DB, Events DB, and User Interaction & Performance DB. Each one plays a critical role in answering the business questions and enabling the app to provide both reliable performance and personalized user experiences.
+The solution relies on three main databases: Users DB, Events DB, and User Interaction & Telemetry DB. Each one plays a critical role in answering the business questions and enabling the app to provide both reliable performance and personalized user experiences.
 
 * Users DB: Stores demographic information (e.g., age, program, etc.) as well as personality traits, past preferences, and behavior patterns. This database contains more static or semi-static profile information that does not change frequently, such as declared preferences or inferred habits. This data is key to tailoring recommendations, suggesting relevant activities, and displaying features like “recently used filters” or “preferred activity types.” It provides the backbone for personalization at the individual and segment level.
 
@@ -234,6 +234,16 @@ The solution relies on three main databases: Users DB, Events DB, and User Inter
 Note: In the VD Map, these databases appear more than once. To avoid tangled or overlapping lines, we represented repeated placements of the same database using dotted outlines. These dotted instances are not new data sources; they are visual duplicates placed strategically to improve readability while still pointing back to the same three core databases.
 
 ![VDMap](https://github.com/user-attachments/assets/505fc3fe-39e1-49a4-80a2-ad24cf5225b9)
+
+Some clarifications for the map decision:
+
+* Most Frequently Applied Filters: The most commonly used filters can be saved as a user preference profile, making it a semi-static attribute within the User Database. Rather than recalculating every session, the system can store these preferences to streamline future searches and improve personalization. This turns dynamic interaction behavior into structured user data that enhances the experience consistently.
+
+* Weekly Challenge Completion: This question relates to the User Database because the number of completed weekly challenge activities can be stored as part of the user’s progress or achievement history. Although this information originates from interactions, it becomes a static attribute when aggregated and saved, serving as a key metric for the user’s engagement profile over time. This helps personalize recommendations and track overall participation.
+
+* Recency of Roulette Interaction: The time since the last interaction with the “Wish Me Luck” roulette feature can be stored as a user-specific attribute within the User Database. Rather than constantly querying interaction logs, the application can maintain this as an updated profile value, reflecting the user’s recency of engagement with gamified elements. This supports tailored notifications or reminders, making it part of the user’s state rather than a raw interaction record.
+
+* Indoor vs. Outdoor Preference: This relates to the User Database because the user’s general preference (indoor vs. outdoor) can be inferred once and stored as a persistent attribute in their profile. While it is derived from previous interactions, it becomes a stable characteristic that informs future recommendations without recalculating patterns every time. In essence, it becomes part of the user’s static or semi-static preferences.
 
 # <a id="8"></a> 8. FS (Functional Scenarios)
 **Note:** the value of the FS, related to the solution and the users, is in **Bold**.
