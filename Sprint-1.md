@@ -217,7 +217,7 @@ To ensure the app’s future, we formulated a set of business questions that gui
 > **Reason:** By considering each user’s unique preferences while avoiding bias from repeated participation, the app can use collective/popular trends to refine individual recommendations (Type 2). At the same time, these aggregated insights provide third parties (e.g., organizers, sponsors) with a clear view of popular activity types to better plan future events (Type 4).
 
 * **Which filters (e.g., cost, location, duration) are most frequently applied before users mark an event as favorite?**
-> **Reason:** Helps personalize user recommendations by prioritizing the filters that matter most in decision-making (Type 2), while also offering valuable insights to third parties (e.g., organizers or sponsors) about which event attributes (e.g.affordability, proximity, or timing—are) driving student interest (Type 4).
+> **Reason:** Helps personalize user recommendations by prioritizing the filters that matter most in decision-making (Type 2), while also offering valuable insights to third parties (e.g., organizers or sponsors) about which event attributes (e.g.affordability, proximity, or timing) are driving student interest (Type 4).
 
 
 # <a id="7"></a> 7. VD Map
