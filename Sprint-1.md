@@ -198,26 +198,24 @@ To ensure the app’s future, we formulated a set of business questions that gui
 * **Which smart features (roulette, reviews, personality quiz) have the lowest interaction rate per user segment?**
 > **Reason:** Identifies underused functionality across personas (e.g., shy students, exchange students). Can lead to UI/UX changes or features changes.
 
-NEW
 * **What percentage of users interact with reviews before marking an event as a favorite?**
-> **Reason:** Shows the importance of user-generated content in decision-making.
+> **Reason:** It measures the impact of reviews on user decision-making. If interaction is high, reviews should be emphasized and improved; if low, the feature’s visibility or usefulness may need redesign. This directly informs whether to enhance, adjust, or reconsider the reviews functionality.
 
 
 ### Type 4
 
-* **Which are the best and worst rated activities in a month and what are the reasons of this?**
-> **Reason:** This provides organizers with detailed feedback on what users enjoy or dislike. They can use this information to improve event quality and design future activities that better align with student preferences.
+* **What is the ranking of activities from best to worst for each user segment (e.g., faculties, exchange students, last-year students)?**
+> **Reason:** A full ranking reveals preferences across all segments, giving organizers and sponsors deeper insights to refine activities, improve weak spots, and target promotions effectively.
 
-NEW
-* **Which events receive the most comments and reviews from different user segments (e.g., faculties, exchange students, last-year students)?**
-> Reason: This data shows third parties which activities spark the most engagement and discussion among diverse groups. Selling these insights allows organizers and sponsors to identify what resonates with each segment, helping them create tailored events and more effective targeted promotions.
+
+* **What are the most common sentiments expressed in event comments and reviews across different user segments (e.g., faculties, exchange students, last-year students)?**
+> Reason: Beyond just counting comments, analyzing sentiment provides richer insights into how each segment perceives activities. Selling this data allows organizers and sponsors to understand both positive and negative engagement, helping them design experiences and campaigns that better align with student emotions and expectations.
 
 ### Type * (Type 5)
 
-* **Which are the most common activity types preferred among the users in the past month?**
-> **Reason:** Helps personalize user recommendations based on popular preferences (Type 2), while also offering valuable insights to third parties (e.g., organizers or sponsors) about trending activity types to guide future event planning (Type 4).
+* **Which are the most common activity types preferred among unique users in the past month?**
+> **Reason:** By considering each user’s unique preferences while avoiding bias from repeated participation, the app can use collective/popular trends to refine individual recommendations (Type 2). At the same time, these aggregated insights provide third parties (e.g., organizers, sponsors) with a clear view of popular activity types to better plan future events (Type 4).
 
-NEW
 * **Which filters (e.g., cost, location, duration) are most frequently applied before users mark an event as favorite?**
 > **Reason:** Helps personalize user recommendations by prioritizing the filters that matter most in decision-making (Type 2), while also offering valuable insights to third parties (e.g., organizers or sponsors) about which event attributes (e.g.affordability, proximity, or timing—are) driving student interest (Type 4).
 
