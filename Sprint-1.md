@@ -249,6 +249,15 @@ Some clarifications for the map decision:
 
 * Indoor vs. Outdoor Preference: This relates to the User Database because the user’s general preference (indoor vs. outdoor) can be inferred once and stored as a persistent attribute in their profile. While it is derived from previous interactions, it becomes a stable characteristic that informs future recommendations without recalculating patterns every time. In essence, it becomes part of the user’s static or semi-static preferences.
 
+* The question about ranking activities by user segment requires the integration of the Events DB, Users DB, and User Interaction & Telemetry DB, because it not only needs the list of available events but also user segmentation (e.g., faculties or exchange students) and interaction patterns that allow the calculation of average ratings or participation levels. In this way, events can be evaluated and ordered from best to worst, tailored to the behavior and preferences of each segment, transforming dynamic interactions into aggregated metrics that enrich the personalized experience.
+
+* To identify the most preferred activity types among users in the past month, it is necessary to relate data from all three repositories: the Events DB contains the types and categories of available activities, the Users DB makes it possible to recognize unique users who participated, and the User Interaction & Telemetry DB records the interactions and ensures that each user’s participation is counted only once. This makes it possible to obtain a reliable ranking of aggregated preferences and distinguish which activities have the greatest impact on the university community. 
+
+* Identifying the most frequently used filters (such as cost, location, or duration) before users mark an event as a favorite depends on combining the Events DB, which stores the attributes of each activity; the Users DB, which enables identifying usage patterns by segment; and the User Interaction & Telemetry DB, which records the sequence of actions and filters applied before marking. This makes it possible to convert temporary interactions into structured information, revealing clear trends on how students evaluate events and which criteria weigh the most in their preference decisions.
+
+* The sentiment analysis is carried out exclusively with the Events DB and the Users DB: the texts of comments and reviews are extracted from the Events DB and classified (positive, neutral, negative), and those results are then linked with the profiles and segmentation stored in the Users DB to aggregate and calculate proportions per group (faculties, exchange students, cohorts, etc.). Working only with Events and Users allows the stored opinions to be transformed into segmented metrics without the need to trace each interaction in real time, enabling representative comparisons between segments and the identification of factors that generate higher satisfaction or dissatisfaction.
+
+
 # <a id="8"></a> 8. FS (Functional Scenarios)
 We created 12 functional scenarios for our solution. They are shown below:
 
