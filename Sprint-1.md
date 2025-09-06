@@ -303,7 +303,6 @@ Additionally, we created 12 quality scenarios for our solution. They are shown b
 
 # <a id="10"></a> 11. Contribution Table
 Given that some deliverables were developed collaboratively by the whole team, it may be misleading to assess individual contributions solely by looking at the number of commits. This is because some commits were larger and more comprehensive, while others were shorter and more frequent. As a result, the raw commit count may not accurately reflect the level of participation. To avoid this interpretation, the description of contributions for each deliverable in this Sprint is detailed in the following table, ensuring that the active involvement of all team members in creating the deliverables is made explicit.
-# **Contribution Table**
 
 | Section   | Deliverable             | Description of contribution |
 |-----------|--------------------------|-----------------------------|
