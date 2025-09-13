@@ -66,3 +66,15 @@ In the event list view, each activity card displays the most relevant details at
 
 ### UI prototype
 ### Navigational patterns
+The following navigation patterns allow for a user-friendly interaction between the user and the application, facilitating the use of the different tools offered by the application:
+1. **Botton Tab Navigation:** A bottom tab bar ensures that essential features are always available with one tap. The botton tab navigation is interacting with: 
+> * **Home:** Displays featured and upcoming events, weekly challenge, personality quiz, wish me luck and map.
+> * **Events:** A view to explore events available with a basic information.
+> * **Calendar:** A calendar view to exploren events each day. 
+> * **Profile:** User’s saved events, preferences, and notification settings.
+2. **Search Bar:** Placed at the top of the Home and events views. Allows users to search events by name or keywords in basic information. 
+3. **Filters:** To make browsing events more efficient, a dedicated filters panel is provided. Users can filter by:
+> * Time
+> * Day
+> * Category/Type (Academic, Cultural, Sports, Social, Workshops, etc.)
+> * Location (specific building, area, or “near me”)
