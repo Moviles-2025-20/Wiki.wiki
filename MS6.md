@@ -18,8 +18,11 @@ Our solution is unique because it goes beyond being a simple event directory, it
 Compared to social media groups or university calendars, our solution centralizes and updates event information in a structured, personalized way, eliminating scattered or outdated posts. Unlike other apps, which focus on city-wide events, our app is tailored specifically to campus life, student budgets, and the short timeframes between classes. Traditional ad-supported apps interrupt the user experience with irrelevant promotions, while our model integrates rewarded and native ads that are useful, context-sensitive, and redeemable on campus. This creates a balanced system where students discover relevant activities, businesses gain targeted visibility, and the app sustains itself without paywalls. Considering everything we mentioned, where other platforms either lack focus, personalization, or relevance to the student lifestyle, our app delivers a seamless, time-aware, and reward-driven solution built entirely around the needs of university students.
 
 ## 2.  Important aspects of the UI/UX design
-###(i) Colour palette and its rationale 
-###(ii) Fonts 
-###(iii) Icons and images
-###(iv) UI prototype
-###(v) Navigational patterns
+### Colour palette and rationale 
+The color palette used for our app is:
+![ColorPalette]("https://github.com/user-attachments/assets/c6e8618b-ec27-437e-9169-c61d0e4f0702")
+
+### Fonts 
+### Icons and images
+### UI prototype
+### Navigational patterns
