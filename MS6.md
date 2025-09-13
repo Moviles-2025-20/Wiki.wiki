@@ -40,7 +40,26 @@ Afacad is mainly used for headers, titles, and buttons. Its geometric, modern sh
 ![FontEvidence_Actor](https://github.com/user-attachments/assets/dbe41fbe-81a8-4e5d-8b5d-b4db84e8ef81)
 Actor is used for body text and lower-hierarchy elements. It is a humanist sans-serif that feels light, clean, and slightly playful (perfect for longer passages like event descriptions, comments, or quiz questions). Its calm yet modern appearance ensures legibility while reinforcing the fun and social atmosphere we want to evoke in the app. [Google font link](https://fonts.google.com/specimen/Actor)
 
-
 ### Icons and images
+Icons play an essential role in our app’s interface by guiding users through the main features in a clear and intuitive way. We chose simple, flat, and outlined icons to ensure quick recognition and consistency across the design, while the use of our accent color for active states provides immediate feedback and reinforces navigation. This approach keeps the interface light, modern, and easy to use, aligning with the app’s playful and student-friendly personality.
+
+#### Navigation bar icons
+The app uses a bottom navigation bar with clear, minimalist icons to ensure students can quickly move between the most important sections. Each icon is outlined in black for simplicity, and when selected, it is highlighted with the main accent color (Pastel Blue #6389E2) inside a circular background. This consistent highlighting reinforces user orientation and provides instant feedback about their current location in the app.
+
+* Home (house icon): Acts as the main hub, where students can access the core functionalities, such as daily recommendations, quick buttons to quizzes or the map, and highlighted events.
+* Events/Map (lightbulb icon): Combines two key views: the list view with filters for categories, duration, and cost, and the map view, which visually displays where activities are happening on campus. This makes it easy for users to find events that fit their time and location.
+* Calendar (calendar icon): Offers a clear, date-based view of upcoming events. Students can see what’s happening each day, add activities to favorites, and plan ahead without missing opportunities.
+* Profile (user icon): A personal space where students can view and edit their information, such as name, photo, major, preferences, and personality type. It also includes account settings and saved activities.
+
+These icons are designed to be simple, intuitive, and universally recognizable, ensuring that even new users can navigate seamlessly without needing explanations. By combining clarity with consistent visual feedback, the navigation bar makes moving through the app fluid and user-friendly.
+
+![NavigationBarIcons](https://github.com/user-attachments/assets/f692f4f2-76db-4fe2-b3a6-4a4c7186bf86)
+
+#### Notification bell
+The notification bell icon is used to give students quick access to their latest updates, such as event reminders, invitations from friends, or newly added activities. By tapping on it, users can immediately see relevant alerts that help them stay informed and engaged without missing opportunities. The icon is designed with a simple white outline to ensure strong visibility against the blue background, keeping it consistent with the rest of the app’s visual style while signaling its importance as an action point.
+
+![NotificationBell](https://github.com/user-attachments/assets/6948efa8-1587-4e06-a2fb-d516f18821ef)
+
+
 ### UI prototype
 ### Navigational patterns
