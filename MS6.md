@@ -60,6 +60,9 @@ The notification bell icon is used to give students quick access to their latest
 
 ![NotificationBell](https://github.com/user-attachments/assets/6948efa8-1587-4e06-a2fb-d516f18821ef)
 
+### Event Detail
+In the event list view, each activity card displays the most relevant details at a glance: the location, the date and time, and the walking distance from the user’s current position. These elements are paired with simple, recognizable icons (pin, clock, walking figure) to make the information quick to scan and understand. This design ensures students can instantly evaluate whether an event fits their schedule and proximity, helping them make fast, informed decisions about how to spend their free time.
+![EventDetailIcons](https://github.com/user-attachments/assets/d40406dc-b517-4617-89c1-9d5db85c50cf)
 
 ### UI prototype
 ### Navigational patterns
