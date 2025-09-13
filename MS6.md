@@ -83,16 +83,20 @@ By combining personal images with event visuals, the app fosters trust, encourag
 ### UI prototype
 ### Navigational patterns
 * [Mockup link ](https://www.figma.com/proto/MqhdE6wGHF2ou3ItFLV3AC/Wireframe-app-Moviles?node-id=2020-739&t=dxV3YDShRdIiZg1E-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=2020%3A714)
+The navigational patterns in our app were designed to provide **intuitive and direct access** to core features, ensuring that students can quickly find and interact with events during their limited free time. By combining familiar mobile standards with features tailored to campus life, the navigation feels both natural and efficient.  
 
-The following navigation patterns allow for a user-friendly interaction between the user and the application, facilitating the use of the different tools offered by the application:
-1. **Botton Tab Navigation:** A bottom tab bar ensures that essential features are always available with one tap. The botton tab navigation is interacting with: 
-> * **Home:** Displays featured and upcoming events, weekly challenge, personality quiz, wish me luck and map.
-> * **Events:** A view to explore events available with a basic information.
-> * **Calendar:** A calendar view to exploren events each day. 
-> * **Profile:** User’s saved events, preferences, and notification settings.
-2. **Search Bar:** Placed at the top of the Home and events views. Allows users to search events by name or keywords in basic information. 
-3. **Filters:** To make browsing events more efficient, a dedicated filters panel is provided. Users can filter by:
-> * Time
-> * Day
-> * Category/Type (Academic, Cultural, Sports, Social, Workshops, etc.)
-> * Location (specific building, area, or “near me”)
+1. **Bottom Tab Navigation:** A persistent bottom tab bar keeps the most important sections always accessible with one tap:  
+   - **Home:** Central hub that displays featured and upcoming events, daily recommendations, the weekly challenge, personality quiz, wish me luck, and map access.  
+   - **Events:** Allows students to browse activities in both list and map views, with essential details like location, time, and distance.  
+   - **Calendar:** Provides a date-based view where users can check events scheduled for each day and plan their time in advance.  
+   - **Profile:** A personal space with user information (name, major, personality type), saved activities, preferences, and account settings.  
+
+2. **Search Bar:** Positioned at the top of the Home and Events views, it enables quick searches by event name or keywords. This reduces browsing time and helps users jump straight to activities that match their interests.  
+
+3. **Filters:** To make browsing more efficient, a dedicated filter panel is available in the Events section. Students can refine results by:  
+   - Time available (short or long free periods)  
+   - Day of the week  
+   - Category/Type (e.g., Academic, Cultural, Sports, Social, Workshops)  
+   - Location (specific building, area, or “near me”)  
+
+These navigation patterns minimize friction, support fast decision-making, and align with best practices for mobile design, while remaining tailored to the unique context of student life on campus.  
