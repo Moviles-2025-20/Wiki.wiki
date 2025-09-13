@@ -20,7 +20,7 @@ Compared to social media groups or university calendars, our solution centralize
 ## 2.  Important aspects of the UI/UX design
 ### Colour palette and rationale 
 The color palette used for our app is:
-![ColorPalette]("https://github.com/user-attachments/assets/c6e8618b-ec27-437e-9169-c61d0e4f0702")
+![ColorPalette](https://github.com/user-attachments/assets/c6e8618b-ec27-437e-9169-c61d0e4f0702)
 
 ### Fonts 
 ### Icons and images
