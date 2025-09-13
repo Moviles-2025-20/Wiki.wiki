@@ -99,7 +99,7 @@ Images are a key element of the app because they make the experience more visual
 By combining personal images with event visuals, the app fosters trust, encourages participation, and strengthens the feeling of belonging to an active campus community.
 
 ### UI prototype
-The design of Parchandes presents a complete flow that guides students from the first interaction to exploring all core features of the app. Each view has been created to be clear, intuitive, and consistent, using the same color palette, fonts, and iconography to maintain a light and friendly atmosphere. Starting with the playful Seneca on the loading and start screens, the app establishes an engaging identity, while the login and register forms keep access simple and flexible. Once inside, students can seamlessly navigate through the main hub, events list and map, calendar, profile, notifications, and interactive features like the quiz, roulette, and weekly challenges. Event details, comments, and image galleries provide depth and personalization, making each screen not only functional but also social and enjoyable. Together, these views create a coherent user experience that feels modern, fun, and tailored to student life. 
+The design of Parchandes presents a complete flow that guides students from the first interaction to exploring all core features of the app. Each view has been created to be clear, intuitive, and consistent, using the same color palette, fonts, and iconography to maintain a light and friendly atmosphere. Starting with the playful Seneca on the loading and start screens, the app establishes an engaging identity, while the login and register forms keep access simple and flexible. Once inside, students can navigate through the main hub, events list and map, calendar, profile, notifications, and interactive features like the quiz, roulette, and weekly challenges. Event details, comments, and image galleries provide depth and personalization, making each screen not only functional but also social and enjoyable. Together, these views create a coherent user experience that feels modern, fun, and tailored to student life. 
 
 Below, we highlight some representative views to illustrate key functionalities, taken from the complete set of screens we designed:
 
@@ -122,7 +122,7 @@ While we provide explanations for some key screens, many of the views are design
 
 ![AllViews](https://github.com/user-attachments/assets/43e8c4b2-8ba0-4821-b072-a16bd3421041)
 
-To fully appreciate the navigation flow and interactions, we recommend exploring the [interactive mockup](https://www.figma.com/proto/MqhdE6wGHF2ou3ItFLV3AC/Wireframe-app-Moviles?node-id=2020-739&t=dxV3YDShRdIiZg1E-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=2020%3A714), as it demonstrates how the views connect and how students would move seamlessly through the app.
+To fully appreciate the navigation flow and interactions, we recommend exploring the [interactive mockup](https://www.figma.com/proto/MqhdE6wGHF2ou3ItFLV3AC/Wireframe-app-Moviles?node-id=2020-739&t=dxV3YDShRdIiZg1E-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=2020%3A714), as it demonstrates how the views connect and how students would move through the app.
 
 ### Navigational patterns
 * [Mockup link ](https://www.figma.com/proto/MqhdE6wGHF2ou3ItFLV3AC/Wireframe-app-Moviles?node-id=2020-739&t=dxV3YDShRdIiZg1E-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=2020%3A714)
