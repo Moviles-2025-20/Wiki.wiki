@@ -22,6 +22,13 @@ Compared to social media groups or university calendars, our solution centralize
 The color palette used for our app is:
 ![ColorPalette](https://github.com/user-attachments/assets/c6e8618b-ec27-437e-9169-c61d0e4f0702)
 
+The explanation behind the selection of each color is presented below:
+* **#6389E2 (Pastel Blue):** This soft blue conveys calmness and reliability while keeping a youthful and approachable vibe. It’s mainly used in headers and buttons to create a sense of stability and consistency across the app. The pastel tone avoids feeling too corporate, instead evoking freshness and friendliness, which makes navigation feel easy and welcoming.
+* **#FEFAED (Beige):** Beige brings warmth and balance, serving as the main background color. It prevents the app from feeling too stark or empty while keeping the overall look light. By adding a soft, cozy undertone, it makes the interface feel inviting and comfortable, like a safe space where students can explore and make plans without visual overload.
+* **#F7FFFD (Light Mint Green):** This subtle greenish-white is used to differentiate sections like cards, highlights, or secondary backgrounds. It creates gentle contrast with the beige while keeping the palette harmonious and airy. The mint tint adds a fresh and playful spark, contributing to the “fun and lighthearted” atmosphere of the app.
+* **#E9A55B (Ocher):** Ocher adds energy and warmth, making it ideal for secondary buttons and headers. Its orange-golden hue evokes feelings of enthusiasm and liveliness, which align with the app’s goal of encouraging students to go out, explore, and make the most of their free time. It helps highlight key features without overpowering the user experience.
+* **#ED6275 (Soft Magenta):** This vibrant magenta is the main call-to-action color, used for primary buttons, titles, and important dates. Its energetic and cheerful vibe immediately draws attention, inviting students to interact. The playful pinkish-red tone also evokes emotions of joy, excitement, and celebration, making the app feel dynamic and party-like.
+
 ### Fonts 
 ### Icons and images
 ### UI prototype
