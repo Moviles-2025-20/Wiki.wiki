@@ -128,3 +128,10 @@ The navigational patterns in our app were designed to provide **intuitive and di
    - Location (specific building, area, or “near me”)  
 
 These navigation patterns minimize friction, support fast decision-making, and align with best practices for mobile design, while remaining tailored to the unique context of student life on campus.  
+
+
+- Publish a comment: The user can enter the required information to post a comment about an event they attended.
+<img width="494" height="1079" alt="image" src="https://github.com/user-attachments/assets/cee35bf7-260e-446f-990a-6b068db0f9fd" />
+
+- Personality quiz: Here the user can take a short quiz so the system learns their personality and recommends events accordingly
+<img width="489" height="1079" alt="image" src="https://github.com/user-attachments/assets/c417d7ae-e3ff-4e87-b44d-5db043c2573f" />
