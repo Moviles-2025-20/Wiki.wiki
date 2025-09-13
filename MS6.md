@@ -81,6 +81,15 @@ Images are a key element of the app because they make the experience more visual
 By combining personal images with event visuals, the app fosters trust, encourages participation, and strengthens the feeling of belonging to an active campus community.
 
 ### UI prototype
+The design of Parchandes emphasizes a friendly and welcoming experience, keeping the interface light, modern, and student-centered from the very first interaction. The playful goat mascot (Seneca) adds personality and reflects the fun, social focus of the app, while the soft background colors and accent tones maintain clarity and visual balance.
+
+**1. Loading, Start, Login and Register Screens:**
+The app begins with a simple loading animation featuring the mascot and app name, creating a recognizable identity. The start screen provides quick access to Log In or Register, with clear buttons highlighted in the app’s accent colors to encourage immediate action.
+
+Both forms are kept minimal, requiring only the essential fields (email, password, and basic personal information like name). The design uses consistent typography and accent buttons to guide users clearly, ensuring the process feels intuitive and efficient.
+
+![LoginRelatedViews](https://github.com/user-attachments/assets/6b498954-b01b-4627-ae7a-71ee4a65ec89)
+
 ### Navigational patterns
 * [Mockup link ](https://www.figma.com/proto/MqhdE6wGHF2ou3ItFLV3AC/Wireframe-app-Moviles?node-id=2020-739&t=dxV3YDShRdIiZg1E-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=2020%3A714)
 
