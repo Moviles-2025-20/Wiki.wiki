@@ -30,6 +30,17 @@ The explanation behind the selection of each color is presented below:
 * **#ED6275 (Soft Magenta):** This vibrant magenta is the main call-to-action color, used for primary buttons, titles, and important dates. Its energetic and cheerful vibe immediately draws attention, inviting students to interact. The playful pinkish-red tone also evokes emotions of joy, excitement, and celebration, making the app feel dynamic and party-like.
 
 ### Fonts 
+For our app, we selected two complementary sans-serif fonts: Afacad and Actor. Both are modern and screen-friendly, ensuring readability while also projecting a youthful and dynamic personality that matches the playful, social focus of the app. By limiting the palette to two fonts, we ensure a consistent, clean design while still allowing hierarchy and emphasis in the interface.
+
+#### Afacad
+![FontEvidence_Afacad](https://github.com/user-attachments/assets/d1cde8d4-de85-477d-a357-a5a6b6a99629)
+Afacad is mainly used for headers, titles, and buttons. Its geometric, modern shapes give the interface a clear and confident look, making it easy for users to quickly identify key information. With its bold and versatile style, it provides strong emphasis and structure without losing the app’s approachable and friendly character. [Google font link](https://fonts.google.com/specimen/Afacad)
+
+#### Actor
+![FontEvidence_Actor](https://github.com/user-attachments/assets/dbe41fbe-81a8-4e5d-8b5d-b4db84e8ef81)
+Actor is used for body text and lower-hierarchy elements. It is a humanist sans-serif that feels light, clean, and slightly playful (perfect for longer passages like event descriptions, comments, or quiz questions). Its calm yet modern appearance ensures legibility while reinforcing the fun and social atmosphere we want to evoke in the app. [Google font link](https://fonts.google.com/specimen/Actor)
+
+
 ### Icons and images
 ### UI prototype
 ### Navigational patterns
