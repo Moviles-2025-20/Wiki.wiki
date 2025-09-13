@@ -1,4 +1,22 @@
-# MS6 Deliverable
+
+- [MS6 Deliverable](#ms6-deliverable)
+   * [1. Value proposition of your solution](#1-value-proposition-of-your-solution)
+      + [Value proposal](#value-proposal)
+      + [Uniqueness of Solution](#uniqueness-of-solution)
+      + [Comparison with existing solutions](#comparison-with-existing-solutions)
+   * [2.  Important aspects of the UI/UX design](#2-important-aspects-of-the-uiux-design)
+      + [Colour palette and rationale ](#colour-palette-and-rationale)
+      + [Fonts ](#fonts)
+         - [Afacad](#afacad)
+         - [Actor](#actor)
+      + [Icons and images](#icons-and-images)
+         - [Navigation bar icons](#navigation-bar-icons)
+         - [Notification bell](#notification-bell)
+      + [Event Detail](#event-detail)
+      + [Images](#images)
+      + [UI prototype](#ui-prototype)
+      + [Navigational patterns](#navigational-patterns)
+
 
 ## 1. Value proposition of your solution
 
