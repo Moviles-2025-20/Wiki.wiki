@@ -83,6 +83,7 @@ By combining personal images with event visuals, the app fosters trust, encourag
 ### UI prototype
 ### Navigational patterns
 * [Mockup link ](https://www.figma.com/proto/MqhdE6wGHF2ou3ItFLV3AC/Wireframe-app-Moviles?node-id=2020-739&t=dxV3YDShRdIiZg1E-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=2020%3A714)
+
 The navigational patterns in our app were designed to provide **intuitive and direct access** to core features, ensuring that students can quickly find and interact with events during their limited free time. By combining familiar mobile standards with features tailored to campus life, the navigation feels both natural and efficient.  
 
 1. **Bottom Tab Navigation:** A persistent bottom tab bar keeps the most important sections always accessible with one tap:  
