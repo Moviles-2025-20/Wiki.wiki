@@ -64,8 +64,26 @@ The notification bell icon is used to give students quick access to their latest
 In the event list view, each activity card displays the most relevant details at a glance: the location, the date and time, and the walking distance from the user’s current position. These elements are paired with simple, recognizable icons (pin, clock, walking figure) to make the information quick to scan and understand. This design ensures students can instantly evaluate whether an event fits their schedule and proximity, helping them make fast, informed decisions about how to spend their free time.
 ![EventDetailIcons](https://github.com/user-attachments/assets/d40406dc-b517-4617-89c1-9d5db85c50cf)
 
+### Images
+Images are a key element of the app because they make the experience more visual, engaging, and trustworthy. They help users quickly understand events, recognize people, and connect with the community.
+
+* Profile pictures: Each student can upload a profile photo, which appears in their profile, comments, and reviews. This adds a personal touch and helps build a sense of identity and community within the app.
+![ProfilePicture](https://github.com/user-attachments/assets/e9b974cd-9451-4769-9cb3-1b676b1429be)
+
+* Event images: Every event includes a related image that gives users a clear idea of what to expect, making activities more attractive and easier to choose.
+![EventDetail](https://github.com/user-attachments/assets/1cddf69d-6af4-46cc-85c1-16c95f127734)
+
+* Notification previews: In some notifications, images (like a friend’s photo) appear alongside the text to make interactions more personal and recognizable.
+![NotificationPicture](https://github.com/user-attachments/assets/e5e0e63a-f0d7-46c7-802f-7748cd21c84f)
+
+* User-uploaded galleries: In the comment section, students can share photos of their experiences at events, building a visual archive of memories and adding authenticity to reviews.
+
+By combining personal images with event visuals, the app fosters trust, encourages participation, and strengthens the feeling of belonging to an active campus community.
+
 ### UI prototype
 ### Navigational patterns
+* [Mockup link ](https://www.figma.com/proto/MqhdE6wGHF2ou3ItFLV3AC/Wireframe-app-Moviles?node-id=2020-739&t=dxV3YDShRdIiZg1E-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=2020%3A714)
+
 The following navigation patterns allow for a user-friendly interaction between the user and the application, facilitating the use of the different tools offered by the application:
 1. **Botton Tab Navigation:** A bottom tab bar ensures that essential features are always available with one tap. The botton tab navigation is interacting with: 
 > * **Home:** Displays featured and upcoming events, weekly challenge, personality quiz, wish me luck and map.
