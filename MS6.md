@@ -99,7 +99,10 @@ Images are a key element of the app because they make the experience more visual
 By combining personal images with event visuals, the app fosters trust, encourages participation, and strengthens the feeling of belonging to an active campus community.
 
 ### UI prototype
-The design of Parchandes presents a complete flow that guides students from the first interaction to exploring all core features of the app. Each view has been created to be clear, intuitive, and consistent, using the same color palette, fonts, and iconography to maintain a light and friendly atmosphere. Starting with the playful Seneca on the loading and start screens, the app establishes an engaging identity, while the login and register forms keep access simple and flexible. Once inside, students can seamlessly navigate through the main hub, events list and map, calendar, profile, notifications, and interactive features like the quiz, roulette, and weekly challenges. Event details, comments, and image galleries provide depth and personalization, making each screen not only functional but also social and enjoyable. Together, these views create a coherent user experience that feels modern, fun, and tailored to student life.
+The design of Parchandes presents a complete flow that guides students from the first interaction to exploring all core features of the app. Each view has been created to be clear, intuitive, and consistent, using the same color palette, fonts, and iconography to maintain a light and friendly atmosphere. Starting with the playful Seneca on the loading and start screens, the app establishes an engaging identity, while the login and register forms keep access simple and flexible. Once inside, students can seamlessly navigate through the main hub, events list and map, calendar, profile, notifications, and interactive features like the quiz, roulette, and weekly challenges. Event details, comments, and image galleries provide depth and personalization, making each screen not only functional but also social and enjoyable. Together, these views create a coherent user experience that feels modern, fun, and tailored to student life. 
+Below, we highlight some representative views to illustrate key functionalities, taken from the complete set of screens we designed:
+
+![AllViews](https://github.com/user-attachments/assets/43e8c4b2-8ba0-4821-b072-a16bd3421041)
 
 **1. Loading, Start, Login and Register Screens:**
 The app begins with a simple loading animation featuring the mascot and app name, creating a recognizable identity. The start screen provides quick access to Log In or Register, with clear buttons highlighted in the app’s accent colors to encourage immediate action.
@@ -108,11 +111,15 @@ Both forms are kept minimal, requiring only the essential fields (email, passwor
 
 ![LoginRelatedViews](https://github.com/user-attachments/assets/6b498954-b01b-4627-ae7a-71ee4a65ec89)
 
-**2. Publish a comment:** The user can enter the required information to post a comment about an event they attended.
+**2. Publish a comment:** The user can enter the required information to post a comment about an event they attended. This feature not only adds interactivity but also creates a sense of community by allowing students to share their experiences with peers.
+
 ![PublishComment](https://github.com/user-attachments/assets/cee35bf7-260e-446f-990a-6b068db0f9fd)
 
-**3. Personality quiz:** Here the user can take a short quiz so the system learns their personality and recommends events accordingly.
+**3. Personality quiz:** Here, the user can take a short quiz so the system learns their preferences and personality, enabling the app to recommend events that best match their interests. This personalization ensures that students are presented with activities that feel relevant and engaging.
+
 ![PersonalityQuiz](https://github.com/user-attachments/assets/c417d7ae-e3ff-4e87-b44d-5db043c2573f)
+
+While we provide explanations for some key screens, many of the views are designed to be self-explanatory and intuitive thanks to the consistent use of color, icons, and layout. To fully appreciate the navigation flow and interactions, we recommend exploring the [interactive mockup](https://www.figma.com/proto/MqhdE6wGHF2ou3ItFLV3AC/Wireframe-app-Moviles?node-id=2020-739&t=dxV3YDShRdIiZg1E-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=2020%3A714), as it demonstrates how the views connect and how students would move seamlessly through the app.
 
 ### Navigational patterns
 * [Mockup link ](https://www.figma.com/proto/MqhdE6wGHF2ou3ItFLV3AC/Wireframe-app-Moviles?node-id=2020-739&t=dxV3YDShRdIiZg1E-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=2020%3A714)
