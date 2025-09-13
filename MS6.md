@@ -64,10 +64,10 @@ Icons play an essential role in our app’s interface by guiding users through t
 #### Navigation bar icons
 The app uses a bottom navigation bar with clear, minimalist icons to ensure students can quickly move between the most important sections. Each icon is outlined in black for simplicity, and when selected, it is highlighted with the main accent color (Pastel Blue #6389E2) inside a circular background. This consistent highlighting reinforces user orientation and provides instant feedback about their current location in the app.
 
-* Home (house icon): Acts as the main hub, where students can access the core functionalities, such as daily recommendations, quick buttons to quizzes or the map, and highlighted events.
-* Events/Map (lightbulb icon): Combines two key views: the list view with filters for categories, duration, and cost, and the map view, which visually displays where activities are happening on campus. This makes it easy for users to find events that fit their time and location.
-* Calendar (calendar icon): Offers a clear, date-based view of upcoming events. Students can see what’s happening each day, add activities to favorites, and plan ahead without missing opportunities.
-* Profile (user icon): A personal space where students can view and edit their information, such as name, photo, major, preferences, and personality type. It also includes account settings and saved activities.
+* **Home (house icon):** Acts as the main hub, where students can access the core functionalities, such as daily recommendations, quick buttons to quizzes or the map, and highlighted events.
+* **Events/Map (lightbulb icon):** Combines two key views: the list view with filters for categories, duration, and cost, and the map view, which visually displays where activities are happening on campus. This makes it easy for users to find events that fit their time and location.
+* **Calendar (calendar icon):** Offers a clear, date-based view of upcoming events. Students can see what’s happening each day, add activities to favorites, and plan ahead without missing opportunities.
+* **Profile (user icon):** A personal space where students can view and edit their information, such as name, photo, major, preferences, and personality type. It also includes account settings and saved activities.
 
 These icons are designed to be simple, intuitive, and universally recognizable, ensuring that even new users can navigate seamlessly without needing explanations. By combining clarity with consistent visual feedback, the navigation bar makes moving through the app fluid and user-friendly.
 
@@ -85,16 +85,16 @@ In the event list view, each activity card displays the most relevant details at
 #### Images
 Images are a key element of the app because they make the experience more visual, engaging, and trustworthy. They help users quickly understand events, recognize people, and connect with the community.
 
-* Profile pictures: Each student can upload a profile photo, which appears in their profile, comments, and reviews. This adds a personal touch and helps build a sense of identity and community within the app.
+* **Profile pictures:** Each student can upload a profile photo, which appears in their profile, comments, and reviews. This adds a personal touch and helps build a sense of identity and community within the app.
 ![ProfilePicture](https://github.com/user-attachments/assets/e9b974cd-9451-4769-9cb3-1b676b1429be)
 
-* Event images: Every event includes a related image that gives users a clear idea of what to expect, making activities more attractive and easier to choose.
+* **Event images:** Every event includes a related image that gives users a clear idea of what to expect, making activities more attractive and easier to choose.
 ![EventDetail](https://github.com/user-attachments/assets/1cddf69d-6af4-46cc-85c1-16c95f127734)
 
-* Notification previews: In some notifications, images (like a friend’s photo) appear alongside the text to make interactions more personal and recognizable.
+* **Notification previews:** In some notifications, images (like a friend’s photo) appear alongside the text to make interactions more personal and recognizable.
 ![NotificationPicture](https://github.com/user-attachments/assets/e5e0e63a-f0d7-46c7-802f-7748cd21c84f)
 
-* User-uploaded galleries: In the comment section, students can share photos of their experiences at events, building a visual archive of memories and adding authenticity to reviews.
+* **User-uploaded galleries:** In the comment section, students can share photos of their experiences at events, building a visual archive of memories and adding authenticity to reviews.
 
 By combining personal images with event visuals, the app fosters trust, encourages participation, and strengthens the feeling of belonging to an active campus community.
 
@@ -107,6 +107,12 @@ The app begins with a simple loading animation featuring the mascot and app name
 Both forms are kept minimal, requiring only the essential fields (email, password, and basic personal information like name). The design uses consistent typography and accent buttons to guide users clearly, ensuring the process feels intuitive and efficient.
 
 ![LoginRelatedViews](https://github.com/user-attachments/assets/6b498954-b01b-4627-ae7a-71ee4a65ec89)
+
+**2. Publish a comment:** The user can enter the required information to post a comment about an event they attended.
+![PublishComment](https://github.com/user-attachments/assets/cee35bf7-260e-446f-990a-6b068db0f9fd)
+
+**3. Personality quiz:** Here the user can take a short quiz so the system learns their personality and recommends events accordingly.
+![PersonalityQuiz](https://github.com/user-attachments/assets/c417d7ae-e3ff-4e87-b44d-5db043c2573f)
 
 ### Navigational patterns
 * [Mockup link ](https://www.figma.com/proto/MqhdE6wGHF2ou3ItFLV3AC/Wireframe-app-Moviles?node-id=2020-739&t=dxV3YDShRdIiZg1E-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=2020%3A714)
@@ -128,10 +134,3 @@ The navigational patterns in our app were designed to provide **intuitive and di
    - Location (specific building, area, or “near me”)  
 
 These navigation patterns minimize friction, support fast decision-making, and align with best practices for mobile design, while remaining tailored to the unique context of student life on campus.  
-
-
-- Publish a comment: The user can enter the required information to post a comment about an event they attended.
-<img width="494" height="1079" alt="image" src="https://github.com/user-attachments/assets/cee35bf7-260e-446f-990a-6b068db0f9fd" />
-
-- Personality quiz: Here the user can take a short quiz so the system learns their personality and recommends events accordingly
-<img width="489" height="1079" alt="image" src="https://github.com/user-attachments/assets/c417d7ae-e3ff-4e87-b44d-5db043c2573f" />
