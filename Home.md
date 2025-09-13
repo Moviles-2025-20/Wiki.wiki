@@ -11,6 +11,7 @@
 | [MS3](https://github.com/Moviles-2025-20/Wiki/wiki/MS3) | August 23th, 5:00 h |
 | [MS4](https://github.com/Moviles-2025-20/Wiki/wiki/MS4) | Auguts 30th, 5:00 h |
 | [Sprint 1](https://github.com/Moviles-2025-20/Wiki/wiki/Sprint-1) | September 6th, 5:00 h |
+| [MS6](https://github.com/Moviles-2025-20/Wiki/wiki/MS6) | September 13th, 5:00 h |
 
 # Repositories
 * Link Swift: https://github.com/Moviles-2025-20/Swift
