@@ -13,6 +13,7 @@
 | [Sprint 1](https://github.com/Moviles-2025-20/Wiki/wiki/Sprint-1) | September 6th, 5:00 h |
 | [MS6](https://github.com/Moviles-2025-20/Wiki/wiki/MS6) | September 13th, 5:00 h |
 | [MS7](https://github.com/Moviles-2025-20/Wiki/wiki/MS7) | September 20th, 5:00 h |
+| [Sprint 2](https://github.com/Moviles-2025-20/Wiki/wiki/Sprint-2-%E2%80%93-App-Implementation) | September 27th, 5:00 h |
 
 # Repositories
 * Link Swift: https://github.com/Moviles-2025-20/Swift
