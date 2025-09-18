@@ -7,3 +7,15 @@
   - [Architecture design](#31)
   - [Design patterns](#32)
 + [4.  List of implemented features (IF)](#4)
+
+
+## <a id="4"></a> 4.  List of implemented features (IF)
+
+| id | Feature   | View            | Description | Implement per platform |
+|----|-----------|-----------------|-------------|------------------------|
+|1| User authentication|||External|
+|2| Interest-based Personalization |||  type 2 question <br> -  smart features |
+|3| Event Listing ||| External |
+|4|||||
+|5|||||
+|6|||||
