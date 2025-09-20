@@ -146,3 +146,7 @@ The navigational patterns in our app were designed to provide **intuitive and di
    - Location (specific building, area, or “near me”)  
 
 These navigation patterns minimize friction, support fast decision-making, and align with best practices for mobile design, while remaining tailored to the unique context of student life on campus.  
+
+### Repositories
+
+- [Flutter](https://github.com/Moviles-2025-20/Flutter.git)
