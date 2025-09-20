@@ -12,7 +12,7 @@
          - [Images](#images)
       + [UI prototype](#ui-prototype)
       + [Navigational patterns](#navigational-patterns)
-      + [Repositories] (#Repositories)
+      + [Repositories](#Repositories)
 ## 1. Value proposition of your solution
 
 ### Value proposal
