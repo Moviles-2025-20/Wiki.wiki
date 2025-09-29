@@ -23,6 +23,8 @@
 ##### 3.4.2  Class Diagram: Observer pattern
 
 ##### 3.4.3  Class Diagram: Factory pattern
+![Factory pattern on swift](https://github.com/user-attachments/assets/874da899-3d32-4c1b-bcec-b3a29a0b1d7c)
+
 
 ## <a id="4"></a> 4.  List of implemented features (IF)
 
