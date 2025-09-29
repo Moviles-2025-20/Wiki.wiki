@@ -8,6 +8,21 @@
   - [Design patterns](#32)
 + [4.  List of implemented features (IF)](#4)
 
+## <a id="3"></a> 3.  Architectural design (AD)
+
+### <a id="31"></a> 3.1  Architectural design
+
+### <a id="32"></a> 3.2  Design patterns
+
+#### 3.3  Design patterns on Swift
+
+#### 3.4  Design patterns on Flutter
+
+##### 3.4.1  Class Diagram: Singleton pattern
+
+##### 3.4.2  Class Diagram: Observer pattern
+
+##### 3.4.3  Class Diagram: Factory pattern
 
 ## <a id="4"></a> 4.  List of implemented features (IF)
 
