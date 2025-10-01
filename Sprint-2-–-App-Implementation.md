@@ -49,12 +49,12 @@ This phase of the pipeline is where the specific queries are made using the Fire
 
 ### 6. Data Visualization  
 
-The final layer of the pipeline is for visualization of the data, this is made with <span style="color:red">Falta</span>.
+The final layer of the pipeline is for visualization of the data, this is made with ❌Falta.
 
 ### Business Questions (BQ) Visualization in Analytics Pipeline
 ![Analytics Pipeline](https://github.com/user-attachments/assets/c7ede209-e40b-471d-b33c-2bc8813d11a0)
 
-<span style="color:red">Falta Business Questions</span>.
+❌Falta Business Questions
 
 ## <a id="3"></a> 3.  Architectural design (AD)
 
