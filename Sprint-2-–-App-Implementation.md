@@ -3,6 +3,13 @@
 [Sprint 2 - Home](#0)
 + [1. Business questions (BQs)](#1)
 + [2. Analytics pipeline (AP)](#2)
+  - [Data Source](#21)
+  - [Data Ingestion](#22)
+  - [Data Integration](#23)
+  - [Data Storage](#24)
+  - [Data Computation](#25)
+  - [Data Visualization](#26)
+  - [Business Questions (BQ) Visualization in Analytics Pipeline](#27)
 + [3. Architectural design (AD)](#3)
   - [Architecture design](#31)
   - [Design patterns](#32)
@@ -12,50 +19,46 @@
 
 ## <a id="2"></a> 2.  Analytics Pipeline 
 
-The analytics pipeline is designed to clearly define each stage that contributes to the visualization of key business questions. To achieve this, the pipeline is structured into the following six distinct steps: 
+The analytics pipeline is designed to clearly define each stage that contributes to the visualization of key business questions. To achieve this, the pipeline is structured into the following six distinct steps (up until 2.6.): 
 
-### 1. Data Source  
+### <a id="21"></a> 2.1. Data Source  
 
-This stage of the pipeline is related to the sources where the data comes from. Having two principal sources: 
+This stage of the pipeline is related to the sources where the data comes from. Having two principal sources, which can complement each other seamlessly:
 
-* **Users Data:** Data collected from the user interactions and profiles. 
+* **Users Data:** Data collected from the user interactions and profiles to gain further intel on how the app is being used by users and which features are especially liked. It also aids in being a very appealing selling point for analytics personas which may desire to understand the population of a specific place even better. Clearly this information has to go through a very rigid privacy securement and solve concerns regarding its usage from the very appearance of its privacy policy.
 
-* **Listings Data:** Data on items or listings when they're uploaded. 
+* **Listings Data:** Data on items or listings when they're uploaded, including information relevant to events, food stalls or restaurants, and even activities to do on the daily located around the city. This data can help us understand trending sites, activities, or even overall visits and user retention based on descriptions.
 
- 
+### <a id="22"></a> 2.2. Data Ingestion  
 
-### 2. Data Ingestion  
+This stage is in charge of receiving all the data from the sources, be that from user databases where we've collected the information previously; or be that from databases regarding feature utilization, events or even user habits. 
 
-This stage is in charge of receiving all the data from the sources.  
+### <a id="23"></a> 2.3. Data Integration  
 
- 
+Once the data is ingested, it is formatted and organized to in a JSON format according to the structure of our Firebase database for collections (a NoSQL way of saving the raw data), which is the platform that manages the data storage in our case specifically. This formatting allows the data to be used by the Firebase services and managed by us to make queries and retrieve information relevant to the case we're in currently. 
 
-### 3. Data integration  
+### <a id="24"></a> 2.4. Data Storage 
 
-Once the data is ingested, it is formatted and organized to a JSON according to the structure of Firebase, that is the platform that manages the data storage. This formatting allows the data to be used by the Firebase services. 
+The pipeline utilizes two core Firebase services for data storage, both located in its main platform (Firebase Console): 
 
-### 4. Data Storage 
+* **Cloud Firestore (NoSQL):** This database stores users and listings data in a NoSQL structure, specifically in collections based on MongoDB. 
 
-The pipeline utilizes two core Firebase services for data storage: 
+* **Cloud Storage Firebase:** Referring to buckets. This service is used for storing larger objects like the images of the products that are associated with the data, then referenced in our collections to be used later in the app. 
 
-* **Cloud Firestore (NoSQL):** This database stores users and listings data in a NoSQL structure. 
+### <a id="25"></a> 2.5. Data Computation  
 
-* **Cloud Storage Firebase:** Specifically buckets. This service is used for storing larger objects like images of the products that are associated with the data. 
+This phase of the pipeline is where the specific queries are made using the Firebase REST API. These queries use the data from Cloud Firestore and extract the most relevant things, based on the business questions and the analytical requirements. This stage involves extracting, filtering, and aggregating data nodes to derive insights and prepare it so it can be presented later on. This includes everything that has to do with turning raw data into information, using insights and structures that can help us identify patterns, behavioral practices and overall application usage to solve various questions that are important for the business per se.
 
-### 5. Data Computation  
+### <a id="26"></a> 2.6. Data Visualization  
 
-This phase of the pipeline is where the specific queries are made using the Firebase REST API. These queries use the data from Cloud Firestore and extract the most relevant things, based on the business questions and the analytical requirements. This stage involves extracting, filtering, and aggregating data to derive insights and prepare it for presentation. 
+The final layer of the pipeline is for visualization of the data, this is made in **Power BI**, where we will present our data finalized for delivery, including graphs, charts and other methods of showing data in a digestible manner to be better comprehended and managed for its proper usage.
 
-
-### 6. Data Visualization  
-
-The final layer of the pipeline is for visualization of the data, this is made with **Power BI**.
-
-### Business Questions (BQ) Visualization in Analytics Pipeline
+### <a id="27"></a> 2.7. Business Questions (BQ) Visualization in Analytics Pipeline
+The following diagram shows the analytics pipeline we've contemplated in its design for it to be better understood. It includes the steps we've discussed above and expands on its connections.
 ![Analytics Pipeline](https://github.com/user-attachments/assets/71bc1f49-9f23-42b3-b5e1-93bce0293dc4)
 
 
-❌Falta Business Questions
+❌ **Faltan Business Questions**
 
 ## <a id="3"></a> 3. Architectural design (AD)
 
