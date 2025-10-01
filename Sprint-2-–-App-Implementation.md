@@ -8,6 +8,54 @@
   - [Design patterns](#32)
 + [4.  List of implemented features (IF)](#4)
 
+## <a id="2"></a> 2.  Analytics Pipeline 
+
+The analytics pipeline is designed to clearly define each stage that contributes to the visualization of key business questions. To achieve this, the pipeline is structured into the following six distinct steps: 
+
+ 
+
+### 1. Data Source  
+
+This stage of the pipeline is related to the sources where the data comes from. Having two principal sources: 
+
+* **Users Data:** Data collected from the user interactions and profiles. 
+
+* **Listings Data:** Data on items or listings when they're uploaded. 
+
+ 
+
+### 2. Data Ingestion  
+
+This stage is in charge of receiving all the data from the sources.  
+
+ 
+
+### 3. Data integration  
+
+Once the data is ingested, it is formatted and organized to a JSON according to the structure of Firebase, that is the platform that manages the data storage. This formatting allows the data to be used by the Firebase services. 
+
+### 4. Data Storage 
+
+The pipeline utilizes two core Firebase services for data storage: 
+
+* **Cloud Firestore (NoSQL):** This database stores users and listings data in a NoSQL structure. 
+
+* **Cloud Storage Firebase:** Specifically buckets. This service is used for storing larger objects like images of the products that are associated with the data. 
+
+### 5. Data Computation  
+
+This phase of the pipeline is where the specific queries are made using the Firebase REST API. These queries use the data from Cloud Firestore and extract the most relevant things, based on the business questions and the analytical requirements. This stage involves extracting, filtering, and aggregating data to derive insights and prepare it for presentation. 
+
+
+### 6. Data Visualization  
+
+The final layer of the pipeline is for visualization of the data, this is made with --- 
+
+### Business Questions (BQ) Visualization in Analytics Pipeline
+![Analytics Pipeline](https://github.com/user-attachments/assets/c7ede209-e40b-471d-b33c-2bc8813d11a0)
+
+
+
 ## <a id="3"></a> 3.  Architectural design (AD)
 
 ### <a id="31"></a> 3.1  Architectural design
