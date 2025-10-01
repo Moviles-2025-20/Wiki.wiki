@@ -49,10 +49,11 @@ This phase of the pipeline is where the specific queries are made using the Fire
 
 ### 6. Data Visualization  
 
-The final layer of the pipeline is for visualization of the data, this is made with ❌Falta.
+The final layer of the pipeline is for visualization of the data, this is made with **Power BI**.
 
 ### Business Questions (BQ) Visualization in Analytics Pipeline
-![Analytics Pipeline](https://github.com/user-attachments/assets/c7ede209-e40b-471d-b33c-2bc8813d11a0)
+![Analytics Pipeline](https://github.com/user-attachments/assets/71bc1f49-9f23-42b3-b5e1-93bce0293dc4)
+
 
 ❌Falta Business Questions
 
