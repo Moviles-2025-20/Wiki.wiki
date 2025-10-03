@@ -17,6 +17,18 @@
     * [Design patterns on Flutter](#322)
 + [4.  List of implemented features (IF)](#4)
 
+## <a id="1"></a> 1. Business questions (BQs)
+The following table contains all the business questions that were implemented in this sprint, with their respective type, rationale, and the view in which they were implemented. 
+
+|№|Business question|Type|Rationale| View in which it was implemented|
+|--|----|----|---|---|
+|1| What is the device type and operating system that causes the most app crashes in the last month?| Type 1 | | |
+|2| How many days have passed since the user last interacted with the "Wish Me Luck" roulette feature?| Type 2 | | |
+|3| How many activities from the weekly challenge has the user completed in the last 30 days?| Type 2 | | |
+|4| Does the user usually prefer indoor or outdoor activities?| Type 2 | | |
+|5| What percentage of users use the “Whish me Luck” feature compared to browsing the activity list manually?| Type 3 | | |
+|6| Which are the most common activity types preferred among unique users in the past month?| Type * (2 and 4)| ||
+
 ## <a id="2"></a> 2.  Analytics Pipeline 
 
 The analytics pipeline is designed to clearly define each stage that contributes to the visualization of key business questions. To achieve this, the pipeline is structured into the following six distinct steps (up until 2.6.): 
