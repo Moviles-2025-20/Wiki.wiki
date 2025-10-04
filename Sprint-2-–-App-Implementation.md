@@ -103,7 +103,7 @@ Our stack targets a smooth, cross-platform experience with Firebase as the backb
 
 * **Swift (iOS-specific):** The iOS client is implemented in Swift (SwiftUI + platform SDKs) to provide native performance and platform-specific capabilities, integrating Firebase SDKs for auth, data, and storage.
 
-#### Backend Services**
+#### Backend Services
 
 **Firebase:** Core Firebase services power the app:
  - **Firebase Authentication:** Unified sign-in with the following **enabled providers**: Email & Password, **Google**, **Facebook**, **Twitter**, and **GitHub**. This setup supports secure login, account linking, and consistent identities across platforms.
