@@ -1,6 +1,39 @@
 # <a id="0"></a> **Sprint 2 – App Implementation**
 ## Index
 [Sprint 2 - Home](#0)
+- [<a id="0"></a> **Sprint 2 – App Implementation**](#sprint-2-app-implementation)
+   * [Index](#index)
+   * [<a id="1"></a> 1. Business questions (BQs)](#1-business-questions-bqs)
+   * [<a id="2"></a> 2.  Analytics Pipeline ](#2-analytics-pipeline)
+      + [<a id="21"></a> 2.1. Data Source  ](#21-data-source)
+      + [<a id="22"></a> 2.2. Data Ingestion  ](#22-data-ingestion)
+      + [<a id="23"></a> 2.3. Data Integration  ](#23-data-integration)
+      + [<a id="24"></a> 2.4. Data Storage ](#24-data-storage)
+      + [<a id="25"></a> 2.5. Data Computation  ](#25-data-computation)
+      + [<a id="26"></a> 2.6. Data Visualization  ](#26-data-visualization)
+      + [<a id="27"></a> 2.7. Business Questions (BQ) Visualization in Analytics Pipeline](#27-business-questions-bq-visualization-in-analytics-pipeline)
+   * [<a id="3"></a> 3. Architectural design (AD)](#3-architectural-design-ad)
+      + [<a id="31"></a> 3.1 Technology Stack Overview](#31-technology-stack-overview)
+      + [<a id="31"></a> 3.1 High-Level Architecture Diagram](#31-high-level-architecture-diagram)
+      + [<a id="32"></a> 3.2 UML Component Diagram](#32-uml-component-diagram)
+      + [<a id="33"></a> 3.3 Design patterns](#33-design-patterns)
+         - [<a id="331"></a> 3.3.1 Design patterns on Swift](#331-design-patterns-on-swift)
+            * [Class Diagram: Singleton pattern](#class-diagram-singleton-pattern)
+            * [Class Diagram: Observer pattern](#class-diagram-observer-pattern)
+            * [Class Diagram: Strategy pattern](#class-diagram-strategy-pattern)
+         - [<a id="332"></a> 3.3.2 Design patterns on Flutter](#332-design-patterns-on-flutter)
+            * [Class Diagram: Singleton pattern](#class-diagram-singleton-pattern-1)
+            * [Class Diagram: Observer pattern](#class-diagram-observer-pattern-1)
+            * [Class Diagram: Factory pattern](#class-diagram-factory-pattern)
+   * [<a id="4"></a> 4. List of implemented features (IF)](#4-list-of-implemented-features-if)
+
+<!-- TOC end -->
+
+<!-- TOC --><a name="sprint-2-app-implementation"></a>
+# <a id="0"></a> **Sprint 2 – App Implementation**
+<!-- TOC --><a name="index"></a>
+## Index
+[Sprint 2 - Home](#0)
 + [1. Business questions (BQs)](#1)
 + [2. Analytics pipeline (AP)](#2)
   - [Data Source](#21)
