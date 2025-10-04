@@ -120,6 +120,14 @@ Our stack targets a smooth, cross-platform experience with Firebase as the backb
 ### <a id="31"></a> 3.1 High-Level Architecture Diagram
 ![HighLevelArchiteture](https://github.com/user-attachments/assets/f406bb26-8766-477f-99b8-7f93fda69f2d)
 
+The previous diagram represents a high-level architecture that we will implement this sprint in both applications, following the MVVM (Model–View–ViewModel) pattern. The solution is organized into three sections: View, ViewModel, and Model. The View is the user interface where people interact with the app. It captures UI events (for example, button taps and text input) and forwards them to the ViewModel. It also listens for property-change notifications coming from the ViewModel so the UI stays in sync with the current state.
+
+The ViewModel acts as an intermediary between the View and the Model. It processes the UI events, applies validation and navigation decisions, and requests data or actions from the Model. When the Model updates, the ViewModel publishes the new state so the View can refresh automatically without tight coupling.
+
+The Model encapsulates the business logic and is responsible for data access. In our case, it integrates with Firebase services: Authentication (user sign-up/sign-in), Cloud Firestore (primary store for users, events, and preferences), and Cloud Storage (media such as avatars and event images). When a task benefits from server execution, the Model can also call our FastAPI service for ML inference (e.g., classification or scoring) while using the current Firebase identity for secure access.
+
+In addition, the architecture includes an Analytics lane. The ViewModel emits standardized events and user properties to an Analytics service, which forwards them to Firebase Analytics for engagement metrics and to Crashlytics for stability tracking. These signals feed the analytics pipeline described in previously, enabling the BQ to be answered without coupling the UI to reporting tools.
+
 ### <a id="32"></a> 3.2 UML Component Diagram
 
 ### <a id="33"></a> 3.3 Design patterns
