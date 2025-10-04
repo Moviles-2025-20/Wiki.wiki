@@ -12,8 +12,6 @@
   - [Technology Stack Overview](#31)
   - [High-Level Architecture Diagram](#32)
   - [UML Component Diagram](#33)
-  - [UML Class Diagrams (Swift)](#34)
-  - [Widget/Component Diagrams (Flutter)](#35)
   - [Design patterns](#36)
     * [Design patterns on Swift](#361)
       - [Singleton](#3611)
