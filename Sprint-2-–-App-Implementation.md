@@ -72,11 +72,11 @@ This phase of the pipeline is where the specific queries are made using the Fire
 
 ### <a id="26"></a> 2.6. Data Visualization  
 
-The final layer of the pipeline is for visualization of the data, this is made in **Power BI**, where we will present our data finalized for delivery, including graphs, charts and other methods of showing data in a digestible manner to be better comprehended and managed for its proper usage.
+The final layer of the pipeline is for visualization of the data, this is made in **Firebase Analytics**, where we will present our data finalized for delivery, including graphs, charts and other methods of showing data in a digestible manner to be better comprehended and managed for its proper usage.
 
 ### <a id="27"></a> 2.7. Business Questions (BQ) Visualization in Analytics Pipeline
 The following diagram shows the analytics pipeline we've contemplated in its design for it to be better understood. It includes the steps we've discussed above and expands on its connections.
-![Analytics Pipeline](https://github.com/user-attachments/assets/71bc1f49-9f23-42b3-b5e1-93bce0293dc4)
+![Analytics Pipeline](https://github.com/user-attachments/assets/2dd9101c-c2c8-468f-936f-3d343cfdb993)
 
 
 ❌ **Faltan Business Questions**
