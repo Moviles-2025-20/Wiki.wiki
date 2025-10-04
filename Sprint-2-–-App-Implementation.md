@@ -73,12 +73,25 @@ The following diagram shows the analytics pipeline we've contemplated in its des
 ❌ **Faltan Business Questions**
 
 ## <a id="3"></a> 3. Architectural design (AD)
+A complete architectural design of the system is provided using multiple diagrams, most of them following to the UML standard. The diagrams comprehensively display the architectural styles and patterns that were used, as well as the design patterns leveraged. Each diagram has an explanation that details the rationale behind the design choices.
 
-### <a id="31"></a> 3.1 Architectural design
+The chosen diagrams are:
 
-### <a id="32"></a> 3.2 Design patterns
+* Technology Stack Overview
+* High-Level Architecture Diagram
+* UML Component Diagram
+* UML Class Diagrams (Swift)
+* Widget/Component Diagrams (Flutter)
 
-#### <a id="321"></a> 3.2.1 Design patterns on Swift
+### <a id="31"></a> 3.1 Technology Stack Overview
+
+### <a id="31"></a> 3.1 High-Level Architecture Diagram
+
+### <a id="32"></a> 3.2 UML Component Diagram
+
+### <a id="33"></a> 3.3 Design patterns
+
+#### <a id="331"></a> 3.3.1 Design patterns on Swift
 
 ##### Class Diagram: Singleton pattern
 
@@ -86,7 +99,7 @@ The following diagram shows the analytics pipeline we've contemplated in its des
 
 ##### Class Diagram: Strategy pattern
 
-#### <a id="322"></a> 3.2.2 Design patterns on Flutter
+#### <a id="332"></a> 3.3.2 Design patterns on Flutter
 
 ##### Class Diagram: Singleton pattern
 
@@ -103,9 +116,9 @@ In practice, this provides a consistent and maintainable approach to managing mu
 
 | id | Feature   | View            | Description | Implement per platform |
 |----|-----------|-----------------|-------------|------------------------|
-|1| User authentication|||External|
+|1| User authentication|||e. User authentication f. Functionality that uses external services. |
 |2| Interest-based Personalization |||  type 2 question <br> -  smart features |
-|3| Event Listing ||| External |
-|4|||||
-|5|||||
+|3| Event Listing ||| f. Functionality that uses external services. |
+|4| Event Detail|||f. Functionality that uses external services.|
+|5| Onboarding Questionare|||f. Functionality that uses external services. |
 |6|||||
