@@ -23,8 +23,8 @@
       - [Factory](#3623)
 + [4.  List of implemented features (IF)](#4)
 + [5.  Repository links](#5)
-+ [6.  Ethics video](#5)
-
++ [6.  Ethics video](#6)
++ [7.  Contribution Table](#7)
 
 ## <a id="1"></a> 1. Business questions (BQs)
 The following table contains all the business questions that were implemented in this sprint, with their respective type, rationale, and the view in which they were implemented. 
@@ -180,3 +180,10 @@ In practice, this provides a consistent and maintainable approach to managing mu
 
 ## <a id="6"></a> 6. Ethics Video
 [Ethics video](https://youtu.be/t5FiuvFhYY0)
+
+## <a id="7"></a> 7. Contribution table
+Our team intentionally divided the work equitably across all members. Because many deliverables were co-created, raw activity metrics (such as number of: commits, pull requests, and issues) are not reliable indicators of individual contribution. Working styles varied: some teammates made fewer, larger commits while others preferred many small commits; some split tasks into granular bug-fix issues, while others addressed multiple items in a single PR. We also paired on tasks and invested time in reviews and coordination, which those metrics don’t fully capture.
+
+To provide a fair, transparent view, we compiled the contribution matrix in the linked Excel file. It itemizes deliverables, ownership, and status, and shows that responsibilities were planned and executed evenly. Every teammate contributed meaningfully across research, design, implementation, and documentation.
+
+[Work Distribution](https://uniandes-my.sharepoint.com/:x:/g/personal/n_villegasc_uniandes_edu_co/ER9Vfrz4ePdCsCVoxzeOBIoBrZWI1Fwkbgh0DI3KSihIwg?e=shpmXV)
