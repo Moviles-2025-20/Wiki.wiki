@@ -138,6 +138,17 @@ In addition, the architecture includes an Analytics lane. The ViewModel emits st
 ##### Class Diagram: Singleton pattern
 
 ##### Class Diagram: Observer pattern
+![Observer-Swift](https://github.com/user-attachments/assets/fde3a0da-5ea7-4a7e-851a-a2009e3439d0)
+
+This previous diagram represents the Observer pattern in the login view specifically, where the View is constantly reviewing the state of AuthViewModel, where most of the logic is presented. In this case, we have a diagram going all the way to the model, where the structure is taken from, and the AuthService, which is in charge of communicating with Firebase to emit the authorizations. This pattern shows up in a lot of other places in the code, but this was one of the easiest to show because of how early in the app it shows up. Let's break down how the flow works at runtime:
+
+- AuthService subscribes to Firebase’s auth state listener and emits values through AsyncStream.
+- AuthViewModel consumes the AsyncStream via for await, updates its @Published properties (user, isFirstTimeUser, etc.).
+- SwiftUI automatically observes AuthViewModel (via @EnvironmentObject/@ObservedObject) and re-renders dependent views when @Published values change.
+- LoginView additionally observes changes to isAuthenticated with .onChange to trigger navigation.
+- CountdownView observes a Timer publisher with .onReceive to time the auto-redirect.
+
+This provides us with a pattern where the view is able to update itself by looking for changes in the viewModel, who's responsible for the logic itself. Now, this is useful in many ways, but it has to be well-maintained. We have to create closures of the observables to prevent leaks, as well as avoiding the use of resources even when it is not necessary.
 
 ##### Class Diagram: Strategy pattern
 
