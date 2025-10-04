@@ -146,6 +146,14 @@ In addition, the architecture includes an Analytics lane. The ViewModel emits st
 ##### Class Diagram: Singleton pattern
 
 ##### Class Diagram: Observer pattern
+![Observer pattern](https://github.com/user-attachments/assets/08f581c3-00b1-4a25-a3fe-b7724624b5c4)
+
+The previous diagram represents the implementation of the Observer pattern in the Flutter application for managing state changes in the FreeTime feature. In this case, the Observer pattern is used to establish a one-to-many relationship between the ⁠ FreeTimeViewModel ⁠ (the subject) and multiple UI components (the observers), such as ⁠ FreeTimeView ⁠ and ⁠ EventCard ⁠. This pattern allows the ViewModel to automatically notify all dependent views when the state changes, keeping the UI synchronized without manual updates.
+
+The ⁠ FreeTimeViewModel ⁠ extends ⁠ ChangeNotifier ⁠ and maintains state like available events and free time slots. When data is loaded from Firestore, the ViewModel calls ⁠ notifyListeners() ⁠, which triggers all subscribed widgets to rebuild automatically. The ⁠ Provider ⁠ package acts as an intermediary, managing subscriptions and ensuring only listening widgets are updated. Additionally, this pattern makes the system easier to extend, which means that if you need to add another view that depends on the same data, you simply use ⁠ context.watch<FreeTimeViewModel>() ⁠ without modifying existing code.
+This pattern is not only used in this feature but all throughout the application, like in profile, wish me luck, map, etc. This is just an example to show how it works, which in conclusion is that ViewModel loads data from Firestore and updates then ViewModel calls notifyListeners(), Provider detects the change and automatically rebuilds all subscribed Observers (Views).
+
+In practice, this provides a consistent and maintainable approach to managing reactive state throughout the application, while keeping UI components decoupled from each other and focused solely on presentation. This same architectural pattern has been applied to other features in the system, such as event management, user profiles, and notification handling.
 
 ##### Class Diagram: Factory pattern
 ![Factory pattern on swift](https://github.com/user-attachments/assets/874da899-3d32-4c1b-bcec-b3a29a0b1d7c)
