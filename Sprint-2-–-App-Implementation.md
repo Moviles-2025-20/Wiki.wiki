@@ -93,6 +93,30 @@ The chosen diagrams are:
 
 ### <a id="31"></a> 3.1 Technology Stack Overview
 
+Our stack targets a smooth, cross-platform experience with Firebase as the backbone and a small auxiliary API for ML/automation tasks. The diagram below summarizes the layers and integrations.
+
+![TechStackOverview](https://github.com/user-attachments/assets/9d62393c-07bb-4635-a04d-2e54319d4b81)
+
+#### Frontend
+
+* **Flutter (Android-specific):** The Android client is built with Flutter (Dart), using its widget-based architecture for a reactive, fast UI and easy iteration. FlutterFire integrates core Firebase features directly into the app.
+
+* **Swift (iOS-specific):** The iOS client is implemented in Swift (SwiftUI + platform SDKs) to provide native performance and platform-specific capabilities, integrating Firebase SDKs for auth, data, and storage.
+
+#### Backend Services**
+
+**Firebase:** Core Firebase services power the app:
+ - **Firebase Authentication:** Unified sign-in with the following **enabled providers**: Email & Password, **Google**, **Facebook**, **Twitter**, and **GitHub**. This setup supports secure login, account linking, and consistent identities across platforms.
+ - **Cloud Firestore (NoSQL):** Primary data store for users, events, preferences, and app state. It provides real-time listeners, offline caching, and granular security via Firebase Rules.
+ - **Cloud Storage:** Stores media assets (e.g., avatars, event images) referenced from Firestore and protected with Storage Rules.
+
+**RESTful API (FastAPI):** A complementary Python microservice exposes endpoints for tasks that benefit from server execution (e.g., classification/pre-processing, scheduled jobs). This keeps complex logic modular, scalable, and independent of the clients.
+
+#### Analytics
+
+**Custom Analytics Pipeline:** The analytics pipeline tracks key user metrics, crashes, and engagement data, providing valuable insights that help answer business questions. These insights drive data-informed improvements, feature optimizations, and enhance decision-making processes for future development.
+
+
 ### <a id="31"></a> 3.1 High-Level Architecture Diagram
 
 ### <a id="32"></a> 3.2 UML Component Diagram
