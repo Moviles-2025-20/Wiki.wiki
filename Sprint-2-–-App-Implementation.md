@@ -1,6 +1,4 @@
-- [<a id="0"></a> **Sprint 2 – App Implementation**](#-a-id--0----a----sprint-2---app-implementation--)
-  * [Index](#index)
-- [<a id="0"></a> **Sprint 2 – App Implementation**](#-a-id--0----a----sprint-2---app-implementation---1)
+- [<a id="0"></a> **Sprint 2 – App Implementation**](#-a-id--0----a----sprint-2---app-implementation--1)
   * [Index](#index-1)
   * [<a id="1"></a> 1. Business questions (BQs)](#-a-id--1----a--1-business-questions--bqs-)
   * [<a id="2"></a> 2.  Analytics Pipeline](#-a-id--2----a--2--analytics-pipeline)
