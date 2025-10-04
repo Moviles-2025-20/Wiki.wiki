@@ -121,7 +121,7 @@ Our stack targets a smooth, cross-platform experience with Firebase as the backb
 
 
 ### <a id="31"></a> 3.1 High-Level Architecture Diagram
-![HighLevelArchiteture](https://github.com/user-attachments/assets/f406bb26-8766-477f-99b8-7f93fda69f2d)
+![HighLevelArchiteture](https://github.com/user-attachments/assets/035aaf63-b8e3-4ac4-8f6e-621f6bd83ddb)
 
 The previous diagram represents a high-level architecture that we will implement this sprint in both applications, following the MVVM (Model–View–ViewModel) pattern. The solution is organized into three sections: View, ViewModel, and Model. The View is the user interface where people interact with the app. It captures UI events (for example, button taps and text input) and forwards them to the ViewModel. It also listens for property-change notifications coming from the ViewModel so the UI stays in sync with the current state.
 
