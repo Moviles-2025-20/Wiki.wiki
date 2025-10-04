@@ -165,12 +165,16 @@ In practice, this provides a consistent and maintainable approach to managing mu
 
 | id | Feature   | View            | Description | Implement per platform |
 |----|-----------|-----------------|-------------|------------------------|
-|1| User authentication|||e. User authentication f. Functionality that uses external services. |
-|2| Interest-based Personalization |||  type 2 question <br> -  smart features |
-|3| Event Listing ||| f. Functionality that uses external services. |
-|4| Event Detail|||f. Functionality that uses external services.|
-|5| Onboarding Questionare|||f. Functionality that uses external services. |
-|6|||||
+|1| User authentication || | e. User authentication |
+|2| Interest-based Personalization ||| b. Type 2 question functionality <br> -  d. Smart feature functionality |
+|3| Event Listing ||| f. Functionality that uses external services |
+|4| Event Detail ||| f. Functionality that uses external services |
+|5| Onboarding Questionnaire ||| f. Functionality that uses external services |
+|6| Comment upload ||| a. Sensor-using functionality <br> f. Functionality that uses external services |
+|7| User indoor-outdoor preferences ||| b. Type 2 question functionality <br> Functionality that uses external services |
+|8| Map view ||| c. Context-Aware functionality |
+|9| Event recommendations ||| d. Smart feature functionality |
+|10| Wish Me Luck ||| a. Sensor-using functionality <br> b. Type 2 question functionality <br> d. Smart feature functionality |
 
 ## <a id="5"></a> 5. Repositories link
 * [Swift Implementation](https://github.com/Moviles-2025-20/Swifties)
