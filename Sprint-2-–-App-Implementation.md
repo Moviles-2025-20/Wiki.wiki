@@ -179,3 +179,4 @@ In practice, this provides a consistent and maintainable approach to managing mu
 * [Analytics]()
 
 ## <a id="6"></a> 6. Ethics Video
+[Ethics video](https://youtu.be/t5FiuvFhYY0)
