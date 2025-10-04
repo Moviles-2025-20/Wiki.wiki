@@ -163,18 +163,18 @@ In practice, this provides a consistent and maintainable approach to managing mu
 
 ## <a id="4"></a> 4. List of implemented features (IF)
 
-| id | Feature   | View            | Description | Implement per platform |
+| id | Feature   | View            | Description | Requirements met.      |
 |----|-----------|-----------------|-------------|------------------------|
-|1| User authentication || | e. User authentication |
-|2| Interest-based Personalization ||| b. Type 2 question functionality <br> -  d. Smart feature functionality |
-|3| Event Listing ||| f. Functionality that uses external services |
-|4| Event Detail ||| f. Functionality that uses external services |
-|5| Onboarding Questionnaire ||| f. Functionality that uses external services |
-|6| Comment upload ||| a. Sensor-using functionality <br> f. Functionality that uses external services |
-|7| User indoor-outdoor preferences ||| b. Type 2 question functionality <br> Functionality that uses external services |
-|8| Map view ||| c. Context-Aware functionality |
-|9| Event recommendations ||| d. Smart feature functionality |
-|10| Wish Me Luck ||| a. Sensor-using functionality <br> b. Type 2 question functionality <br> d. Smart feature functionality |
+|1| User authentication | This will be found as soon as a login option is selected (LoginView) | Lets the user be authenticated via different authentication-providers, and each group has 3 of these | e. User authentication |
+|2| Interest-based Personalization | Found during registration, the Wish Me Luck feature and Recommendations (and corresponding views) | Personalization throughout the app, found in events being recommended to what is shown in WishMeLucks, based on selected preferences and previous use-cases | b. Type 2 question functionality <br> -  d. Smart feature functionality |
+|3| Event Listing | Found on the Event-List page (EventListView) where all events are listed and filtered (2 tab button) | Listing of all the events on our page with its corresponding search bar and filtering options  | f. Functionality that uses external services |
+|4| Event Detail | After selecting any event in the list of events (EventDetailView) where the complete information is shown || f. Functionality that uses external services |
+|5| Onboarding Questionnaire | As soon as a new user registers, a questionnaire is shown to the user to fill their personal info (OnboardingView) | When registering a new user, created a questionnaire to fill the gaps on user preferences, what their demographics are and other data points that may be used in the future | f. Functionality that uses external services |
+|6| Comment upload | When leaving a comment on an event, thus, inside EventDetail, after pressing the `Leave a review` button (AddCommentView) | Uploading a comment with the use of the camera or photo library to let the user use photos in their reviews, which is more interactive | a. Sensor-using functionality <br> f. Functionality that uses external services |
+|7| User indoor-outdoor preferences | In the profile screen of the user (ProfileView) or the 4th tab in the bottom bar. | Lets the user see whether they are more prone to like events indoors or outdoorsy | b. Type 2 question functionality <br> Functionality that uses external services |
+|8| Map view | After toggling on the map feature in event list (MapView) to be shown | The map view is shown when toggled, letting the user calculate distances and see where these activities take place visually | c. Context-Aware functionality |
+|9| Event recommendations | Recommendations are shown on the Home Screen, below colored-buttons for the options (HomeView) | As soon as you go into the app, the application will list a top 5 of activities recommended to you on that same day via a model for classifying events based on preferences | d. Smart feature functionality |
+|10| Wish Me Luck | In its own dedicated page, tab 3 (WishMeLuckView) | WishMeLuck feature for users that are not sure on what to do, by helping them decide using data points of their previous information (past-events, likings, events already attended, etc) | a. Sensor-using functionality <br> b. Type 2 question functionality <br> d. Smart feature functionality |
 
 ## <a id="5"></a> 5. Repositories link
 * [Swift Implementation](https://github.com/Moviles-2025-20/Swifties)
