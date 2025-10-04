@@ -118,6 +118,7 @@ Our stack targets a smooth, cross-platform experience with Firebase as the backb
 
 
 ### <a id="31"></a> 3.1 High-Level Architecture Diagram
+![HighLevelArchiteture](https://github.com/user-attachments/assets/f406bb26-8766-477f-99b8-7f93fda69f2d)
 
 ### <a id="32"></a> 3.2 UML Component Diagram
 
