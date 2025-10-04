@@ -16,7 +16,7 @@
 | [Sprint 2](https://github.com/Moviles-2025-20/Wiki/wiki/Sprint-2-%E2%80%93-App-Implementation) | September 27th, 5:00 h |
 
 # Repositories
-* Link Swift: https://github.com/Moviles-2025-20/Swift
+* Link Swift: https://github.com/Moviles-2025-20/Swifties
 * Link Flutter: https://github.com/Moviles-2025-20/Flutter
 * Kanban Board: https://github.com/orgs/Moviles-2025-20/projects/6
 
