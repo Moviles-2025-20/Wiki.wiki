@@ -24,6 +24,9 @@
       - [Observer](#3622)
       - [Factory](#3623)
 + [4.  List of implemented features (IF)](#4)
++ [5.  Repository links](#5)
++ [6.  Ethics video](#5)
+
 
 ## <a id="1"></a> 1. Business questions (BQs)
 The following table contains all the business questions that were implemented in this sprint, with their respective type, rationale, and the view in which they were implemented. 
@@ -163,3 +166,11 @@ In practice, this provides a consistent and maintainable approach to managing mu
 |4| Event Detail|||f. Functionality that uses external services.|
 |5| Onboarding Questionare|||f. Functionality that uses external services. |
 |6|||||
+
+## <a id="5"></a> 5. Repositories link
+* [Swift Implementation](https://github.com/Moviles-2025-20/Swifties)
+* [Flutter Implementation](https://github.com/Moviles-2025-20/Flutter)
+* [Back]()
+* [Analytics]()
+
+## <a id="6"></a> 6. Ethics Video
