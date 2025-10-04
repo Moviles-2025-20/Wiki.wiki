@@ -22,12 +22,12 @@ The following table contains all the business questions that were implemented in
 
 |№|Business question|Type|Rationale| View in which it was implemented|
 |--|----|----|---|---|
-|1| What is the device type and operating system that causes the most app crashes in the last month?| Type 1 | | |
-|2| How many days have passed since the user last interacted with the "Wish Me Luck" roulette feature?| Type 2 | | |
-|3| How many activities from the weekly challenge has the user completed in the last 30 days?| Type 2 | | |
-|4| Does the user usually prefer indoor or outdoor activities?| Type 2 | | |
-|5| What percentage of users use the “Whish me Luck” feature compared to browsing the activity list manually?| Type 3 | | |
-|6| Which are the most common activity types preferred among unique users in the past month?| Type * (2 and 4)| ||
+|1| What is the device type and operating system that causes the most app crashes in the last month?| Type 1 | Monitoring app stability helps prioritize fixes and optimize performance without involving the end user, reducing user frustration.  |Analytics Dashboard |
+|2| How many days have passed since the user last interacted with the "Wish Me Luck" roulette feature?| Type 2 | Identifying how long it has been since the user used this feature, to enhance the user experience and let them know the last time they tried something new. | Wish me Luck Page/ Analytics Dashboard |
+|3| How many activities from the weekly challenge has the user completed in the last 30 days?| Type 2 |This question allows the app to motivate the user with progress tracking, encouraging consistent participation.  |Weekly challenge Page / Analytics Dashboard |
+|4| Does the user usually prefer indoor or outdoor activities?| Type 2 | Understanding this preference helps the app filter or prioritize event suggestions that match the user’s comfort or lifestyle.  | Profile Page / Analytics Dashboard |
+|5| What percentage of users use the “Whish me Luck” feature compared to browsing the activity list manually?| Type 3 | It evaluates user behavior when searching for an event, this can inform feature improvements or removals and optimize both the event search for the user and the recommendation algorithm.  | Analytics Dashboard |
+|6| Which are the most common activity types preferred among unique users in the past month?| Type * (2 and 4)| By considering each user’s unique preferences while avoiding bias from repeated participation, the app can use collective/popular trends to refine individual recommendations (Type 2). At the same time, these aggregated insights provide third parties (e.g., organizers, sponsors) with a clear view of popular activity types to better plan future events (Type 4).  | Home Page / Analytics Dashboard |
 
 ## <a id="2"></a> 2.  Analytics Pipeline 
 
