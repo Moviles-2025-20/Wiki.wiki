@@ -136,7 +136,7 @@ In addition, the architecture includes an Analytics lane. The ViewModel emits st
 #### <a id="331"></a> 3.3.1 Design patterns on Swift
 
 ##### Class Diagram: Singleton pattern
-![Singleton-Swift](https://github.com/user-attachments/assets/fcccc7b0-6cc8-465f-84fb-1ef1c89e7e83)
+![Singleton-Swift](https://github.com/user-attachments/assets/a150934c-2f7d-46b7-b544-557a8f7e741a)
 
 The previous diagram represents the Singleton pattern implemented for the authentication layer through the AuthService class, which wraps the Firebase Authentication SDK. This pattern guarantees consistent access to the same instance across the application. By restricting construction to a single instance, the app avoids the overhead and risks of creating multiple auth clients that could lead to resource waste or inconsistent state.
 
