@@ -152,7 +152,8 @@ This provides us with a pattern where the view is able to update itself by looki
 
 ##### Class Diagram: Factory pattern
 
-[Cover_letter_SSW.pdf](https://github.com/user-attachments/files/22704957/Cover_letter_SSW.pdf)
+<img width="1993" height="1927" alt="Pattern" src="https://github.com/user-attachments/assets/9674d13c-f8c4-4918-9891-dddadf5676d3" />
+
 
 The Factory Pattern implemented in this project addresses a critical code duplication issue where five different ViewModels (WeeklyChallengeViewModel, UserInfoViewModel, EventListViewModel, HomeViewModel, and WishMeLuckViewModel) contained identical 80+ line methods for parsing Firestore documents into Event objects. The EventFactory class centralizes this complex object creation logic by providing static factory methods that accept either QueryDocumentSnapshot or DocumentSnapshot inputs and return fully-constructed Event instances with all nested components (EventLocation, EventSchedule, EventMetadata, EventStats, and EventCost). This design decision was made to improve maintainability, eliminate redundancy, and establish a single source of truth for Event creation logic. The factory employs method overloading to handle different Firestore document types and delegates parsing of nested components to specialized private methods, ensuring separation of concerns. By implementing this pattern, we reduced the codebase by approximately 240 lines of duplicated code while making future modifications to Event parsing significantly easier, as changes now only need to be made in one location rather than across five separate ViewModels.
 
