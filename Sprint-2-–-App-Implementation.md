@@ -130,6 +130,7 @@ The Model encapsulates the business logic and is responsible for data access. In
 In addition, the architecture includes an Analytics lane. The ViewModel emits standardized events and user properties to an Analytics service, which forwards them to Firebase Analytics for engagement metrics and to Crashlytics for stability tracking. These signals feed the analytics pipeline described in previously, enabling the BQ to be answered without coupling the UI to reporting tools.
 
 ### <a id="32"></a> 3.2 UML Component Diagram
+![ComponentDiagram-Swift](https://github.com/user-attachments/assets/4097fd94-98e6-4d49-be08-9e91a9540889)
 
 ### <a id="33"></a> 3.3 Design patterns
 
