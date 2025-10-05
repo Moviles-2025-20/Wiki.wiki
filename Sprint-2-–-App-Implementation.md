@@ -138,6 +138,11 @@ In addition, the architecture includes an Analytics lane. The ViewModel emits st
 ##### Class Diagram: Singleton pattern
 ![Singleton-Swift](https://github.com/user-attachments/assets/fcccc7b0-6cc8-465f-84fb-1ef1c89e7e83)
 
+The previous diagram represents the Singleton pattern implemented for the authentication layer through the AuthService class, which wraps the Firebase Authentication SDK. This pattern guarantees consistent access to the same instance across the application. By restricting construction to a single instance, the app avoids the overhead and risks of creating multiple auth clients that could lead to resource waste or inconsistent state.
+
+In our case, the AuthService singleton ensures that all modules—LoginView, RegisterView, HomeView, and their view models—reference the same authentication service, centralizing sign-in, sign-out, password reset, and provider login logic. This centralization simplifies maintenance: changes to auth logic are made once in AuthService and immediately apply everywhere, lowering the chance of divergent behavior or bugs.
+
+Moreover, the singleton improves accessibility of critical functionality. Any part of the app (typically through AuthViewModel) can call AuthService.shared without instantiating new objects or passing dependencies around manually. This promotes code reuse and consistency, and it keeps global state (the signed-in user and auth state stream) in one place, contributing to cleaner, more maintainable code over time
 
 ##### Class Diagram: Observer pattern
 ![Observer-Swift](https://github.com/user-attachments/assets/fde3a0da-5ea7-4a7e-851a-a2009e3439d0)
@@ -190,6 +195,8 @@ In practice, this provides a consistent and maintainable approach to managing mu
 |8| Map view | After toggling on the map feature in event list (MapView) to be shown | The map view is shown when toggled, letting the user calculate distances and see where these activities take place visually | c. Context-Aware functionality |
 |9| Event recommendations | Recommendations are shown on the Home Screen, below colored-buttons for the options (HomeView) | As soon as you go into the app, the application will list a top 5 of activities recommended to you on that same day via a model for classifying events based on preferences | d. Smart feature functionality |
 |10| Wish Me Luck | In its own dedicated page, tab 3 (WishMeLuckView) | WishMeLuck feature for users that are not sure on what to do, by helping them decide using data points of their previous information (past-events, likings, events already attended, etc) | a. Sensor-using functionality <br> b. Type 2 question functionality <br> d. Smart feature functionality |
+|11| Show how many days have passed since using the Wish Me Luck | In its own dedicated page, tab 3 (WishMeLuckView) | WishMeLuck feature for users that are not sure on what to do, by helping them decide using data points of their previous information (past-events, likings, events already attended, etc) | b. Functionality that answers type 2 questions. |
+|12| Show how may activities the user has done from the weekly challenge | Weekly challenge feature allows the user to try different events, and enjoy the gamification of doing daily/weekly activities. | b. Functionality that answers type 2 questions. |
 
 ## <a id="5"></a> 5. Repositories link
 * [Swift Implementation](https://github.com/Moviles-2025-20/Swifties)
