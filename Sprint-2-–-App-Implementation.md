@@ -213,6 +213,8 @@ The Factory Pattern implemented in this project addresses a critical code duplic
 #### <a id="332"></a> 3.3.2 Design patterns on Flutter
 
 ##### Class Diagram: Singleton pattern
+![flutterSingleton](https://github.com/user-attachments/assets/b5d175b7-38aa-47a5-90fb-ef6b40530411)
+
 
 ##### Class Diagram: Observer pattern
 ![Observer pattern](https://github.com/user-attachments/assets/08f581c3-00b1-4a25-a3fe-b7724624b5c4)
