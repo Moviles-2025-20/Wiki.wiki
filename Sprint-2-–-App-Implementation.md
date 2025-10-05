@@ -132,6 +132,25 @@ In addition, the architecture includes an Analytics lane. The ViewModel emits st
 ### <a id="32"></a> 3.2 UML Component Diagram
 ![ComponentDiagram-Swift](https://github.com/user-attachments/assets/4097fd94-98e6-4d49-be08-9e91a9540889)
 
+The diagram above is a UML components diagram for both mobile applications. A component is a self-contained unit that exposes clear interfaces and fulfills a specific role. In our architecture, the Flutter Mobile Application and the Swift Mobile Application act as client components that depend on two provider families:
+
+1. **Firebase SDK (decomposed into sub-components)**
+
+* Cloud Firestore (Database): stores users, events, preferences, and app state.
+* Firebase Storage: keeps media assets (e.g., event images, avatars) referenced from Firestore.
+* Firebase Authentication: manages identities and secure sign-in across providers.
+* Firebase Analytics: collects engagement and stability signals used by our analytics pipeline.
+
+2. **Event Recommendation API (Web Service)**
+
+* Encapsulates our recommendation model behind an HTTP endpoint.
+* Each client sends user/context features (e.g., preferences, free-time slots, location/time) and receives a ranked list of events with scores and metadata.
+* Centralizing the model here lets both apps reuse the same logic, scale it independently, and improve recommendation quality without changing the clients.
+
+**Interfaces & connectors:** The lollipop symbols on Firebase and the API denote provided interfaces (their public SDK/HTTP contracts). The socket symbols on the client apps denote required interfaces. The connectors show each client binding to the same provider interfaces, ensuring consistent behavior and parity across platforms.
+
+**Justification:** This componentization cleanly separates concerns: clients handle UI, Firebase handles identity/data/media/analytics, and the Recommendation API handles ML inference. The result is better maintainability, consistent cross-platform behavior, and operational scalability.
+
 ### <a id="33"></a> 3.3 Design patterns
 
 #### <a id="331"></a> 3.3.1 Design patterns on Swift
@@ -211,6 +230,6 @@ In practice, this provides a consistent and maintainable approach to managing mu
 ## <a id="7"></a> 7. Contribution table
 Our team intentionally divided the work equitably across all members. Because many deliverables were co-created, raw activity metrics (such as number of: commits, pull requests, and issues) are not reliable indicators of individual contribution. Working styles varied: some teammates made fewer, larger commits while others preferred many small commits; some split tasks into granular bug-fix issues, while others addressed multiple items in a single PR. We also paired on tasks and invested time in reviews and coordination, which those metrics don’t fully capture.
 
-To provide a fair, transparent view, we compiled the contribution matrix in the linked Excel file. It itemizes deliverables, ownership, and status, and shows that responsibilities were planned and executed evenly. Every teammate contributed meaningfully across research, design, implementation, and documentation.
+To provide a fair, transparent view, we compiled the contribution matrix in the linked Excel file. It itemizes deliverables and ownership, and shows that responsibilities were planned and executed evenly. Every teammate contributed meaningfully across research, design, implementation, and documentation.
 
 [Work Distribution](https://uniandes-my.sharepoint.com/:x:/g/personal/n_villegasc_uniandes_edu_co/ER9Vfrz4ePdCsCVoxzeOBIoBrZWI1Fwkbgh0DI3KSihIwg?e=shpmXV)
