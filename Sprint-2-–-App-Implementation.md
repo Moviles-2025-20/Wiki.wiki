@@ -200,13 +200,15 @@ This previous diagram represents the Observer pattern in the login view specific
 
 This provides us with a pattern where the view is able to update itself by looking for changes in the viewModel, who's responsible for the logic itself. Now, this is useful in many ways, but it has to be well-maintained. We have to create closures of the observables to prevent leaks, as well as avoiding the use of resources even when it is not necessary.
 
-#### <a id="332"></a> 3.3.2 Design patterns on Flutter
+
 
 ##### Class Diagram: Factory pattern
 
 ![Factory pattern](https://github.com/user-attachments/assets/a540e82a-0666-4b1b-9afd-3b419947e331)
 
 The Factory Pattern implemented in this project addresses a critical code duplication issue where five different ViewModels (WeeklyChallengeViewModel, UserInfoViewModel, EventListViewModel, HomeViewModel, and WishMeLuckViewModel) contained identical 80+ line methods for parsing Firestore documents into Event objects. The EventFactory class centralizes this complex object creation logic by providing static factory methods that accept either QueryDocumentSnapshot or DocumentSnapshot inputs and return fully-constructed Event instances with all nested components (EventLocation, EventSchedule, EventMetadata, EventStats, and EventCost). This design decision was made to improve maintainability, eliminate redundancy, and establish a single source of truth for Event creation logic. The factory employs method overloading to handle different Firestore document types and delegates parsing of nested components to specialized private methods, ensuring separation of concerns. By implementing this pattern, we reduced the codebase by approximately 240 lines of duplicated code while making future modifications to Event parsing significantly easier, as changes now only need to be made in one location rather than across five separate ViewModels.
+
+#### <a id="332"></a> 3.3.2 Design patterns on Flutter
 
 ##### Class Diagram: Singleton pattern
 
