@@ -78,7 +78,6 @@ The final layer of the pipeline is for visualization of the data, this is made i
 The following diagram shows the analytics pipeline we've contemplated in its design for it to be better understood. It includes the steps we've discussed above and expands on its connections.
 ![Analytics Pipeline](https://github.com/user-attachments/assets/2dd9101c-c2c8-468f-936f-3d343cfdb993)
 
-
 | # | Business Question (BQ) | Type | Transformation/Queries | Implemented Visualization (Type and Details) |
 |---|-------------------------|----------|------------------------|----------------------------------------------|
 | 1 | What is the device type and operating system that causes the most app crashes in the last month? | Type 1 | Filter last 30 days from crash logs (Crashlytics export) | Horizontal bar chart with the number of crashes by OS types and devices |
