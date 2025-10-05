@@ -78,7 +78,7 @@ The final layer of the pipeline is for visualization of the data, this is made i
 The following diagram shows the analytics pipeline we've contemplated in its design for it to be better understood. It includes the steps we've discussed above and expands on its connections.
 ![Analytics Pipeline](https://github.com/user-attachments/assets/2dd9101c-c2c8-468f-936f-3d343cfdb993)
 
-<head></head>
+
 # | Business Question (BQ) | Type | Transformation/Queries | Implemented Visualization (Type and Details)
 -- | -- | -- | -- | --
 1 | What is the device type and operating system that causes the most app crashes in the last month? | Type 1 | Filter last 30 days from crash logs (Crashlytics export) | Horizontal Barnhart, with the number of chrases and the OS Types and devices.
@@ -86,7 +86,7 @@ The following diagram shows the analytics pipeline we've contemplated in its des
 3 | How many activities from the weekly challenge has the user completed in the last 30 days? | Type 2 | Count competition on the database, according to the interaction with the challenges (where the user gave as an input that they had attended). | Shows in the calendar the number of days the user has gone, marking with color the day that they attended.
 4 | Does the user usually prefer indoor or outdoor activities? | Type 2 | During the onboarding questionaire the user inputs the preference (in each corner the indoor or outdoor), according to this they get recommendations, and also with the data collected of the events they have gone, this percentage can change | "Heat bar", in each corner the opposite types (and according to which one they prefer is closer to each extremity.
 5 | What percentage of users use the “Wish Me Luck” feature compared to browsing the activity list manually? | Type 3 | Compute distinct users who did roulette vs browse in last 30 days; show share of each and overlap.| Bar chart where the time is compared, in the analytics dashboard.
-6 | Which are the most common activity types preferred among unique users in the past month? | Type *(2 and 4) | Count distinct users engaging with each activity_type in last 30 days (avoiding repeated participation bias). | Horizontal barchart with the top 5–10 types, separating the segments.|
+6 | Which are the most common activity types preferred among unique users in the past month? | Type *(2 and 4) | Count distinct users engaging with each activity_type in last 30 days (avoiding repeated participation bias). | Horizontal barchart with the top 5–10 types, separating the segments.
 
 
 ## <a id="3"></a> 3. Architectural design (AD)
