@@ -152,6 +152,21 @@ The diagram above is a UML components diagram for both mobile applications. A co
 **Justification:** This componentization cleanly separates concerns: clients handle UI, Firebase handles identity/data/media/analytics, and the Recommendation API handles ML inference. The result is better maintainability, consistent cross-platform behavior, and operational scalability.
 
 ### <a id="33"></a> 3.3 Design patterns
+To keep both apps easy to maintain and consistent, we used the same high-level approach (MVVM + reactive state) and then picked platform-friendly patterns where they fit best. We split the work by platform—iOS (Swift/SwiftUI) and Android (Flutter)—and aimed for feature parity (auth, data, recommendations, analytics). Where the ecosystems differ, we chose patterns that reduce coupling, improve testability, and make future changes safer: Singleton for shared services, Observer for UI reactivity, and Factory/Strategy when we need interchangeable behaviors.
+
+We also rely on third-party managed services to move faster and increase reliability:
+
+* Firebase Authentication, Firestore, Storage, and Analytics handle identity, data, media, and telemetry through battle-tested SDKs.
+* When helpful, we consult external APIs (e.g., location/maps or similar) to power context-aware features.
+
+In addition, we moved the heavy recommendation logic to a separate web service that the apps call over HTTP. Practically speaking, the apps keep the UI and light orchestration, while the server runs the recommendation model. This setup—together with our third-party services—lets us:
+
+* Update the model without shipping a new app
+* Scale each piece independently (Firebase scales auth/data; our service scales ML)
+* Reuse the same endpoint from both iOS and Android
+* Keep secrets and model weights on the server, improving security and compliance
+
+Each diagram below includes its rationale to show how the pattern and the third-party services work together: the clients focus on UI, Firebase handles identity/data/media/analytics, and the recommendation service focuses on ML, giving us cleaner boundaries, consistent behavior across platforms, and space to grow.
 
 #### <a id="331"></a> 3.3.1 Design patterns on Swift
 
@@ -176,6 +191,8 @@ This previous diagram represents the Observer pattern in the login view specific
 - CountdownView observes a Timer publisher with .onReceive to time the auto-redirect.
 
 This provides us with a pattern where the view is able to update itself by looking for changes in the viewModel, who's responsible for the logic itself. Now, this is useful in many ways, but it has to be well-maintained. We have to create closures of the observables to prevent leaks, as well as avoiding the use of resources even when it is not necessary.
+
+#### <a id="332"></a> 3.3.2 Design patterns on Flutter
 
 ##### Class Diagram: Factory pattern
 
