@@ -136,6 +136,8 @@ In addition, the architecture includes an Analytics lane. The ViewModel emits st
 #### <a id="331"></a> 3.3.1 Design patterns on Swift
 
 ##### Class Diagram: Singleton pattern
+![Singleton-Swift](https://github.com/user-attachments/assets/fcccc7b0-6cc8-465f-84fb-1ef1c89e7e83)
+
 
 ##### Class Diagram: Observer pattern
 ![Observer-Swift](https://github.com/user-attachments/assets/fde3a0da-5ea7-4a7e-851a-a2009e3439d0)
@@ -152,9 +154,7 @@ This provides us with a pattern where the view is able to update itself by looki
 
 ##### Class Diagram: Factory pattern
 
-<img 
-    src="https://github.com/user-attachments/assets/a540e82a-0666-4b1b-9afd-3b419947e331" 
-    style="width: auto; height: auto; max-width: 100%; object-fit: contain;">
+![Factory pattern](https://github.com/user-attachments/assets/a540e82a-0666-4b1b-9afd-3b419947e331)
 
 The Factory Pattern implemented in this project addresses a critical code duplication issue where five different ViewModels (WeeklyChallengeViewModel, UserInfoViewModel, EventListViewModel, HomeViewModel, and WishMeLuckViewModel) contained identical 80+ line methods for parsing Firestore documents into Event objects. The EventFactory class centralizes this complex object creation logic by providing static factory methods that accept either QueryDocumentSnapshot or DocumentSnapshot inputs and return fully-constructed Event instances with all nested components (EventLocation, EventSchedule, EventMetadata, EventStats, and EventCost). This design decision was made to improve maintainability, eliminate redundancy, and establish a single source of truth for Event creation logic. The factory employs method overloading to handle different Firestore document types and delegates parsing of nested components to specialized private methods, ensuring separation of concerns. By implementing this pattern, we reduced the codebase by approximately 240 lines of duplicated code while making future modifications to Event parsing significantly easier, as changes now only need to be made in one location rather than across five separate ViewModels.
 
