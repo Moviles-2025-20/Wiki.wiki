@@ -215,6 +215,10 @@ The Factory Pattern implemented in this project addresses a critical code duplic
 ##### Class Diagram: Singleton pattern
 ![flutterSingleton](https://github.com/user-attachments/assets/b5d175b7-38aa-47a5-90fb-ef6b40530411)
 
+The diagram represents the implementation of the Singleton and MVVM (Model-View-ViewModel) patterns within the Flutter application’s authentication and user management modules. In this structure, the AuthService class acts as a Singleton, providing a single point of access to Firebase Authentication across the entire app, while the AuthViewModel serves as the intermediary between the user interface (UI) and the underlying authentication logic. The AuthService encapsulates the FirebaseAuth instance and exposes unified methods such as loginWithProvider() and logout(). This ensures that all authentication operations—whether initiated from the login, profile, comment, or event detail screens—use the same consistent service instance.
+
+Above it, the AuthViewModel coordinates communication between the UI components (Login, Home, Profile, MakeComment, and EventDetail) and the AuthService. It also maintains a reference to Firestore via FirebaseService.firestore, which follows a similar Singleton access pattern. This allows the ViewModel to fetch user-related or event-related data directly from Firestore without redundant initialization. Overall, this design provides a scalable and maintainable architecture for managing user sessions and related data. The Singleton pattern ensures consistent global access to Firebase services in authentication, while the ViewModel pattern keeps the app reactive, modular, and easy to extend—allowing new screens or features to integrate seamlessly with the existing authentication flow.
+
 
 ##### Class Diagram: Observer pattern
 ![Observer pattern](https://github.com/user-attachments/assets/08f581c3-00b1-4a25-a3fe-b7724624b5c4)
