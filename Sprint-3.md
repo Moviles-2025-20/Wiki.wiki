@@ -2,7 +2,7 @@
 + [1.  List of implemented features (IF)](#1)
 
 
-## <a id="1"></a> 4. List of implemented features (IF) Sprint 2 and 3
+## <a id="1"></a> 9.a List of implemented features (IF) Sprint 2 and 3
 | id | Feature | View | Description | Requirements met |
 |----|---------|------|-------------|-----------------|
 | 1 | User Authentication | Found as soon as a login option is selected (LoginView) | Allows users to authenticate via different authentication providers. The app supports three OAuth providers: Google, GitHub, and Facebook/Microsoft, giving users flexibility in how they access the platform securely | e. User authentication (3 providers EACH APP) |
@@ -17,3 +17,6 @@
 | 10 | Map View with Location-Based Recommendations | Accessible by toggling the map feature in the Event List view (MapView) | Displays events visually on an interactive map interface, showing where activities take place geographically. The map recommends 5 events near the user's current location, leveraging context-awareness to help users discover nearby activities. Users can calculate distances and understand the spatial distribution of available events | a. Sensor-using functionality (GPS)<br>c. Context-aware functionality |
 | 11 | Comment Upload with Camera | Found when leaving a comment on an event, accessible inside EventDetail after pressing the "Leave a review" button (AddCommentView) | Allows users to upload comments and reviews about events they've attended, with the ability to attach photos using the device's camera or photo library. This sensor-using functionality makes reviews more interactive and visual, enabling users to share their experiences more richly with the community | a. Sensor-using functionality (Camera)<br>f. Functionality that uses external services (Database) |
 | 12 | Event Recommendations Based on User's Free Time | Recommendations are shown on the Home Screen (List de eventos view) | The application displays a curated list of recommended events tailored to each user's available schedule. Using context-aware algorithms, the app analyzes the user's free time slots and calendar availability, then suggests the most relevant activities that fit within their schedule. | c. Context-aware functionality |
+
+## <a id="2"></a> 3 & 9b. Business Questions
+The following table contains all the business questions that were implemented in this sprint, with their respective type, rationale, and the view in which they were implemented. This questions are a new set of questions from the ones presented in the Sprint 1 Deliverable and they also differ from those used in the Sprint 2 Deliverable.
