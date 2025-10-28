@@ -30,3 +30,14 @@ Because our team is split across two implementation languages, each member imple
 |3| Which are the best and worst rated events in a month?| Type 4 |  |Analytics Dashboard |
 
 ## <a id="3"></a> 1, 6 & 9c. Eventual Connectivity
+### Eventual Connectivity Scenarios
+| ID | Title                    |                                                   Event Description                                                  |                                                 System Response                                                 |                     Possible Antipatterns                     | Caching and Retrieving Strategy | Stored Data Type |
+|----|--------------------------|:--------------------------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------------------------:|:-------------------------------------------------------------:|:-------------------------------:|:----------------:|
+| 1  | No connectivity on login | The user is trying to log in with any third-party method in the app but has no internet connection (Wi-Fi or mobile) | Network only: The system does not allow login and informs the user to try again when a connection is available. | Anti-pattern #6 & #10: Redirection without connectivity check | Doesn't apply | Doesn't apply|
+|    |                          |                                                                                                                      |                                                                                                                 |                                                               |                                 |                  |
+|    |                          |                                                                                                                      |                                                                                                                 |                                                               |                                 |                  |
+
+### Eventual Connectivity Diagrams
+The eventual connectivity diagrams show how the application behaves on the eventual connectivity scenarios.
+
+### 4 & 9e. Concurrency or Multi-Threading
