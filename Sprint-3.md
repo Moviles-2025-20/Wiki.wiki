@@ -41,3 +41,16 @@ Because our team is split across two implementation languages, each member imple
 The eventual connectivity diagrams show how the application behaves on the eventual connectivity scenarios.
 
 ### 4 & 9e. Concurrency or Multi-Threading
+#### Swift
+#### Flutter
+
+## <a id="4"></a> 5 & 9d. Local Storage
+#### Swift
+#### Flutter
+
+## <a id="5"></a> 7 & 9f. Caching
+
+
+## <a id="6"></a> 10. Ethics Video
+
+
