@@ -19,4 +19,14 @@
 | 12 | Event Recommendations Based on User's Free Time | Recommendations are shown on the Home Screen (List de eventos view) | The application displays a curated list of recommended events tailored to each user's available schedule. Using context-aware algorithms, the app analyzes the user's free time slots and calendar availability, then suggests the most relevant activities that fit within their schedule. | c. Context-aware functionality |
 
 ## <a id="2"></a> 3 & 9b. Business Questions
-The following table contains all the business questions that were implemented in this sprint, with their respective type, rationale, and the view in which they were implemented. This questions are a new set of questions from the ones presented in the Sprint 1 Deliverable and they also differ from those used in the Sprint 2 Deliverable.
+The following table contains all the business questions that were implemented in this sprint, with their respective type, rationale, and the view in which they were implemented.
+
+Because our team is split across two implementation languages, each member implemented one Business Question (BQ) in both languages. We have three members, so we produced three unique BQs, each delivered twice (once per language), which satisfies the rule “X = number of group members” while aligning with the bilingual scope of the project. All three BQs are different from the Sprint 2 deliverable and were derived from the Sprint 1 definition, staying within the allowed cap per question type. This approach ensures fair individual contribution, language parity, and clear traceability for the Viva voce.
+
+|№|Business question|Type|Rationale| View in which it was implemented|
+|--|----|----|---|---|
+|1| How often does the user open the campus map feature per week?| Type 3 |   |Analytics Dashboard |
+|2| How many times has the user requested directions to an event location through the map?| Type 3 |  | Analytics Dashboard |
+|3| Which are the best and worst rated events in a month?| Type 4 |  |Analytics Dashboard |
+
+## <a id="3"></a> 1, 6 & 9c. Eventual Connectivity
