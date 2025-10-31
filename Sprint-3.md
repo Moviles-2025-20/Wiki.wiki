@@ -25,9 +25,10 @@ Because our team is split across two implementation languages, each member imple
 
 |№|Business question|Type|Rationale| View in which it was implemented|
 |--|----|----|---|---|
-|1| How often does the user open the campus map feature per week?| Type 3 |   |Analytics Dashboard |
-|2| How many times has the user requested directions to an event location through the map?| Type 3 |  | Analytics Dashboard |
-|3| Which are the best and worst rated events in a month?| Type 4 |  |Analytics Dashboard |
+|1| How many times has the user requested directions to an event location through the map?| Type 3 |  | Analytics Dashboard |
+|2| Which are the best and worst rated events in a month?| Type 4 |  |Analytics Dashboard |
+|3| How often does the user open the campus map feature per week?| Type * (Type 1 & 3) | This question tracks raw, system-level behavior so it functions as a Type 1 telemetry KPI. At the same time, because it focuses on a single feature (the campus map), the results directly guide product decisions (Type 3): whether to surface the map more prominently, fix UX friction or performance regressions, target specific segments of user, or even deprecate it (if is not frequently use) and pre/post-release comparisons. |Analytics Dashboard |
+
 
 ## <a id="3"></a> 1, 6 & 9c. Eventual Connectivity
 ### Eventual Connectivity Scenarios
