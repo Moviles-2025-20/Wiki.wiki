@@ -53,7 +53,7 @@ The Swifties app implements a sophisticated multithreading architecture using Gr
 
 ---
 
-## Custom Dispatcher Architecture (Coroutine with Dispatcher - 5 points)
+## Custom Dispatcher Architecture (Coroutine with Dispatcher)
 
 The application employs a centralized dispatcher system through a custom singleton that manages four specialized dispatch queues for different operation types. Each queue is configured with appropriate quality of service levels: network operations use `.userInitiated` for quick execution, database operations use `.utility` for balanced I/O handling, cache operations run concurrently with barriers for thread-safe reads and writes, and notification processing operates independently on its own queue. This architecture prevents resource contention by ensuring different types of work execute in appropriate contexts without competing for the same execution resources.
 
@@ -61,7 +61,7 @@ This dispatcher-based approach mirrors coroutine dispatcher concepts from other 
 
 ---
 
-## Nested Multithreading Pipeline (Multiple Coroutines with Input/Output - 10 points)
+## Nested Multithreading Pipeline (Multiple Coroutines with Input/Output)
 
 The networking layer implements nested multithreading where operations flow through multiple execution contexts in sequence. Network requests begin on a dedicated network queue, which initiates API calls on background threads. The external service's own callback system introduces another threading layer with its internal queue. Response processing—including data parsing and object creation—happens on yet another background thread to ensure expensive transformations don't block any single queue. Finally, results transition to the main thread for UI consumption.
 
@@ -69,7 +69,7 @@ This creates a multi-stage pipeline where each stage has a specific purpose: pre
 
 ---
 
-## I/O and Main Thread Coordination (I/O and Main - 10 points)
+## I/O and Main Thread Coordination (I/O and Main)
 
 The storage architecture implements clear separation between I/O operations and main thread execution through a consistent pattern across all persistence operations. Database queries, file writes, and disk reads execute entirely on dedicated I/O queues, while completion handlers automatically fire on the main thread once background work completes. This ensures that view controllers and UI components can respond to storage operations immediately without managing thread transitions explicitly.
 
@@ -79,7 +79,7 @@ Different storage mechanisms employ appropriate thread safety strategies based o
 
 ---
 
-## Task Results Pattern (Task Results - 5 points)
+## Task Results Pattern (Task Results)
 
 Debug and monitoring operations implement a task results pattern where multiple asynchronous operations execute independently and report their results as they complete. Rather than coordinating completion or blocking until all tasks finish, this fire-and-forget approach launches concurrent queries that each handle their own error handling and result formatting. Operations like counting cached records, retrieving timestamps, and gathering database statistics all execute in parallel and print output independently.
 
