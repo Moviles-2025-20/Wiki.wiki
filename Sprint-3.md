@@ -46,57 +46,61 @@ The eventual connectivity diagrams show how the application behaves on the event
 
 ### 4 & 9e. Concurrency or Multi-Threading
 #### Swift
+# Multithreading Strategy Documentation
 
-## ThreadManager - Custom Dispatcher Architecture (Coroutine with Dispatcher - 5 points)
-*Implemented by Carol Florido*
-
-The application uses a custom `ThreadManager` singleton that acts as a centralized dispatcher system, managing four specialized dispatch queues for different types of operations. The network queue handles Firestore API calls with `.userInitiated` quality of service, ensuring network operations execute quickly but don't block the UI. The database queue manages SQLite operations with `.utility` QoS, appropriately prioritizing disk I/O without competing with user-facing tasks. The cache queue is configured as concurrent with barriers for thread-safe read/write operations to in-memory data structures. Finally, the notification queue handles background notification processing separately from other operations.
-
-This dispatcher-based architecture mirrors the concept of coroutine dispatchers found in other platforms, where specific types of work are routed to appropriate execution contexts. Each queue has a distinct responsibility and priority level, preventing resource contention and ensuring that critical user-facing operations aren't delayed by background tasks. The `ThreadManager` provides convenience methods that automatically handle queue switching, such as `executeNetworkOperation(operation:completion:)` which executes work on the network queue then switches to the main queue for the completion callback, eliminating the need for manual thread management throughout the codebase.
+## Overview
+The Swifties app implements a sophisticated multithreading architecture using Grand Central Dispatch (GCD) to ensure responsive UI, efficient background processing, and thread-safe data access across all storage layers.
 
 ---
 
-## EventNetworkService - Nested Coroutines with I/O and Main Dispatchers (Multiple Coroutines with Input/Output - 10 points)
-*Implemented by Carol Florido*
+## Custom Dispatcher Architecture (Coroutine with Dispatcher - 5 points)
 
-The `EventNetworkService` demonstrates nested multithreading where operations move through multiple execution contexts. When fetching events, the outer operation executes on the network queue via `threadManager.executeNetworkOperation`, initiating the Firestore API call on a background thread. Inside this, Firestore's own callback executes on its internal queue, requiring a second level of thread management. The response processing—parsing documents and creating event objects—happens on another background thread via a nested `executeNetworkOperation` call, ensuring expensive JSON parsing doesn't block any queue.
+The application employs a centralized dispatcher system through a custom singleton that manages four specialized dispatch queues for different operation types. Each queue is configured with appropriate quality of service levels: network operations use `.userInitiated` for quick execution, database operations use `.utility` for balanced I/O handling, cache operations run concurrently with barriers for thread-safe reads and writes, and notification processing operates independently on its own queue. This architecture prevents resource contention by ensuring different types of work execute in appropriate contexts without competing for the same execution resources.
 
-This nested structure creates a pipeline: Network Queue → Firestore Queue → Network Queue → Main Queue. Each transition serves a purpose: the initial network queue prepares the request, Firestore's queue handles the actual network I/O, the second network queue processes the response data, and finally the main queue updates the UI with results. The implementation handles both success and error cases by explicitly routing to the main thread via `threadManager.executeOnMain`, guaranteeing that completion callbacks always execute on the UI thread regardless of where errors occur in the processing chain.
-
-The service also provides an async/await wrapper for iOS 15+, demonstrating how the underlying callback-based threading model can be adapted to modern Swift concurrency patterns. This bridges the gap between GCD-based threading and structured concurrency, allowing newer parts of the codebase to use async/await while maintaining compatibility with the established threading architecture.
+This dispatcher-based approach mirrors coroutine dispatcher concepts from other platforms, where work is automatically routed to the correct execution environment based on its characteristics. The system provides convenience methods that handle queue switching automatically, eliminating manual thread management throughout the codebase. Operations can execute on background queues while their completion handlers automatically transition to the main thread for UI updates, creating a seamless flow from background work to user interface updates without developers needing to explicitly manage thread boundaries.
 
 ---
 
-## EventStorageService & EventCacheService - I/O and Main Thread Coordination (I/O and Main - 10 points)
-*Implemented by Carol Florido*
+## Nested Multithreading Pipeline (Multiple Coroutines with Input/Output - 10 points)
 
-The storage layer implements a clear separation between I/O operations and main thread execution. `EventStorageService` delegates all database operations to `EventDatabaseManager`, which executes SQLite queries on a dedicated database queue. Methods like `saveEventsToStorage` and `loadEventsFromStorage` accept completion handlers that are automatically invoked on the main thread once background I/O completes. This pattern ensures the UI can immediately respond to storage operations without explicit thread switching in view controllers.
+The networking layer implements nested multithreading where operations flow through multiple execution contexts in sequence. Network requests begin on a dedicated network queue, which initiates API calls on background threads. The external service's own callback system introduces another threading layer with its internal queue. Response processing—including data parsing and object creation—happens on yet another background thread to ensure expensive transformations don't block any single queue. Finally, results transition to the main thread for UI consumption.
 
-The flow follows a consistent pattern: caller invokes storage method on any thread → operation executes on database I/O queue → results return to main thread via completion handler. For example, when saving events, the SQLite write happens entirely in the background, and only after successful persistence does the completion callback fire on the main queue, allowing the UI to display confirmation or update state. This I/O-to-Main pattern appears consistently across all storage operations including `clearStorage`, `getStoredEventCount`, and `getLastUpdateTimestamp`.
-
-`EventCacheService` takes a different approach for thread safety, using `NSLock` instead of dispatch queues since cache operations are synchronous and fast. The lock-based mechanism prevents race conditions when multiple threads read or write the in-memory event cache simultaneously. Every cache operation acquires the lock, performs its work, and releases via `defer`, ensuring atomic access without the overhead of queue-based threading. This hybrid approach—queues for I/O-bound operations, locks for CPU-bound operations—optimizes performance by matching the threading strategy to the operation characteristics.
+This creates a multi-stage pipeline where each stage has a specific purpose: preparing requests, handling network I/O, processing responses, and updating interfaces. The nested structure ensures that no single queue becomes a bottleneck and that expensive operations like JSON parsing never interfere with network communication or UI responsiveness. Error handling is integrated throughout the pipeline, with explicit routing to the main thread regardless of where failures occur, guaranteeing that error states always reach the UI safely. The architecture also bridges traditional callback-based threading with modern async/await patterns, allowing the codebase to gradually adopt structured concurrency while maintaining backward compatibility.
 
 ---
 
-## Debug Operations - Task Results Pattern (Task Results - 5 points)
-*Implemented by Carol Florido*
+## I/O and Main Thread Coordination (I/O and Main - 10 points)
 
-The debug functionality in `EventStorageService` demonstrates the task results pattern where multiple asynchronous operations execute independently and their results are collected for reporting. The `debugStorage()` method initiates several concurrent queries: `getStoredEventCount` retrieves the number of cached events, `getLastUpdateTimestamp` fetches the last refresh time, and `databaseManager.debugDatabase()` prints database statistics. Each operation executes on its respective background queue and prints results as they complete.
+The storage architecture implements clear separation between I/O operations and main thread execution through a consistent pattern across all persistence operations. Database queries, file writes, and disk reads execute entirely on dedicated I/O queues, while completion handlers automatically fire on the main thread once background work completes. This ensures that view controllers and UI components can respond to storage operations immediately without managing thread transitions explicitly.
 
-Rather than blocking or waiting for all tasks to finish, this pattern allows each debug operation to complete independently and report its result immediately. The approach is fire-and-forget: the method launches multiple async tasks without coordinating their completion, suitable for debug logging where real-time feedback is more valuable than synchronized output. Each task encapsulates its own error handling and formatting, making the debug system resilient to individual task failures.
+The coordination pattern follows a predictable flow: operations initiate on any thread, execute on specialized I/O queues, and return results to the main queue via completion handlers. This applies uniformly to save operations, load operations, delete operations, and query operations, creating a consistent threading model across the entire storage layer. The pattern particularly benefits the app's offline-first approach, where cached data loads on background threads during app launch while the UI remains responsive, with updates appearing seamlessly as data becomes available.
 
-The `EventCacheService.debugCache()` method follows a simpler synchronous version of this pattern, gathering cache statistics through the thread-safe `getCacheInfo()` method and formatting them for output. While not truly asynchronous, it demonstrates how task results can be collected from multiple sources (count, age, validity) and aggregated into a single coherent report, providing developers with comprehensive system state information for troubleshooting storage and caching issues.
+Different storage mechanisms employ appropriate thread safety strategies based on their access patterns. For I/O-bound operations like database access, dedicated serial dispatch queues prevent concurrent access to shared resources like database connections. For fast, CPU-bound operations like in-memory cache access, lightweight locking mechanisms provide atomic access without queue overhead. The concurrent cache queue with barriers allows multiple simultaneous reads while ensuring writes execute exclusively, maximizing throughput while maintaining consistency. This hybrid approach optimizes performance by matching the thread safety mechanism to the operation characteristics.
 
 ---
 
-## Thread Safety Mechanisms Across Components
+## Task Results Pattern (Task Results - 5 points)
 
-The application employs multiple thread safety strategies depending on the data access patterns. For read-heavy in-memory caches, `NSLock` provides lightweight protection with minimal overhead. For I/O-bound operations like database and network access, dedicated serial dispatch queues prevent concurrent access to shared resources like SQLite connections or network sockets. The concurrent cache queue with barriers allows multiple simultaneous reads while ensuring writes execute exclusively, maximizing throughput for cache lookups while maintaining consistency during updates.
+Debug and monitoring operations implement a task results pattern where multiple asynchronous operations execute independently and report their results as they complete. Rather than coordinating completion or blocking until all tasks finish, this fire-and-forget approach launches concurrent queries that each handle their own error handling and result formatting. Operations like counting cached records, retrieving timestamps, and gathering database statistics all execute in parallel and print output independently.
 
-Completion handlers serve as the primary mechanism for thread coordination, automatically switching execution contexts as operations move through the threading pipeline. The consistent pattern of executing work on background queues and returning results to the main queue eliminates an entire class of bugs related to UI updates on background threads. Developers working with these services never need to consider threading—the architecture handles it transparently.
+This pattern is particularly effective for diagnostic operations where immediate feedback is more valuable than synchronized output. Each task encapsulates its complete execution logic including error recovery, making the debug system resilient to individual failures. Some debug operations collect results from multiple sources synchronously through thread-safe accessors, aggregating statistics like cache size, age, and validity into comprehensive reports. This provides developers with real-time system state information for troubleshooting storage and threading issues without adding coordination overhead that would slow down production code paths.
 
-The threading model also supports the app's offline-first approach by ensuring storage operations never block the UI. When the app launches, it can immediately display cached data loaded from background threads while simultaneously initiating network refreshes. As new data arrives, completion handlers update the UI seamlessly. This architecture makes the app feel responsive regardless of network conditions, storage performance, or data volume, providing a consistently smooth user experience even under adverse conditions.
-#### Flutter
+---
+
+## Thread Safety Mechanisms and Design Philosophy
+
+The application's threading model supports its offline-first architecture by ensuring storage operations never block the UI. When the app launches, cached data loads from background threads and displays immediately while network refreshes initiate in parallel. As fresh data arrives, completion handlers update the UI seamlessly without visible loading states or janky scrolling. This makes the app feel responsive regardless of network conditions, storage performance, or data volume.
+
+Completion handlers serve as the primary coordination mechanism, automatically switching execution contexts as operations move through the threading pipeline. The consistent pattern of background execution with main thread callbacks eliminates an entire class of bugs related to UI updates on background threads. Developers working with storage and network services never need to consider threading explicitly—the architecture handles it transparently through well-defined interfaces and automatic queue switching.
+
+The threading architecture also provides clear separation of concerns: network code focuses on API communication, storage code focuses on persistence, cache code focuses on in-memory optimization, and UI code focuses on presentation. Each layer can be developed, tested, and optimized independently because the threading boundaries are clearly defined and consistently enforced. This modularity makes the codebase more maintainable and allows different components to evolve their threading strategies independently without breaking other parts of the system.
+
+---
+
+## Implementation Details
+*Implemented by Carol Florido*
+
+Carol Florido implemented the complete multithreading architecture for the Swifties app, including the custom `ThreadManager` dispatcher system with specialized queues for network, database, cache, and notification operations. She designed and implemented the nested threading pipeline in the network layer that coordinates between multiple execution contexts, ensuring smooth data flow from API calls through response processing to UI updates. Carol also developed the I/O and main thread coordination pattern used throughout the storage layer, implementing both queue-based threading for database operations and lock-based synchronization for in-memory caching. Additionally, she created the task results pattern for debug operations and established the threading conventions that ensure consistent, safe concurrent execution across all components of the application.
 
 ## <a id="4"></a> 5 & 9d. Local Storage
 #### Swift
