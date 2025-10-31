@@ -126,7 +126,15 @@ Realm excels at managing complex, interconnected data with frequent mutations. T
 *Implemented by Carol Florido*
 
 I implemented three specialized storage services to handle different data types across the application. The `EventStorageService` uses SQLite with background threading for public community events, storing hundreds of records with efficient querying capabilities and timestamp-based refresh logic. The `UserEventStorageService` leverages `UserDefaults` with JSON encoding for personal calendar events and availability slots, implementing user-scoped keys for privacy isolation and 12-hour cache expiration for schedule accuracy. The `WeeklyChallengeStorageService` employs Realm database for weekly challenges, utilizing object relationships to manage participant tracking and progress updates with selective cache invalidation and 7-day expiration cycles aligned with the weekly challenge lifecycle.
+
+
 #### Flutter
+
+For the Flutter application, the main strategy implemented for local storage is the use of a local database (SQLite3) to save user data, selected events, and detailed information about each event. This ensures that users can still access important content even when offline, maintaining a smooth and consistent experience. 
+
+Additionally, we use local JSON files to store specific event-related data displayed in certain parts of the app, separate from the main event list. This helps manage dynamic or temporary information efficiently without overloading the database. 
+
+Finally, we implemented the SharedPreferences strategy to store essential user preferences, such as the last use of the “Wish Me Luck” feature, the category of the last attended event, and the profile image uploaded by the user. These elements enhance personalization and ensure a consistent experience across sessions, even without internet access. 
 
 ## <a id="5"></a> 7 & 9f. Caching
 
