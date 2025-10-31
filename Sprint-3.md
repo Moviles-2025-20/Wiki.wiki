@@ -41,6 +41,9 @@ Because our team is split across two implementation languages, each member imple
 ### Eventual Connectivity Diagrams
 The eventual connectivity diagrams show how the application behaves on the eventual connectivity scenarios.
 
+#### Scenario 1
+![Scenario1](https://github.com/user-attachments/assets/1c736931-456e-4c11-bb2b-04106461de02)
+
 ### 4 & 9e. Concurrency or Multi-Threading
 #### Swift
 #### Flutter
