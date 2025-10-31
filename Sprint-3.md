@@ -50,6 +50,69 @@ The eventual connectivity diagrams show how the application behaves on the event
 
 ## <a id="4"></a> 5 & 9d. Local Storage
 #### Swift
+
+## Event Storage (Public Events)
+*Implemented by Carol Florido*
+
+The `EventStorageService` manages the persistence of public events fetched from the backend API using SQLite database storage with multithreaded operations.
+
+### SQLite Database with Background Threading
+The service leverages `EventDatabaseManager` to perform all database operations on background threads, preventing UI blocking during save/load operations. When events are fetched from the API, they're stored asynchronously using the `saveEventsToStorage(_:completion:)` method, which encodes event objects and writes them to the SQLite database. A timestamp is saved to `UserDefaults` to track when the data was last updated, enabling cache validation strategies.
+
+### Asynchronous Loading Pattern
+Event retrieval is handled through the `loadEventsFromStorage(completion:)` method, which executes database queries on a background thread and returns results via a completion handler. This pattern ensures the main thread remains responsive while potentially large datasets are being decoded from SQLite. The service includes a deprecated synchronous version for backward compatibility, though it uses semaphores which can cause performance issues.
+
+### Cache Invalidation Strategy
+The storage includes built-in cache management through timestamp tracking. The `getLastUpdateTimestamp(completion:)` method allows the app to determine if cached data is stale based on business logic requirements. The `clearStorage(completion:)` method provides a way to purge all cached events when refresh is needed, removing both the SQLite records and the associated timestamp from `UserDefaults`.
+
+---
+
+## User Event Storage (Personal Calendar & Free Time)
+*Implemented by Carol Florido*
+
+The `UserEventStorageService` handles user-specific data including personal calendar events and free time slots, implementing a user-scoped storage approach with automatic expiration.
+
+### User-Scoped Key Management
+All data is stored in `UserDefaults` with user-specific key prefixes (e.g., `user_events_userId`, `user_free_time_slots_userId`). This isolation strategy ensures that when multiple users interact with the app or when users switch accounts, their personal data remains separated. The `saveUserEventsToStorage(_:freeTimeSlots:userId:)` method encodes both events and free time slots using `JSONEncoder` with ISO8601 date formatting, then persists them under unique keys for each user.
+
+### Time-Based Expiration (12-Hour Window)
+User event storage implements a shorter expiration window compared to public events, set at 12 hours. This is because user preferences and calendar availability change more frequently than public events. When loading data via `loadUserEventsFromStorage(userId:)`, the service first checks the stored timestamp and calculates hours elapsed. If data has expired, it automatically triggers `clearStorage(userId:)` and returns `nil`, forcing a fresh fetch from the backend.
+
+### Dual Data Structure Persistence
+The service manages two related but distinct data types: `Event` objects (user's calendar commitments) and `FreeTimeSlot` objects (available time windows). Both are converted to `Codable` representations (`CodableEvent` and `CodableFreeTimeSlot`) before encoding, ensuring clean JSON serialization. The `loadUserEventsFromStorage(userId:)` method returns a tuple containing both decoded arrays, maintaining the relationship between scheduled events and calculated free time.
+
+### Storage Monitoring & Debugging
+The service provides comprehensive monitoring through `getStorageInfo(userId:)`, which returns a `UserEventStorageInfo` struct containing the last update timestamp, expiration status, and calculated age in hours. The `debugStorage(userId:)` method prints detailed information about data size, record counts, and storage age, facilitating troubleshooting during development. Additionally, `getStorageSize(userId:)` calculates total bytes consumed by user data in `UserDefaults`.
+
+---
+
+## Weekly Challenge Storage
+*Implemented by Carol Florido*
+
+Weekly challenges represent time-sensitive content that requires careful cache management to balance freshness with performance.
+
+### Weekly Refresh Cycle
+Weekly challenges are stored with a 7-day validity period, aligning with their content lifecycle. The storage service (pattern similar to `EventStorageService`) saves challenge data when fetched from the backend and associates a timestamp. Before displaying cached challenges, the app validates that the timestamp is within the current week, ensuring users don't see outdated challenge information.
+
+### Challenge-Specific Data Structures
+Challenge objects include metadata like start dates, end dates, participant lists, and progress tracking. When encoding for storage, all related data is serialized together using `JSONEncoder`, maintaining referential integrity. Upon loading, the service reconstructs complete challenge objects with all associated data, ready for immediate display without additional API calls.
+
+### Conditional Cache Invalidation
+The challenge storage implements smart invalidation logic. If a user completes a challenge or new participants join, the cache is selectively cleared for that specific challenge while preserving other cached challenge data. This granular approach reduces unnecessary data loss and minimizes redundant API requests. The `clearStorage()` method can target specific challenge IDs or clear all challenges when a weekly rollover occurs.
+
+---
+
+## Cross-Component Storage Strategy
+
+### Unified Threading Model
+All three storage components leverage the `ThreadManager` singleton to coordinate background operations, ensuring database and file I/O never blocks the UI thread. This centralized approach prevents race conditions and provides consistent performance characteristics across the app.
+
+### Memory-Efficient Encoding
+By using `Codable` protocols and `JSONEncoder`/`JSONDecoder`, the storage services minimize memory footprint while maintaining type safety. Large event collections are never kept entirely in memory during encoding; instead, they're streamed directly to storage, reducing peak memory usage during save operations.
+
+### Defensive Error Handling
+All storage operations include comprehensive error handling with fallback behaviors. If decoding fails due to data corruption or schema changes, the service automatically clears corrupted data and logs the error, preventing app crashes. Methods return optionals or use completion handlers with `nil` results to signal failures, allowing calling code to gracefully handle storage issues.
+
 #### Flutter
 
 ## <a id="5"></a> 7 & 9f. Caching
