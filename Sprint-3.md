@@ -50,68 +50,39 @@ The eventual connectivity diagrams show how the application behaves on the event
 
 ## <a id="4"></a> 5 & 9d. Local Storage
 #### Swift
-
-## Event Storage (Public Events)
+## Event Storage - SQLite Database with Background Threading
 *Implemented by Carol Florido*
 
-The `EventStorageService` manages the persistence of public events fetched from the backend API using SQLite database storage with multithreaded operations.
+The `EventStorageService` manages the persistence of public events fetched from the backend API, serving as the primary cache layer for community-wide event information. Public events are stored in a SQLite database rather than `UserDefaults` due to the volume and complexity of event data. SQLite provides better performance for querying and filtering large datasets, and its relational structure allows for efficient storage of events with multiple attributes such as title, description, date, location, and participants. This decision ensures the app can handle hundreds of events without performance degradation, making it scalable as the user community grows.
 
-### SQLite Database with Background Threading
-The service leverages `EventDatabaseManager` to perform all database operations on background threads, preventing UI blocking during save/load operations. When events are fetched from the API, they're stored asynchronously using the `saveEventsToStorage(_:completion:)` method, which encodes event objects and writes them to the SQLite database. A timestamp is saved to `UserDefaults` to track when the data was last updated, enabling cache validation strategies.
-
-### Asynchronous Loading Pattern
-Event retrieval is handled through the `loadEventsFromStorage(completion:)` method, which executes database queries on a background thread and returns results via a completion handler. This pattern ensures the main thread remains responsive while potentially large datasets are being decoded from SQLite. The service includes a deprecated synchronous version for backward compatibility, though it uses semaphores which can cause performance issues.
-
-### Cache Invalidation Strategy
-The storage includes built-in cache management through timestamp tracking. The `getLastUpdateTimestamp(completion:)` method allows the app to determine if cached data is stale based on business logic requirements. The `clearStorage(completion:)` method provides a way to purge all cached events when refresh is needed, removing both the SQLite records and the associated timestamp from `UserDefaults`.
+All database operations execute on background threads to maintain UI responsiveness. Since event data can be substantial, synchronous storage operations would cause noticeable lag during app launch or data refresh. The asynchronous architecture allows users to continue interacting with the app while events are being saved or loaded in the background, providing a smooth user experience even when processing large amounts of data. A simple timestamp stored in `UserDefaults` tracks when event data was last refreshed. This lightweight approach allows the app to quickly determine if a full refresh is needed without querying the entire database. When events are older than the defined threshold, the app fetches fresh data from the API, ensuring users see current information while avoiding unnecessary network requests that would drain battery and consume data.
 
 ---
 
-## User Event Storage (Personal Calendar & Free Time)
+## User Event Storage - UserDefaults with JSON Serialization
 *Implemented by Carol Florido*
 
-The `UserEventStorageService` handles user-specific data including personal calendar events and free time slots, implementing a user-scoped storage approach with automatic expiration.
+The `UserEventStorageService` handles user-specific data including personal calendar events and available time slots, implementing a privacy-focused, user-isolated storage model. Each user's events and free time slots are stored with unique identifiers to prevent data leakage between accounts. This design decision supports multi-user scenarios and ensures that when users log out or switch accounts, their personal schedule information remains private and isolated. The scoping strategy also simplifies data cleanup when a user logs out, as all user-specific keys can be removed in a single operation without affecting other users' cached data.
 
-### User-Scoped Key Management
-All data is stored in `UserDefaults` with user-specific key prefixes (e.g., `user_events_userId`, `user_free_time_slots_userId`). This isolation strategy ensures that when multiple users interact with the app or when users switch accounts, their personal data remains separated. The `saveUserEventsToStorage(_:freeTimeSlots:userId:)` method encodes both events and free time slots using `JSONEncoder` with ISO8601 date formatting, then persists them under unique keys for each user.
+User events are stored in `UserDefaults` using JSON encoding, which was chosen for its simplicity and speed. Unlike public events that require database querying capabilities, user-specific data volumes are relatively small, typically containing dozens of events rather than hundreds. `UserDefaults` provides instant synchronous access to this data, making it immediately available when the app launches or when the user navigates to their schedule. The JSON format also simplifies debugging and data inspection during development, allowing developers to easily view and modify stored data during testing phases without requiring database tools.
 
-### Time-Based Expiration (12-Hour Window)
-User event storage implements a shorter expiration window compared to public events, set at 12 hours. This is because user preferences and calendar availability change more frequently than public events. When loading data via `loadUserEventsFromStorage(userId:)`, the service first checks the stored timestamp and calculates hours elapsed. If data has expired, it automatically triggers `clearStorage(userId:)` and returns `nil`, forcing a fresh fetch from the backend.
+User event data expires after 12 hours, significantly shorter than public events. This aggressive expiration policy reflects the dynamic nature of personal schedules—users frequently add, modify, or cancel appointments throughout the day. By enforcing a 12-hour refresh cycle, the app ensures that recommendations and availability calculations are based on current user preferences rather than stale calendar data. This is particularly important for the app's core functionality of finding mutual free time between users, where outdated availability information could lead to incorrect suggestions and missed opportunities for coordination.
 
-### Dual Data Structure Persistence
-The service manages two related but distinct data types: `Event` objects (user's calendar commitments) and `FreeTimeSlot` objects (available time windows). Both are converted to `Codable` representations (`CodableEvent` and `CodableFreeTimeSlot`) before encoding, ensuring clean JSON serialization. The `loadUserEventsFromStorage(userId:)` method returns a tuple containing both decoded arrays, maintaining the relationship between scheduled events and calculated free time.
-
-### Storage Monitoring & Debugging
-The service provides comprehensive monitoring through `getStorageInfo(userId:)`, which returns a `UserEventStorageInfo` struct containing the last update timestamp, expiration status, and calculated age in hours. The `debugStorage(userId:)` method prints detailed information about data size, record counts, and storage age, facilitating troubleshooting during development. Additionally, `getStorageSize(userId:)` calculates total bytes consumed by user data in `UserDefaults`.
+Personal events and free time slots are stored together but as separate JSON arrays within the same storage operation. This separation allows the app to independently access calendar commitments without recalculating free time, and vice versa. However, when both need updating, they're saved atomically to maintain consistency—ensuring free time slots always reflect the current event schedule. This dual structure also supports the app's logic for distinguishing between blocked time (events) and available time (free slots) when coordinating meetups. The lightweight nature of `UserDefaults` makes these read operations extremely fast, enabling real-time schedule updates as users interact with the app.
 
 ---
 
-## Weekly Challenge Storage
+## Weekly Challenge Storage - Realm Database with Object Relationships
 *Implemented by Carol Florido*
 
-Weekly challenges represent time-sensitive content that requires careful cache management to balance freshness with performance.
+The `WeeklyChallengeStorageService` uses Realm as its persistence layer, leveraging Realm's object-oriented database capabilities to handle the complex relationships inherent in challenge data. Weekly challenges involve multiple interconnected entities: the challenge itself, participant lists, individual user progress, completion status, and time-bound metadata. Realm's native support for object relationships and automatic updates makes it ideal for modeling this interconnected data, allowing the app to efficiently query challenges by status, filter by participant, and track real-time progress without complex SQL joins or manual data synchronization.
 
-### Weekly Refresh Cycle
-Weekly challenges are stored with a 7-day validity period, aligning with their content lifecycle. The storage service (pattern similar to `EventStorageService`) saves challenge data when fetched from the backend and associates a timestamp. Before displaying cached challenges, the app validates that the timestamp is within the current week, ensuring users don't see outdated challenge information.
+Challenge data is cached for up to 7 days, matching the natural lifecycle of weekly challenges. This design prevents users from seeing expired challenges while maximizing cache hit rates during the active challenge period. The weekly boundary also simplifies cache invalidation logic—when a new week begins, all challenge data is automatically considered stale and is refreshed on the next app launch, ensuring users always start fresh weeks with current challenge information. Realm's built-in query capabilities make it easy to filter out expired challenges based on date ranges, providing clean separation between current and historical challenge data.
 
-### Challenge-Specific Data Structures
-Challenge objects include metadata like start dates, end dates, participant lists, and progress tracking. When encoding for storage, all related data is serialized together using `JSONEncoder`, maintaining referential integrity. Upon loading, the service reconstructs complete challenge objects with all associated data, ready for immediate display without additional API calls.
+Unlike the all-or-nothing approach used for public events, weekly challenge storage implements granular invalidation through Realm's flexible update mechanisms. When a user joins or completes a specific challenge, only that challenge object is updated in the Realm database while preserving other cached challenge data. This selective strategy reduces redundant API calls while ensuring users see their latest participation status immediately. For example, if a user completes one challenge, the app updates only that challenge's progress object in Realm without re-fetching all other challenges they're monitoring. Realm's live objects feature means that any UI displaying challenge data automatically reflects these updates without manual refresh logic.
 
-### Conditional Cache Invalidation
-The challenge storage implements smart invalidation logic. If a user completes a challenge or new participants join, the cache is selectively cleared for that specific challenge while preserving other cached challenge data. This granular approach reduces unnecessary data loss and minimizes redundant API requests. The `clearStorage()` method can target specific challenge IDs or clear all challenges when a weekly rollover occurs.
+Realm was chosen over SQLite or `UserDefaults` for challenges because of the data's complexity and mutation frequency. Challenges are not simply read and displayed—they're actively updated as users progress, with participant lists growing, completion percentages changing, and status flags toggling. Realm's object-oriented approach means these updates can be performed on individual properties without serializing and deserializing entire objects, significantly reducing storage I/O overhead. Additionally, Realm's thread-safe architecture allows background synchronization with the API while users continue viewing and interacting with challenge data on the main thread, providing a seamless experience even during network updates.
 
----
-
-## Cross-Component Storage Strategy
-
-### Unified Threading Model
-All three storage components leverage the `ThreadManager` singleton to coordinate background operations, ensuring database and file I/O never blocks the UI thread. This centralized approach prevents race conditions and provides consistent performance characteristics across the app.
-
-### Memory-Efficient Encoding
-By using `Codable` protocols and `JSONEncoder`/`JSONDecoder`, the storage services minimize memory footprint while maintaining type safety. Large event collections are never kept entirely in memory during encoding; instead, they're streamed directly to storage, reducing peak memory usage during save operations.
-
-### Defensive Error Handling
-All storage operations include comprehensive error handling with fallback behaviors. If decoding fails due to data corruption or schema changes, the service automatically clears corrupted data and logs the error, preventing app crashes. Methods return optionals or use completion handlers with `nil` results to signal failures, allowing calling code to gracefully handle storage issues.
 
 #### Flutter
 
