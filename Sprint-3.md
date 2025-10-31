@@ -35,7 +35,7 @@ Because our team is split across two implementation languages, each member imple
 | ID | Title                    |                                                   Event Description                                                  |                                                 System Response                                                 |                     Possible Antipatterns                     | Caching and Retrieving Strategy | Stored Data Type |
 |----|--------------------------|:--------------------------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------------------------:|:-------------------------------------------------------------:|:-------------------------------:|:----------------:|
 | 1  | No connectivity on login | The user is trying to log in with any third-party method in the app but has no internet connection (Wi-Fi or mobile) | Network only: The system does not allow login and informs the user to try again when a connection is available. | Anti-pattern #6 & #10: Redirection without connectivity check | Doesn't apply | Doesn't apply|
-| 2   |    No connection on the home page    |  The user loads the home page but has no internet connection (Wi-Fi or mobile).  | Cache then network: The app caches and saves in local storage the recommended events that were at least once fetched from the back end. The app looks first if the recommended events are in cache, if not it looks in local storage and finally on the network. If the events are either on cache or local storage, the app does a background fetch to update the events.    |  Anti-pattern #3 Non-informative message | Cache recommended events information using LRU, and update when the app has access to the internet.  |   Save the information related to the recommended events in a NoSQL local file in flutter, and the relational database in iOS. The events were also saved in cache.  |
+| 4   |    No connection on the home page    |  The user loads the home page but has no internet connection (Wi-Fi or mobile).  | Cache then network: The app caches and saves in local storage the recommended events that were at least once fetched from the back end. The app looks first if the recommended events are in cache, if not it looks in local storage and finally on the network. If the events are either on cache or local storage, the app does a background fetch to update the events.    |  Anti-pattern #3 Non-informative message | Cache recommended events information using LRU, and update when the app has access to the internet.  |   Save the information related to the recommended events in a NoSQL local file in flutter, and the relational database in iOS. The events were also saved in cache.  |
 |  9  |   No connectivity on the map  | The user is trying to use the map function but has no internet connection (Wi-Fi or mobile). | Network only: The system does not allow the use of the map and informs the user to try again when a connection is available. |  Anti-Pattern #4: Lost Content |   Doesn't apply | Doesn't apply |
 
 ### Eventual Connectivity Diagrams
@@ -43,6 +43,12 @@ The eventual connectivity diagrams show how the application behaves on the event
 
 #### Scenario 1
 ![Scenario1](https://github.com/user-attachments/assets/6d6b0ded-75c6-49cd-b7b8-736ad1aa3e8e)
+
+#### Scenario 4
+![Scenario4](https://github.com/user-attachments/assets/9aab18c3-6ec7-4fd2-af61-f0b4aa025d4d)
+
+#### Scenario 9
+![Scenario9](https://github.com/user-attachments/assets/6d6b0ded-75c6-49cd-b7b8-736ad1aa3e8e)
 
 ### 4 & 9e. Concurrency or Multi-Threading
 #### Swift
