@@ -108,6 +108,18 @@ The threading architecture also provides clear separation of concerns: network c
 
 I, Carol Florido, implemented the complete multithreading architecture for the Swifties app, including the custom ThreadManager dispatcher system with specialized queues for network, database, cache, and notification operations. I designed and implemented the nested threading pipeline in the network layer that coordinates between multiple execution contexts, ensuring smooth data flow from API calls through response processing to UI updates. I also developed the I/O and main thread coordination pattern used throughout the storage layer, implementing both queue-based threading for database operations and lock-based synchronization for in-memory caching. Additionally, I created the task results pattern for debug operations and established the threading conventions that ensure consistent, safe concurrent execution across all components of the application.
 
+#### Flutter
+
+To implement multi-threading in the Flutter app, several concurrency mechanisms were integrated to ensure smooth UI performance and efficient background processing. The app uses a combination of Future with Handler, Future with Handler and async–await, and Isolate to handle different asynchronous tasks depending on their complexity and resource usage.
+
+The app uses Future with Handler and Async–Await to manage asynchronous workflows in key modules such as event listing, comment posting, and user registration. In the event list, this pattern allows the app to load cached events instantly while asynchronously fetching updated data from Firebase, using await for readability and Handlers to manage errors without blocking the UI. In the comments module, it ensures smooth and reliable uploads by combining await for sequential execution with then and catchError handlers to retry failed posts when connectivity is restored. Similarly, in the registration process, Future with Async–Await coordinates local data saving, internet verification, and remote synchronization with Firebase Firestore, while Handlers capture exceptions and ensure consistent state updates. Together, these implementations provide responsive, error-tolerant operations that maintain data integrity both online and offline
+Similarly, the event list uses the same approach to fetch events both from cache and from the server. The operation runs in the background, and once it finishes, the UI is automatically updated with the new data, keeping the app responsive during data retrieval.
+
+The profile photo update process uses a combination of Future with Handler to manage the asynchronous image upload.
+When a user takes or selects a photo, the app updates the interface immediately while the new image is uploaded in the background to Firebase Storage. Handlers are used to monitor completion and manage errors—such as connection loss or failed uploads—without affecting the main thread’s performance. Also Plain Future calls are used for data persistence and profile updates, such as saving images in cache, storing user data locally, and updating profile information like name, major, or interests.
+
+Finally, the app uses Isolate to recalculate user recommendations in the background whenever categories change, ensuring these operations don’t block the main UI thread. By running the recommendation updates independently using Flutter’s compute() function, the app can fetch data, process preferences, and store new results efficiently without affecting responsiveness. Once the isolate completes its work, the updated recommendations are sent back to the main thread to refresh the UI seamlessly.
+
 ## <a id="4"></a> 5 & 9d. Local Storage
 #### Swift
 # Local Storage Strategies
