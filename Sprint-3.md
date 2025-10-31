@@ -144,6 +144,16 @@ Finally, we implemented the SharedPreferences strategy to store essential user p
 
 ## <a id="5"></a> 7 & 9f. Caching
 
+The application implements a **multi-layered caching architecture** designed to optimize performance and reduce unnecessary network requests. The strategy follows a hierarchical approach where different types of data have specialized cache handlers based on their characteristics, update frequency, and user-specific requirements.
+
+The cache system uses **in-memory storage** with `NSCache` and custom dictionary-based implementations, providing fast access times without persistence overhead. Each cache layer implements **time-based expiration policies** to ensure data freshness while maintaining optimal performance. The architecture is **thread-safe**, utilizing `NSLock` for synchronization in concurrent environments.
+
+The caching strategy employs three distinct services that handle different data domains, each with tailored expiration windows ranging from 5 minutes to 1 hour depending on the data's volatility and user-specificity. All services implement standard cache operations including retrieval with expiration validation, storage with timestamping, and clearing mechanisms. The strategy prioritizes **memory efficiency** through size limits and automatic cleanup of expired entries, while comprehensive debug logging provides visibility into cache behavior across all layers.
+
+## Implementation Details
+*Implemented by Carol Florido*
+
+Carol Florido implemented the complete three-layer caching architecture for the application. The **EventCacheService** manages general event data with a 5-minute expiration window using dictionary-based storage and NSLock for thread-safety, suitable for frequently accessed public information that changes moderately. The **UserEventCacheService** handles user-specific event filtering with NSCache implementation and a 15-minute expiration policy, including memory limits of 5MB and a maximum of 10 cached items, balancing personalization needs with data freshness. The **WeeklyChallengeCacheService** implements weekly-scoped caching with 1-hour expiration for challenge tracking, using composite keys that combine user IDs and week identifiers to enable precise cache isolation per user and time period. All three services include comprehensive cache lifecycle management with retrieval methods that perform automatic expiration validation, storage operations that timestamp each entry, and flexible clearing mechanisms that can target specific entries or flush entire caches. Carol implemented detailed debug logging throughout all operations providing visibility into cache hits, misses, age calculations, and expiration events, along with dedicated debug methods that offer comprehensive cache state inspection for monitoring and troubleshooting purposes.
 
 ## <a id="6"></a> 10. Ethics Video
 
