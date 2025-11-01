@@ -74,9 +74,8 @@ The eventual connectivity diagrams show how the application behaves on the event
 ### Scenario 6
 ![Scenario6](https://github.com/user-attachments/assets/9aab18c3-6ec7-4fd2-af61-f0b4aa025d4d)
 
-### Scenario 7
+### Scenario 7 y 8
 ![Scenario7](https://github.com/user-attachments/assets/965e325d-eb5e-4b8b-b47c-3bf6b2c311ab)
-
 
 ### Scenario 9
 ![Scenario9](https://github.com/user-attachments/assets/6d6b0ded-75c6-49cd-b7b8-736ad1aa3e8e)
