@@ -180,3 +180,16 @@ I implemented the complete three-layer caching architecture for the application.
 ## <a id="6"></a> 10. Ethics Video
 [Ethics Video](https://youtu.be/_i30PrzX1Wo)
 
+## <a id="7"></a> 11. Repository Links
+* [Swifties](https://github.com/Moviles-2025-20/Swifties)
+* [Flutter](https://github.com/Moviles-2025-20/Flutter)
+* Back -> Firebase + Firebase functions for the Recommendation Model
+* Analytics -> FireAnalytics + CrashAlytics (Big Query, Looker)
+
+## <a id="8"></a> 12. Repository Links
+Our team intentionally divided the work equitably across all members. Because many deliverables were co-created, raw activity metrics (such as number of: commits, pull requests, and issues) are not reliable indicators of individual contribution. Working styles varied: some teammates made fewer, larger commits while others preferred many small commits; some split tasks into granular bug-fix issues, while others addressed multiple items in a single PR. We also paired on tasks and invested time in reviews and coordination, which those metrics don’t fully capture.
+
+To provide a fair, transparent view, we compiled the contribution matrix in the linked Excel file. It itemizes deliverables and ownership, and shows that responsibilities were planned and executed evenly. Every teammate contributed meaningfully across research, design, implementation, and documentation.
+
+[Work Distribution](https://uniandes-my.sharepoint.com/:x:/g/personal/n_villegasc_uniandes_edu_co/EVVT6UMbH8pFvbcF6RvVPZQBBTdU-dmeawce3wRuoGC3hg?e=alc3Us)
+
