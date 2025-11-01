@@ -137,20 +137,20 @@ When a user takes or selects a photo, the app updates the interface immediately 
 Finally, the app uses Isolate to recalculate user recommendations in the background whenever categories change, ensuring these operations don’t block the main UI thread. By running the recommendation updates independently using Flutter’s compute() function, the app can fetch data, process preferences, and store new results efficiently without affecting responsiveness. Once the isolate completes its work, the updated recommendations are sent back to the main thread to refresh the UI seamlessly.
 
 ## <a id="4"></a> 5 & 9d. Local Storage
-#### Swift
-# Local Storage Strategies
+### Swift
+### Local Storage Strategies
 
 The application implements three distinct caching strategies, each optimized for different data characteristics and usage patterns:
 
-## 1. SQLite Database with Background Threading
+#### 1. SQLite Database with Background Threading
 
 SQLite provides robust storage for high-volume, query-intensive data that requires efficient filtering, sorting, and range queries across hundreds of records. The relational structure supports complex data with multiple attributes while maintaining excellent read performance. All database operations execute asynchronously on background threads to prevent UI blocking during data-intensive operations. A lightweight timestamp in `UserDefaults` tracks refresh timing without querying the full database. This strategy is ideal for community-wide data that benefits from sophisticated querying capabilities and can handle large datasets without performance degradation.
 
-## 2. UserDefaults with JSON Serialization
+#### 2. UserDefaults with JSON Serialization
 
 `UserDefaults` offers instant synchronous access ideal for small, user-scoped datasets. Data is stored as JSON with unique user identifiers, ensuring isolation between accounts and simplifying cleanup operations. This approach provides immediate data availability at app launch without database overhead. The strategy implements aggressive cache expiration to reflect dynamic data that changes frequently throughout the day, ensuring calculations and recommendations remain accurate. This lightweight approach is perfect for personal data that requires fast access and privacy isolation.
 
-## 3. Realm Database with Object Relationships
+#### 3. Realm Database with Object Relationships
 
 Realm excels at managing complex, interconnected data with frequent mutations. This strategy handles multiple related entities that benefit from Realm's object-oriented architecture and automatic relationship management. Live object updates eliminate manual refresh logic, and thread-safe operations enable background API synchronization while users interact with the data. Granular invalidation updates individual objects rather than invalidating the entire cache, reducing unnecessary API calls. The approach aligns cache expiration with natural data lifecycles, ensuring timely refresh without premature invalidation.
 
@@ -162,7 +162,7 @@ Realm excels at managing complex, interconnected data with frequent mutations. T
 I implemented three specialized storage services to handle different data types across the application. The `EventStorageService` uses SQLite with background threading for public community events, storing hundreds of records with efficient querying capabilities and timestamp-based refresh logic. The `UserEventStorageService` leverages `UserDefaults` with JSON encoding for personal calendar events and availability slots, implementing user-scoped keys for privacy isolation and 12-hour cache expiration for schedule accuracy. The `WeeklyChallengeStorageService` employs Realm database for weekly challenges, utilizing object relationships to manage participant tracking and progress updates with selective cache invalidation and 7-day expiration cycles aligned with the weekly challenge lifecycle.
 
 
-#### Flutter
+### Flutter
 
 For the Flutter application, the main strategy implemented for local storage is the use of a local database (SQLite3) to save user data, selected events, and detailed information about each event. This ensures that users can still access important content even when offline, maintaining a smooth and consistent experience. 
 
