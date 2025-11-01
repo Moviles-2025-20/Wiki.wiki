@@ -56,7 +56,7 @@ The eventual connectivity diagrams show how the application behaves on the event
 ![Scenario6](https://github.com/user-attachments/assets/9aab18c3-6ec7-4fd2-af61-f0b4aa025d4d)
 
 #### Scenario 12
-![Scenario12](https://github.com/user-attachments/assets/a01cdeff-c4f4-414d-b8ee-9de6886d3f51)
+![Scenario12](https://github.com/user-attachments/assets/472cd7c1-38e3-4ccb-9e5e-1e3499d47e88)
 
 
 ### 4 & 9e. Concurrency or Multi-Threading
