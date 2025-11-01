@@ -91,11 +91,6 @@ The eventual connectivity diagrams show how the application behaves on the event
 ## <a id="4"></a> 4 & 9e. Concurrency or Multi-Threading
 ### Swift
 
----
-
-#### Multithreading Strategy Documentation
-
-##### Overview
 The Swifties app implements a sophisticated multithreading architecture using Grand Central Dispatch (GCD) to ensure responsive UI, efficient background processing, and thread-safe data access across all storage layers.
 
 #### Custom Dispatcher Architecture (Coroutine with Dispatcher)
@@ -132,9 +127,6 @@ Completion handlers serve as the primary coordination mechanism, automatically s
 
 The threading architecture also provides clear separation of concerns: network code focuses on API communication, storage code focuses on persistence, cache code focuses on in-memory optimization, and UI code focuses on presentation. Each layer can be developed, tested, and optimized independently because the threading boundaries are clearly defined and consistently enforced. This modularity makes the codebase more maintainable and allows different components to evolve their threading strategies independently without breaking other parts of the system.
 
-#### Implementation Details
-I, Carol Florido, implemented the complete multithreading architecture for the Swifties app, including the custom ThreadManager dispatcher system with specialized queues for network, database, cache, and notification operations. I designed and implemented the nested threading pipeline in the network layer that coordinates between multiple execution contexts, ensuring smooth data flow from API calls through response processing to UI updates. I also developed the I/O and main thread coordination pattern used throughout the storage layer, implementing both queue-based threading for database operations and lock-based synchronization for in-memory caching. Additionally, I created the task results pattern for debug operations and established the threading conventions that ensure consistent, safe concurrent execution across all components of the application.
-
 ### Flutter
 
 To implement multi-threading in the Flutter app, several concurrency mechanisms were integrated to ensure smooth UI performance and efficient background processing. The app uses a combination of Future with Handler, Future with Handler and async–await, and Isolate to handle different asynchronous tasks depending on their complexity and resource usage.
@@ -148,8 +140,6 @@ Finally, the app uses Isolate to recalculate user recommendations in the backgro
 
 ## <a id="5"></a> 5 & 9d. Local Storage
 ### Swift
-#### Local Storage Strategies
-
 The application implements three distinct caching strategies, each optimized for different data characteristics and usage patterns:
 
 ##### 1. SQLite Database with Background Threading
@@ -164,10 +154,6 @@ SQLite provides robust storage for high-volume, query-intensive data that requir
 
 Realm excels at managing complex, interconnected data with frequent mutations. This strategy handles multiple related entities that benefit from Realm's object-oriented architecture and automatic relationship management. Live object updates eliminate manual refresh logic, and thread-safe operations enable background API synchronization while users interact with the data. Granular invalidation updates individual objects rather than invalidating the entire cache, reducing unnecessary API calls. The approach aligns cache expiration with natural data lifecycles, ensuring timely refresh without premature invalidation.
 
-#### Implementation Details
-I implemented three specialized storage services to handle different data types across the application. The `EventStorageService` uses SQLite with background threading for public community events, storing hundreds of records with efficient querying capabilities and timestamp-based refresh logic. The `UserEventStorageService` leverages `UserDefaults` with JSON encoding for personal calendar events and availability slots, implementing user-scoped keys for privacy isolation and 12-hour cache expiration for schedule accuracy. The `WeeklyChallengeStorageService` employs Realm database for weekly challenges, utilizing object relationships to manage participant tracking and progress updates with selective cache invalidation and 7-day expiration cycles aligned with the weekly challenge lifecycle.
-
-
 ### Flutter
 
 For the Flutter application, the main strategy implemented for local storage is the use of a local database (SQLite3) to save user data, selected events, and detailed information about each event. This ensures that users can still access important content even when offline, maintaining a smooth and consistent experience. 
@@ -178,14 +164,14 @@ Finally, we implemented the SharedPreferences strategy to store essential user p
 
 ## <a id="6"></a> 7 & 9f. Caching
 
+### Swift
 The application implements a **multi-layered caching architecture** designed to optimize performance and reduce unnecessary network requests. The strategy follows a hierarchical approach where different types of data have specialized cache handlers based on their characteristics, update frequency, and user-specific requirements.
 
 The cache system uses **in-memory storage** with `NSCache` and custom dictionary-based implementations, providing fast access times without persistence overhead. Each cache layer implements **time-based expiration policies** to ensure data freshness while maintaining optimal performance. The architecture is **thread-safe**, utilizing `NSLock` for synchronization in concurrent environments.
 
 The caching strategy employs three distinct services that handle different data domains, each with tailored expiration windows ranging from 5 minutes to 1 hour depending on the data's volatility and user-specificity. All services implement standard cache operations including retrieval with expiration validation, storage with timestamping, and clearing mechanisms. The strategy prioritizes **memory efficiency** through size limits and automatic cleanup of expired entries, while comprehensive debug logging provides visibility into cache behavior across all layers.
 
-### Implementation Details
-Implemented the complete three-layer caching architecture for the application. The **EventCacheService** manages general event data with a 5-minute expiration window using dictionary-based storage and NSLock for thread-safety, suitable for frequently accessed public information that changes moderately. The **UserEventCacheService** handles user-specific event filtering with NSCache implementation and a 15-minute expiration policy, including memory limits of 5MB and a maximum of 10 cached items, balancing personalization needs with data freshness. The **WeeklyChallengeCacheService** implements weekly-scoped caching with 1-hour expiration for challenge tracking, using composite keys that combine user IDs and week identifiers to enable precise cache isolation per user and time period. All three services include comprehensive cache lifecycle management with retrieval methods that perform automatic expiration validation, storage operations that timestamp each entry, and flexible clearing mechanisms that can target specific entries or flush entire caches. Carol implemented detailed debug logging throughout all operations providing visibility into cache hits, misses, age calculations, and expiration events, along with dedicated debug methods that offer comprehensive cache state inspection for monitoring and troubleshooting purposes.
+To satisfy the deliverable’s requirement to use multiple caching strategies, we integrated three complementary approaches beyond our custom in-memory layer: Firestore’s built-in offline persistence (transparent sync and conflict handling), a RealmDB-backed cache (durable local storage with explicit eviction we control), and Kingfisher for image caching. We used these distinct tools to apply different techniques side-by-side, observe their pros/cons and developer effort, and observe which options are easiest vs. most flexible for our use cases.
 
 ### Flutter
 
