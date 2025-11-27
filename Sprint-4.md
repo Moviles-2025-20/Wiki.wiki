@@ -65,6 +65,15 @@ This section shows (in a table) all the views created in the app. All the views 
 
 ## <a id="51"></a> BQ Implemented in Sprint 2
 
+| # | Business Question (BQ) | Type | Transformation/Queries | Implemented Visualization (Type and Details) |
+|---|-------------------------|----------|------------------------|----------------------------------------------|
+| 1 | What is the device type and operating system that causes the most app crashes in the last month? | Type 1 | Filter last 30 days from crash logs (Crashlytics export) | Horizontal bar chart with the number of crashes by OS types and devices |
+| 2 | How many days have passed since the user last interacted with the “Wish Me Luck” roulette feature? | Type 2 | Save the date when the user last used the functionality (shaking the phone or clicking the button), then compare with today’s date | Show the user the number of days since they last used it, in an interactive and attractive way |
+| 3 | How many activities from the weekly challenge has the user completed in the last 30 days? | Type 2 | Count completions in the database, based on user input confirming attendance | Calendar view highlighting the days attended with color |
+| 4 | Does the user usually prefer indoor or outdoor activities? | Type 2 | Collect preference during onboarding questionnaire, update dynamically with event attendance data | “Heat bar” visualization, with indoor/outdoor preference on opposite ends |
+| 5 | What percentage of users use the “Wish Me Luck” feature compared to browsing the activity list manually? | Type 3 | Compute distinct users who used roulette vs. browsing in the last 30 days; show share and overlap | Bar chart comparing the proportions, in the analytics dashboard |
+| 6 | Which are the most common activity types preferred among unique users in the past month? | Type (2 and 4) | Count distinct users engaging with each activity_type in the last 30 days (avoiding repeated participation bias) | Horizontal bar chart of top 5–10 activity types, segmented by preference |
+
 ## <a id="52"></a> BQ Implemented in Sprint 3
 
 ## <a id="53"></a> BQ Implemented in Sprint 4
