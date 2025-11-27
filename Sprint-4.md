@@ -7,7 +7,9 @@ This section lists all the features in the app, detailing which were implemented
 
 The next subsections are included to distinguish between features from different sprints.
 
-### <a id="11"></a> 1 & 7a. Features from Sprint 2 and Sprint 3
+## <a id="11"></a> 1 & 7a. Features from Sprint 2 and Sprint 3
+Because we did such a big quantity of features for Sprint 2, we didn't add any new features for Sprint 3.
+
 | id | Feature | View | Description | Requirements met |
 |----|---------|------|-------------|-----------------|
 | 1 | User Authentication | Found as soon as a login option is selected (LoginView) | Allows users to authenticate via different authentication providers. The app supports three OAuth providers: Google, GitHub, and Facebook/Microsoft, giving users flexibility in how they access the platform securely | e. User authentication (3 providers EACH APP) |
@@ -24,6 +26,68 @@ The next subsections are included to distinguish between features from different
 | 12 | Event Recommendations Based on User's Free Time | Recommendations are shown on the Home Screen (List de eventos view) | The application displays a curated list of recommended events tailored to each user's available schedule. Using context-aware algorithms, the app analyzes the user's free time slots and calendar availability, then suggests the most relevant activities that fit within their schedule. | c. Context-aware functionality |
 
 ### <a id="12"></a> 4. [NEW] Features for Sprint 4
+| id | Feature | View | Description | Implemented strategy |
+|----|---------|------|-------------|----------------------|
+| 13 | Mood/Personality Quiz | Accessible from the Home screen via a dedicated entry point that opens a **new** paged questionnaire view (MoodQuizView) | Presents a multi-step, paged questionnaire where users answer short questions about their current mood, general preferences, and activity likes/dislikes. At the end, the app summarizes their state with a small mood icon/badge that can be shown in other parts of the app. The collected responses are stored so that, in the future, the recommendation engine can use this mood/personality profile to refine suggested events. | Implemented with an offline-friendly flow that performs an eventual connectivity check before syncing responses. Answers are cached in memory (Swift: `NSCache`; Flutter: in-memory cache layer) to enable smooth paging and back/next navigation, and persisted locally using SQLite to ensure durability and later reuse by the recommendation logic. All database and network operations are executed off the main thread (Swift: Grand Central Dispatch; Flutter: `Future`/`async` APIs) to keep the questionnaire UI responsive while saving or synchronizing data in the background. |
+| 14 | x | x | x | x |
+| 15 | x | x | x | x |
 
+# <a id="2"></a> 2. Value Proposition
+
+# <a id="3"></a> 3. Micro-optimization Strategies
+## <a id="31"></a> Swift App Micro-optimization
+## <a id="32"></a> Flutter App Micro-optimization
+
+# <a id="4"></a> 5. View Catalogue
+
+This section shows (in a table) all the views created in the app. All the views mentioned, were implemented in both the Swift and Flutter apps. The views created for this Sprint 4 are marked. 
+
+| Name                    | Sprint 4? |
+|-------------------------|-----------|
+| Start View              |           |
+| Login View  |           |
+| Email Verification View               |           |
+| First-time questionnaire View               |           |
+| Home View               |           |
+| List Event View     |           |
+| Map Event View     |           |
+| Detail Event View     |           |
+| Comment View     |           |
+| Wish Me Luck View     |           |
+| Profile View     |           |
+| Recommendations based on free time View     |           |
+| Weekly Challenge View     |           |
+| Mood/Personality questionnaire View            | X         |
+| Monthly Highlighted event               | X         |
+| News View                  | X         |
+
+# <a id="5"></a> 6 & 7b. Business Questions
+
+## <a id="51"></a> BQ Implemented in Sprint 2
+
+## <a id="52"></a> BQ Implemented in Sprint 3
+
+## <a id="53"></a> BQ Implemented in Sprint 4
+
+The following table contains the business questions that were implemented for this sprint, with their respective type, rationale, and the view in which they were implemented. The questions proposed are different form the ones implemented in the Sprint 2 and Sprint 3, and also they are NOT a subset of the Sprint 1. In reality we checked the amount of questions per type was the limit of the Sprint 1, and checked the amount done for the following Sprints. Based on that review, we propose the next questions:
+
+
+
+
+# <a id="6"></a> 4.a & 7.e Multi-threading Strategy for Sprint 4
+
+
+# <a id="7"></a> 4.b & 7.d Local Storage Strategy for Sprint 4
+
+
+# <a id="8"></a> 4.c & 7.f Caching Strategy for Sprint 4
+
+
+# <a id="8"></a> 4.d & 7.c Eventual Connectivity Strategies
+
+
+# <a id="9"></a> 8. Ethics Video
+
+# <a id="10"></a> 9. Work distribution
 
 
