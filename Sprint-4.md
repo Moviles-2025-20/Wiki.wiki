@@ -89,11 +89,9 @@ The following table contains the business questions that were implemented for th
 
 |№|Business question|Type|Rationale| View in which it was implemented|
 |--|----|----|---|---|
-|10| | Type 2 |  | On the view |
-|11| How many times do users start and complete the Mood/Personality Quiz?
-| Type 3 | This question measures real engagement with the Mood/Personality Quiz feature. By comparing how often users start and successfully complete the quiz, the team can determine if the feature is valuable and easy to use, or if it needs changes (shorter flow, better UI, different placement) or even deprecation. The insights support decisions about updating, promoting, or replacing this feature.
- |Analytics Dashboard.|
-|12| | Type 4 |  |Analytics Dashboard|
+|10| x | Type 2 | x  | On the view |
+|11| How many times do users start and complete the Mood/Personality Quiz?| Type 3 | This question measures real engagement with the Mood/Personality Quiz feature. By comparing how often users start and successfully complete the quiz, the team can determine if the feature is valuable and easy to use, or if it needs changes (shorter flow, better UI, different placement) or even deprecation. The insights support decisions about updating, promoting, or replacing this feature.|Analytics Dashboard.|
+|12| x | Type 4 | x |Analytics Dashboard|
 
 
 
