@@ -76,10 +76,24 @@ This section shows (in a table) all the views created in the app. All the views 
 
 ## <a id="52"></a> BQ Implemented in Sprint 3
 
+|№|Business question|Type|Rationale| View in which it was implemented|
+|--|----|----|---|---|
+|7| How many times has the user requested directions to an event location through the map?| Type 3 | he map’s navigation feature to assess engagement with real-world event locations. Tracking these requests helps identify how users rely on in-app navigation, which events generate more on-site interest, and potential usability or accessibility issues in the map integration. Insights guide product decisions, such as improving map performance, refining event details, or optimizing the route-request experience. | Analytics Dashboard |
+|8| Which are the best and worst rated events in a month?| Type 4 | By analyzing monthly event ratings, the organization can identify which events consistently receive high engagement and satisfaction, as well as those that perform poorly. These insights can be monetized or strategically leveraged in several ways: For example, attract sponsors, featured in premium recommendations, or used to negotiate partnerships with third-party event organizers. Conversely, identifying low-rated events helps refine the event curation process, improve quality standards, and provide feedback to partners or vendors. This insights can be used to improve user experiences, attract sponsors or experts, apply marketing strategies, target specific audiences, or cohost events aligned with user preferences.  |Analytics Dashboard.  |
+|9| How often does the user open the campus map feature per week?| Type * (Type 1 & 3) | This question tracks raw, system-level behavior so it functions as a Type 1 telemetry KPI. At the same time, because it focuses on a single feature (the campus map), the results directly guide product decisions (Type 3): whether to surface the map more prominently, fix UX friction or performance regressions, target specific segments of user, or even deprecate it (if is not frequently use) and pre/post-release comparisons. |Analytics Dashboard |
+
 ## <a id="53"></a> BQ Implemented in Sprint 4
+Because our team is split across two implementation languages, each member implemented one Business Question (BQ) in both languages. We have three members, so we produced three unique BQs, each delivered twice (once per language), which satisfies the rule “X = number of group members” while aligning with the bilingual scope of the project. All three BQs are different from the Sprint 2 deliverable and were derived from the Sprint 1 definition, staying within the allowed cap per question type. This approach ensures fair individual contribution, language parity, and clear traceability for the Viva voce.
 
 The following table contains the business questions that were implemented for this sprint, with their respective type, rationale, and the view in which they were implemented. The questions proposed are different form the ones implemented in the Sprint 2 and Sprint 3, and also they are NOT a subset of the Sprint 1. In reality we checked the amount of questions per type was the limit of the Sprint 1, and checked the amount done for the following Sprints. Based on that review, we propose the next questions:
 
+|№|Business question|Type|Rationale| View in which it was implemented|
+|--|----|----|---|---|
+|10| | Type 2 |  | On the view |
+|11| How many times do users start and complete the Mood/Personality Quiz?
+| Type 3 | This question measures real engagement with the Mood/Personality Quiz feature. By comparing how often users start and successfully complete the quiz, the team can determine if the feature is valuable and easy to use, or if it needs changes (shorter flow, better UI, different placement) or even deprecation. The insights support decisions about updating, promoting, or replacing this feature.
+ |Analytics Dashboard.|
+|12| | Type 4 |  |Analytics Dashboard|
 
 
 
