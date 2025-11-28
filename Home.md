@@ -15,7 +15,7 @@
 | [MS7](https://github.com/Moviles-2025-20/Wiki/wiki/MS7) | September 20th, 5:00 h |
 | [Sprint 2](https://github.com/Moviles-2025-20/Wiki/wiki/Sprint-2-%E2%80%93-App-Implementation) | September 27th, 5:00 h |
 | [Sprint 3](https://github.com/Moviles-2025-20/Wiki/wiki/Sprint-3) | November 1th, 5:00 h  |
-| [Sprint 3](https://github.com/Moviles-2025-20/Wiki/wiki/Sprint-3) | November 29th, 5:00 h  |
+| [Sprint 4](https://github.com/Moviles-2025-20/Wiki/wiki/Sprint-4) | November 29th, 5:00 h  |
 
 
 
