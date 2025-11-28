@@ -285,6 +285,7 @@ The following table contains the business questions that were implemented for th
 
 
 # <a id="9"></a> 8. Ethics Video
+[Link Video](https://youtu.be/tMpRLCz__HQ)
 
 # <a id="10"></a> 9. Work distribution
 
