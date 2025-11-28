@@ -73,7 +73,6 @@ Each method constructs cache keys through string interpolation: `"\(userId)_\(we
 Cache operations often cluster together. For example, loading a challenge first checks if cached data exists (`getCachedChallenge`), then if not found, fetches from network and stores the result (`cacheChallenge`). This results in at least two identical key constructions within milliseconds.
 
 ### Code Changes
-
 #### Before Optimization
 
 **Property declarations:**
@@ -210,6 +209,13 @@ This centralization ensures consistent key format across operations, creates a s
 Performance-wise, we eliminate redundant string interpolations. Each call performs one string interpolation using the cached week identifier, so a sequence of operations now performs just one week calculation and one interpolation per user ID, rather than both for every method call.
 
 All four cache methods are updated to call `cacheKey(for: userId)` instead of manually constructing keys. The remaining logic stays unchanged, preserving the public API and behavior.
+
+#### Scenario description
+
+##### Before
+
+##### After
+
 
 ## <a id="32"></a> Swift App Micro-optimization: Avoid Frequent Formatter and Encoder Creation
 
