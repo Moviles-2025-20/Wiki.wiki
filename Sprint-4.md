@@ -548,12 +548,14 @@ This scenario simulates a user who frequently enters and leaves the Home screen 
 3. Wait for recommendations to load.
 4. Leave the Home screen.
 5. Immediately return to the Home screen.
-# <a id="4"></a> 5. View Catalogue
 
 #### Results
 **Before Micro-optimization**
 
 **After Micro-optimization**
+
+
+# <a id="4"></a> 5. View Catalogue
 
 This section shows (in a table) all the views created in the app. All the views mentioned, were implemented in both the Swift and Flutter apps. The views created for this Sprint 4 are marked. 
 
