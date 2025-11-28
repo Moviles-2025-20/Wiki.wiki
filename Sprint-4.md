@@ -211,6 +211,253 @@ Performance-wise, we eliminate redundant string interpolations. Each call perfor
 
 All four cache methods are updated to call `cacheKey(for: userId)` instead of manually constructing keys. The remaining logic stays unchanged, preserving the public API and behavior.
 
+## <a id="32"></a> Swift App Micro-optimization: Avoid Frequent Formatter and Encoder Creation
+
+### Overview
+
+This micro-optimization addresses performance issues in the `UserEventNetworkService` and `UserEventStorageService` classes where expensive objects like `DateFormatter`, `JSONEncoder`, and `JSONDecoder` are repeatedly created in methods that are called multiple times. These objects are resource-intensive to instantiate, and their repeated creation—especially within loops or frequently-called methods—introduces unnecessary CPU overhead and memory allocations.
+
+The core problem manifests in two critical areas. First, in the network service, a `DateFormatter` is created every time the `isTimeInRange` method is called, which happens inside triple-nested loops when filtering events. Second, in the storage service, `JSONEncoder` and `JSONDecoder` objects are created fresh on every save and load operation. When users interact with the available events feature—loading their personalized schedule, refreshing data, or filtering events—these operations can trigger dozens or hundreds of object instantiations within seconds.
+
+This micro-optimization is particularly important for mobile applications where efficiency directly impacts battery life and user experience. DateFormatter creation is known to be one of the more expensive operations in iOS development, and JSON encoding/decoding objects also carry non-trivial initialization costs. Reusing these objects through lazy properties provides significant performance gains with minimal code changes.
+
+### Problem Identification
+
+#### Affected Components
+
+The optimization targets two service classes with different but related issues:
+
+**UserEventNetworkService:**
+- `isTimeInRange(eventTime:slotStart:slotEnd:)` - Called within triple-nested loops during event filtering
+- Creates a new `DateFormatter` on every invocation
+
+**UserEventStorageService:**
+- `saveUserEventsToStorage(_:freeTimeSlots:userId:)` - Saves events to UserDefaults
+- `loadUserEventsFromStorage(userId:)` - Loads events from UserDefaults
+- `debugStorage(userId:)` - Debugs storage contents
+- Each creates new `JSONEncoder` or `JSONDecoder` objects on every call
+
+#### Specific Issues
+
+**Issue #1: DateFormatter Creation in Nested Loops**
+
+The `isTimeInRange` method creates a fresh `DateFormatter` every time it's called. This is particularly problematic because the method is invoked within a triple-nested loop structure in the `filterEvents` method. For each event in the system, for each day that event occurs, for each time slot the event has, and for each of the user's free time slots, the formatter is recreated. With even modest data sets—say 50 events, averaging 2 days and 2 times each, checked against 5 user free time slots—this results in 1,000 DateFormatter instantiations for a single filtering operation.
+
+DateFormatter initialization is expensive because it involves setting up locale-specific parsing rules, date format patterns, and internal caching structures. Each instantiation performs these setup operations from scratch, despite the format pattern never changing. The formatter is always configured identically with the pattern "h:mm a" for parsing 12-hour time strings.
+
+**Issue #2: JSON Encoder/Decoder Recreation on Every Storage Operation**
+
+The storage service creates new `JSONEncoder` and `JSONDecoder` objects every time data is saved to or loaded from UserDefaults. While individual encoder/decoder creation is less expensive than DateFormatter, these operations are also frequent. Every time the user's available events are loaded from storage, refreshed from the network and saved, or debugged, new encoder/decoder objects are instantiated.
+
+Additionally, each encoder and decoder must be configured with the appropriate date encoding/decoding strategy (ISO8601), which adds to the initialization cost. When these operations occur in quick succession—such as during app launch when storage is checked, or when multiple debug operations are performed—the cumulative overhead becomes measurable.
+
+### Code Changes
+
+#### DateFormatter Optimization in UserEventNetworkService
+
+**Before Optimization:**
+```swift
+class UserEventNetworkService {
+    static let shared = UserEventNetworkService()
+    
+    private let db = Firestore.firestore(database: "default")
+    
+    private init() {}
+    
+    private func isTimeInRange(eventTime: String, slotStart: String, slotEnd: String) -> Bool {
+        let formatter = DateFormatter()  // Creates DateFormatter every time
+        formatter.dateFormat = "h:mm a"
+        
+        guard let event = formatter.date(from: eventTime),
+              let start = formatter.date(from: slotStart),
+              let end = formatter.date(from: slotEnd) else {
+            return false
+        }
+        
+        return event >= start && event <= end
+    }
+}
+```
+
+**After Optimization:**
+```swift
+class UserEventNetworkService {
+    static let shared = UserEventNetworkService()
+    
+    private let db = Firestore.firestore(database: "default")
+    
+    // Reusable DateFormatter for time parsing
+    private lazy var timeFormatter: DateFormatter = {
+        let formatter = DateFormatter()
+        formatter.dateFormat = "h:mm a"
+        return formatter
+    }()
+    
+    private init() {}
+    
+    private func isTimeInRange(eventTime: String, slotStart: String, slotEnd: String) -> Bool {
+        // Reuses the lazy-initialized formatter
+        guard let event = timeFormatter.date(from: eventTime),
+              let start = timeFormatter.date(from: slotStart),
+              let end = timeFormatter.date(from: slotEnd) else {
+            return false
+        }
+        
+        return event >= start && event <= end
+    }
+}
+```
+
+#### JSON Encoder/Decoder Optimization in UserEventStorageService
+
+**Before Optimization - Property declarations and saveUserEventsToStorage:**
+```swift
+class UserEventStorageService {
+    static let shared = UserEventStorageService()
+    
+    private let userDefaults = UserDefaults.standard
+    private let eventsKey = "user_events"
+    private let slotsKey = "user_free_time_slots"
+    private let timestampKey = "user_events_timestamp"
+    private let storageExpirationHours = 12.0
+    
+    private init() {}
+    
+    func saveUserEventsToStorage(_ events: [Event], freeTimeSlots: [FreeTimeSlot], userId: String) {
+        let codableEvents = events.map { $0.toCodable() }
+        let codableSlots = freeTimeSlots.map { CodableFreeTimeSlot(from: $0) }
+        
+        // Creates encoder every time
+        let encoder = JSONEncoder()
+        encoder.dateEncodingStrategy = .iso8601
+        
+        do {
+            let eventsData = try encoder.encode(codableEvents)
+            let slotsData = try encoder.encode(codableSlots)
+            // ... rest of method
+        }
+    }
+}
+```
+
+**Before Optimization - loadUserEventsFromStorage:**
+```swift
+func loadUserEventsFromStorage(userId: String) -> (events: [Event], slots: [FreeTimeSlot])? {
+    // ... validation code ...
+    
+    // Creates decoder every time
+    let decoder = JSONDecoder()
+    decoder.dateDecodingStrategy = .iso8601
+    
+    do {
+        let codableEvents = try decoder.decode([CodableEvent].self, from: eventsData)
+        let codableSlots = try decoder.decode([CodableFreeTimeSlot].self, from: slotsData)
+        // ... rest of method
+    }
+}
+```
+
+**After Optimization - Property declarations:**
+```swift
+class UserEventStorageService {
+    static let shared = UserEventStorageService()
+    
+    private let userDefaults = UserDefaults.standard
+    private let eventsKey = "user_events"
+    private let slotsKey = "user_free_time_slots"
+    private let timestampKey = "user_events_timestamp"
+    private let storageExpirationHours = 12.0
+    
+    // Reusable JSON encoder with ISO8601 date strategy
+    private lazy var jsonEncoder: JSONEncoder = {
+        let encoder = JSONEncoder()
+        encoder.dateEncodingStrategy = .iso8601
+        return encoder
+    }()
+    
+    // Reusable JSON decoder with ISO8601 date strategy
+    private lazy var jsonDecoder: JSONDecoder = {
+        let decoder = JSONDecoder()
+        decoder.dateDecodingStrategy = .iso8601
+        return decoder
+    }()
+    
+    private init() {}
+}
+```
+
+**After Optimization - Updated method calls:**
+```swift
+func saveUserEventsToStorage(_ events: [Event], freeTimeSlots: [FreeTimeSlot], userId: String) {
+    let codableEvents = events.map { $0.toCodable() }
+    let codableSlots = freeTimeSlots.map { CodableFreeTimeSlot(from: $0) }
+    
+    do {
+        // Reuses the lazy-initialized encoder
+        let eventsData = try jsonEncoder.encode(codableEvents)
+        let slotsData = try jsonEncoder.encode(codableSlots)
+        // ... rest of method
+    }
+}
+
+func loadUserEventsFromStorage(userId: String) -> (events: [Event], slots: [FreeTimeSlot])? {
+    // ... validation code ...
+    
+    do {
+        // Reuses the lazy-initialized decoder
+        let codableEvents = try jsonDecoder.decode([CodableEvent].self, from: eventsData)
+        let codableSlots = try jsonDecoder.decode([CodableFreeTimeSlot].self, from: slotsData)
+        // ... rest of method
+    }
+}
+
+func debugStorage(userId: String) {
+    // ... debug code ...
+    
+    // Reuses the lazy-initialized decoder even in debug methods
+    if let events = try? jsonDecoder.decode([CodableEvent].self, from: eventsData),
+       let slots = try? jsonDecoder.decode([CodableFreeTimeSlot].self, from: slotsData) {
+        print("Events count: \(events.count)")
+        print("Slots count: \(slots.count)")
+    }
+}
+```
+
+### Optimization Logic and Implementation Details
+
+#### 1. Lazy Property Pattern for Expensive Objects
+
+The optimization employs Swift's lazy property feature to create expensive objects once and reuse them throughout the lifetime of the service. Lazy properties are initialized only when first accessed and then cached for subsequent uses. This pattern is ideal for objects that are expensive to create but safe to reuse across multiple operations.
+
+For `DateFormatter`, the lazy property ensures the formatter is created only once per `UserEventNetworkService` instance (which is a singleton). Since the singleton persists for the application's lifetime, the formatter is effectively created once per app session. The formatter's configuration—the date format pattern "h:mm a"—never changes, making it perfectly safe to reuse.
+
+For `JSONEncoder` and `JSONDecoder`, the same principle applies. Each is configured with a specific date encoding/decoding strategy (ISO8601) that remains constant across all encoding and decoding operations. The lazy properties ensure these configured objects are created once per service instance and reused for all subsequent operations.
+
+The lazy initialization pattern provides an additional benefit: if the methods using these formatters are never called during a particular app session, the objects are never created at all, saving even the one-time initialization cost.
+
+#### 2. Thread Safety Considerations
+
+An important consideration when reusing formatters and encoders is thread safety. `DateFormatter` is not thread-safe—concurrent access from multiple threads can lead to incorrect results or crashes. However, in this implementation, both service classes are designed as singletons accessed primarily from the main thread, and the specific methods using these formatters are not called concurrently.
+
+The `UserEventNetworkService.isTimeInRange` method is called during the synchronous filtering operation in `filterEvents`, which processes events sequentially. The `UserEventStorageService` methods are called during data load/save operations that occur on the main thread as part of the view model's data loading flow.
+
+If future requirements introduce concurrent access patterns, the implementation would need to be modified to either use thread-local formatters, create formatters on-demand within synchronized blocks, or use the newer `ISO8601DateFormatter` and `DateFormatter` with appropriate thread-safety measures.
+
+#### 3. Performance Impact Analysis
+
+The performance impact varies between the two optimizations based on their usage patterns.
+
+For the DateFormatter optimization in `UserEventNetworkService`, the impact is substantial because of the nested loop context. In the worst case scenario with 50 events, each having 2 days and 2 times, checked against 5 user slots, the original implementation created 1,000 DateFormatter objects. The optimized version creates exactly one. This represents a reduction from potentially hundreds of milliseconds of cumulative formatter creation time to a single initialization.
+
+For the JSON encoder/decoder optimization in `UserEventStorageService`, the impact is more modest but still meaningful. These objects are created less frequently than the DateFormatter—typically once per data load/save cycle rather than hundreds of times. However, storage operations are common during app usage: on launch, during background refreshes, and when debugging. Across a typical session with multiple load/save cycles, the optimization eliminates dozens of unnecessary object creations.
+
+#### 4. Memory Trade-offs
+
+The optimization introduces a memory trade-off: instead of creating objects on-demand and releasing them immediately, we now keep formatter and encoder/decoder instances in memory for the service's lifetime. However, this trade-off is favorable for several reasons.
+
+First, the memory footprint of these objects is relatively small—a DateFormatter typically occupies a few kilobytes, and JSON encoders/decoders even less. Second, the services themselves are singletons that persist throughout the app's lifetime anyway, so the formatters' lifetime matches the natural lifecycle of their containing objects. Third, the memory cost is fixed and predictable—we pay it once rather than repeatedly paying the larger cost of creation and deallocation.
+
+The memory usage pattern shifts from many small, temporary allocations to a few permanent allocations. This actually benefits overall memory management by reducing allocation churn and memory fragmentation.
 
 
 ## <a id="32"></a> Flutter App Micro-optimization
