@@ -210,11 +210,11 @@ Performance-wise, we eliminate redundant string interpolations. Each call perfor
 
 All four cache methods are updated to call `cacheKey(for: userId)` instead of manually constructing keys. The remaining logic stays unchanged, preserving the public API and behavior.
 
-#### Scenario description
+### Testing Scenario description
 
-##### Before
+#### Before Micro-optimization
 
-##### After
+#### After Micro-Optimization
 
 
 ## <a id="32"></a> Swift App Micro-optimization: Avoid Frequent Formatter and Encoder Creation
@@ -449,6 +449,11 @@ The `UserEventNetworkService.isTimeInRange` method is called during the synchron
 
 If future requirements introduce concurrent access patterns, the implementation would need to be modified to either use thread-local formatters, create formatters on-demand within synchronized blocks, or use the newer `ISO8601DateFormatter` and `DateFormatter` with appropriate thread-safety measures.
 
+### Testing Scenario description
+
+#### Before Micro-optimization
+
+#### After Micro-Optimization
 
 ## <a id="32"></a> Flutter App Micro-optimization
 
