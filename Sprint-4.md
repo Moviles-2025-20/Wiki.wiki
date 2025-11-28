@@ -210,7 +210,18 @@ Performance-wise, we eliminate redundant string interpolations. Each call perfor
 
 All four cache methods are updated to call `cacheKey(for: userId)` instead of manually constructing keys. The remaining logic stays unchanged, preserving the public API and behavior.
 
-### Testing Scenario description
+### Testing Scenario description (Weekly Challenge Cache Reuse)
+This scenario simulates a student who frequently checks the Weekly Challenge during a short study session. Each time the student opens the Weekly Challenge screen, the app needs to compute the current week identifier and build a cache key to read or write data in WeeklyChallengeCacheService. Before the optimization, these values were recalculated on every access; after the optimization, they are reused through cached properties and a centralized cacheKey(for:) helper. The user flow remains exactly the same from the student’s perspective, but behind the scenes the app now performs fewer Date() creations and string interpolations, reducing CPU work and memory allocations when the Weekly Challenge is opened repeatedly.
+
+#### Scenario Execution
+1.	Open the app.
+2.	Navigate from the home view to the Weekly Challenge screen.
+3.	Stay on the Weekly Challenge screen for approximately 2 seconds (allowing the view to fully load and any cache reads/writes to occur).
+4.	Navigate back to the previous screen (leave the Weekly Challenge screen).
+5.	Immediately navigate again to the Weekly Challenge screen.
+6.	Repeat steps 3–5 until the Weekly Challenge screen has been entered a total of 10 times in the same session.
+
+This repeated entry/exit pattern stresses the cache-related methods (getCachedChallenge, cacheChallenge, clearCache, debugCache) and makes it possible to compare performance and resource usage before vs. after the micro-optimization, while keeping the user-facing behavior unchanged.
 
 #### Before Micro-optimization
 
