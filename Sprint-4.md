@@ -467,8 +467,93 @@ If future requirements introduce concurrent access patterns, the implementation 
 #### After Micro-Optimization
 
 ## <a id="32"></a> Flutter App Micro-optimization
+## <a id="fl-01"></a> Flutter App Micro-optimization: Isolate Rebuilds Using `RepaintBoundary` for `RecommendationsSection`
+### Overview
 
+This micro-optimization focuses on reducing unnecessary UI repaints within the `Home View` by isolating the `RecommendationsSection` widget inside a `RepaintBoundary`. In the original implementation, the entire Home screen was repainted every time the user navigated to it—even though only the recommendations area contained data that actually changed.
+
+The repainting process can introduce performance overhead. When the Home screen includes multiple static sections (buttons, headers, navigation prompts) and only the recommendation list changes, forcing the whole widget tree to repaint wastes GPU time, increases rasterization cost, and worsening the user experience.
+
+By wrapping `RecommendationsSection` in a `RepaintBoundary`, we isolate its repaint operations from the rest of the Home screen. This ensures that only the recommendation list is repainted when new data arrives, while the rest of the Home UI remains untouched.
+
+---
+
+### Problem Identification
+
+#### Affected Widget
+
+The optimization targets the `RecommendationsSection` widget within the `HomeView`. This widget displays event recommendations that update frequently based on network or cached data. The rest of the Home screen, however, remains static and does not change across navigations.
+
+#### Specific Issues
+
+---
+
+### **Issue #1: Entire HomeView Repaints When Only One Section Changes**
+
+Before the optimization, the Home screen structure looked conceptually like this:
+
+HomeView
+├── AppBar (CustomHeader: User name and profile Image)
+├── User Actions (Navigation Buttons to Weekly challenge, Free time view, Wish me luck)
+└── RecommendationsSection ← Only section with dynamic changes
+
+### **Issue #2: Repeated Navigations Amplify the Inefficiency**
+
+In the user flow, every time the user returns to the Home screen, the recommendations are fetched again.
+
+This causes:
+
+- The *exact same* static widgets (header, buttons, icons) to repaint over and over  
+- Increased memory churn from new render objects  
+
+Repeated unnecessary painting becomes more noticeable when the user:
+
+- Switches between tabs  
+- Returns from other pages  
+- Performs rapid navigation within a session  
+
+---
+
+## Code Changes
+
+### Before Optimization
+
+```dart
+// Carga dinámica de recomendaciones con FutureBuilder
+RecommendationsSection(),
+```
+In this version, the recommendations widget was part of the parent’s repaint cycle, forcing the whole UI subtree to repaint whenever it changed.
+
+### After Optimization
+```dart
+// Carga dinámica de recomendaciones con FutureBuilder
+// Optimización
+RepaintBoundary(
+  child: RecommendationsSection(),
+),
+```
+This creates a separate compositing layer in Flutter’s render tree.
+When the recommendation list updates:
+
+- Only the content inside the boundary repaints
+- All other siblings remain unchanged
+- Rasterization cost is significantly reduced
+
+### Testing Scenario Description (RepaintBoundary Isolation)
+This scenario simulates a user who frequently enters and leaves the Home screen during a normal app session. The goal is to compare repaint behavior and rendering cost before and after isolating the recommendations widget.
+
+#### Scenario Execution
+1. Open the app.
+2. Navigate to the Home screen.
+3. Wait for recommendations to load.
+4. Leave the Home screen.
+5. Immediately return to the Home screen.
 # <a id="4"></a> 5. View Catalogue
+
+#### Results
+**Before Micro-optimization**
+
+**After Micro-optimization**
 
 This section shows (in a table) all the views created in the app. All the views mentioned, were implemented in both the Swift and Flutter apps. The views created for this Sprint 4 are marked. 
 
