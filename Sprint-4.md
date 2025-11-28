@@ -443,22 +443,6 @@ The `UserEventNetworkService.isTimeInRange` method is called during the synchron
 
 If future requirements introduce concurrent access patterns, the implementation would need to be modified to either use thread-local formatters, create formatters on-demand within synchronized blocks, or use the newer `ISO8601DateFormatter` and `DateFormatter` with appropriate thread-safety measures.
 
-#### 3. Performance Impact Analysis
-
-The performance impact varies between the two optimizations based on their usage patterns.
-
-For the DateFormatter optimization in `UserEventNetworkService`, the impact is substantial because of the nested loop context. In the worst case scenario with 50 events, each having 2 days and 2 times, checked against 5 user slots, the original implementation created 1,000 DateFormatter objects. The optimized version creates exactly one. This represents a reduction from potentially hundreds of milliseconds of cumulative formatter creation time to a single initialization.
-
-For the JSON encoder/decoder optimization in `UserEventStorageService`, the impact is more modest but still meaningful. These objects are created less frequently than the DateFormatter—typically once per data load/save cycle rather than hundreds of times. However, storage operations are common during app usage: on launch, during background refreshes, and when debugging. Across a typical session with multiple load/save cycles, the optimization eliminates dozens of unnecessary object creations.
-
-#### 4. Memory Trade-offs
-
-The optimization introduces a memory trade-off: instead of creating objects on-demand and releasing them immediately, we now keep formatter and encoder/decoder instances in memory for the service's lifetime. However, this trade-off is favorable for several reasons.
-
-First, the memory footprint of these objects is relatively small—a DateFormatter typically occupies a few kilobytes, and JSON encoders/decoders even less. Second, the services themselves are singletons that persist throughout the app's lifetime anyway, so the formatters' lifetime matches the natural lifecycle of their containing objects. Third, the memory cost is fixed and predictable—we pay it once rather than repeatedly paying the larger cost of creation and deallocation.
-
-The memory usage pattern shifts from many small, temporary allocations to a few permanent allocations. This actually benefits overall memory management by reducing allocation churn and memory fragmentation.
-
 
 ## <a id="32"></a> Flutter App Micro-optimization
 
