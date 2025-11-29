@@ -891,4 +891,6 @@ The eventual connectivity diagrams show how the application behaves on the event
 
 # <a id="10"></a> 9. Work distribution
 
+[Excel link](https://uniandes-my.sharepoint.com/:x:/g/personal/n_villegasc_uniandes_edu_co/IQCbC6lb0zTASrNfYtDdQrLDAX-UGMTY9adY7vknttAJ_O0?e=Bm6p02)
+
 
