@@ -809,7 +809,10 @@ This scenario will evaluate the application's performance by having the student 
 
 The goal of entering and exiting is to evaluate whether the optimization improved application performance by avoiding repainting views or the recurring construction of bookmarks, as well as window reconstruction.
 ##### Before Micro-optimization
-
+<img width="939" height="430" alt="image" src="https://github.com/user-attachments/assets/18591529-0069-4c4b-9b16-1512f6b7c3ae" />
+_Interaction between the home, events, map and wish me luck views_
+<img width="939" height="423" alt="image" src="https://github.com/user-attachments/assets/31ba5098-ca4e-455f-8245-64c6a0237a70" />
+_Interaction between the home, events, map and wish me luck views_
 ##### After Micro-optimization
 
 
