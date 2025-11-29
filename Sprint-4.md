@@ -1,6 +1,27 @@
 # <a id="0"></a> **Sprint 4 – Final Deliverable**
 ## Index
-[Sprint 4 - Home](#0)
+- [Sprint 4 – Final Deliverable (Home)](#0)
+- [1, 4 & 7a. Delivered Features](#1)
+  - [1 & 7a. Features from Sprint 2 and Sprint 3](#11)
+  - [4. \[NEW\] Features for Sprint 4](#12)
+- [2. Value Proposition](#2)
+- [3. Micro-optimization Strategies](#3)
+  - [Swift Micro-optimization: Reuse Created Objects Instead of Recreating Them](#31)
+  - [Swift Micro-optimization: Avoid Frequent Formatter and Encoder Creation](#32)
+  - [Swift Micro-optimization: Guard Debug Prints with `#if DEBUG`](#33)
+  - [Flutter Micro-optimization (Overview)](#34)
+  - [Flutter Micro-optimizations: Reducing Unnecessary Work in UI Rendering and Map Processing](#fl-01)
+- [5. View Catalogue](#4)
+- [6 & 7b. Business Questions](#5)
+  - [BQ Implemented in Sprint 2](#51)
+  - [BQ Implemented in Sprint 3](#52)
+  - [BQ Implemented in Sprint 4](#53)
+- [4.a & 7.e Multi-threading Strategy for Sprint 4](#6)
+- [4.b & 7.d Local Storage Strategy for Sprint 4](#7)
+- [4.c & 7.f Caching Strategy for Sprint 4](#8)
+- [4.d & 7.c Eventual Connectivity Strategies](#9)
+- [8. Ethics Video](#10)
+- [9. Work distribution](#11)
 
 # <a id="1"></a>  1, 4 & 7a. Delivered Features
 This section lists all the features in the app, detailing which were implemented in Sprint 2, Sprint 3, and Sprint 4.
@@ -35,7 +56,7 @@ Because we did such a big quantity of features for Sprint 2, we didn't add any n
 # <a id="2"></a> 2. Value Proposition
 Parchandes is a campus-activity companion designed to help students make the most of their free periods by transforming idle time into meaningful experiences. Instead of repeating the same daily routine or aimlessly searching for what to do, Parchandes curates personalized, context-aware suggestions of events, activities, and places—instantly, and without friction.
 
-The value of the app comes from its combination of smart recommendations, interactive features, and real-time student insights, all powered by the features implemented across Sprints 2, 3, and 4. Through machine-learning recommendations, location-based suggestions, the “Wish Me Luck” roulette, weekly challenges, activity reviews, badges, and the new Mood/Personality Quiz, the app provides a rich and dynamic ecosystem where students continuously discover relevant, fun, and timely activities around campus. In the future, when we implement the revenue model, the value proposition will be strenghten instead of interrupting it: rewarded ads give students tangible benefits (redeemable tokens) rather than annoyance, and native ads surface relevant sponsored activities in places where students are already exploring plans—creating a natural, mutually beneficial loop among students, campus businesses, and the app.
+The value of the app comes from its combination of smart recommendations, interactive features, and real-time student insights, all powered by the features implemented across Sprints 2, 3, and 4. Through machine-learning recommendations, location-based suggestions, the “Wish Me Luck” roulette, weekly challenges, activity reviews, badges, and the new Mood/Personality Quiz, the app provides a rich and dynamic ecosystem where students continuously discover relevant, fun, and timely activities around campus. In the future, when we implement the revenue model, the value proposition will be strenghten instead of interrupting it: rewarded ads give students tangible benefits (redeemable tokens) rather than annoyance, and native ads surface relevant sponsored activities in places where students are already exploring plans-creating a natural, mutually beneficial loop among students, campus businesses, and the app.
 
 ## Justification
 The value proposition of Parchandes is justified first by how directly its implemented features solve the original problem of “free-time boredom” on campus. Core functionalities such as personalized ML-based event recommendations, the Event List and Event Detail views, the “Wish Me Luck” roulette, weekly challenges, user reviews with photos, and the map with location-based suggestions make it fast and intuitive for students to discover what to do based on time, place, and interests. New Sprint 4 features strengthen this even more: the Mood/Personality Quiz captures how the student feels “right now” and their long-term preferences, the Badges system rewards exploration and progression, and the News Feed highlights timely or sponsored events. Together, these features turn the app into an everyday companion that continuously surfaces relevant, enjoyable activities instead of forcing students to search from scratch.
@@ -49,9 +70,9 @@ Finally, the proposed revenue model (rewarded video ads + native ads) supports t
 
 ### Overview
 
-This micro-optimization addresses a performance issue in the `WeeklyChallengeCacheService` class where objects are unnecessarily recreated across multiple methods. While this pattern doesn't occur within loops, the affected methods are called frequently during user interactions with the weekly challenge feature—such as checking cache validity, storing data, and debugging cache state.
+This micro-optimization addresses a performance issue in the `WeeklyChallengeCacheService` class where objects are unnecessarily recreated across multiple methods. While this pattern doesn't occur within loops, the affected methods are called frequently during user interactions with the weekly challenge feature (such as checking cache validity, storing data, and debugging cache state).
 
-The core problem is the redundant calculation of week identifiers and repeated construction of cache keys. Each cache operation creates a new `Date()` object, calculates the week identifier, and constructs a cache key through string interpolation. When users interact with the weekly challenge screen—entering it, refreshing data, or switching views—these operations can occur dozens of times within minutes, creating unnecessary CPU overhead and memory allocations.
+The core problem is the redundant calculation of week identifiers and repeated construction of cache keys. Each cache operation creates a new `Date()` object, calculates the week identifier, and constructs a cache key through string interpolation. When users interact with the weekly challenge screen (entering it, refreshing data, or switching views) these operations can occur dozens of times within minutes, creating unnecessary CPU overhead and memory allocations.
 
 This micro-optimization is valuable in mobile applications where battery life and responsiveness are critical. Even small inefficiencies, when multiplied across frequent operations, noticeably impact user experience through increased battery drain, UI lag, or higher memory pressure.
 
@@ -78,7 +99,7 @@ The inefficiency is magnified by temporal characteristics: week identifiers chan
 
 **Issue #2: Repeated String Interpolation**
 
-Each method constructs cache keys through string interpolation: `"\(userId)_\(weekId)"`. This involves memory allocation, string copying, and formatting operations. When performed repeatedly with identical inputs—common when multiple cache operations occur for the same user—we create duplicate string objects serving the same purpose.
+Each method constructs cache keys through string interpolation: `"\(userId)_\(weekId)"`. This involves memory allocation, string copying, and formatting operations. When performed repeatedly with identical inputs (common when multiple cache operations occur for the same user) we create duplicate string objects serving the same purpose.
 
 Cache operations often cluster together. For example, loading a challenge first checks if cached data exists (`getCachedChallenge`), then if not found, fetches from network and stores the result (`cacheChallenge`). This results in at least two identical key constructions within milliseconds.
 
@@ -208,7 +229,7 @@ Only when the cache is empty or stale does the property calculate a new week ide
 
 The 1-hour cache duration balances correctness and performance. Week identifiers change once per week, but the shorter window provides safety against edge cases while capturing nearly all performance benefits. Most user sessions last under an hour, effectively eliminating redundant calculations.
 
-This strategy exploits temporal locality—when users interact with the weekly challenge, multiple operations occur in rapid succession. All now reuse the same calculated week identifier.
+This strategy exploits temporal locality (when users interact with the weekly challenge), multiple operations occur in rapid succession. All now reuse the same calculated week identifier.
 
 #### 2. Centralized Key Generation Through Helper Method
 
@@ -266,9 +287,9 @@ This repeated entry/exit pattern stresses the cache-related methods (getCachedCh
 
 ### Overview
 
-This micro-optimization addresses performance issues in the `UserEventNetworkService` and `UserEventStorageService` classes where expensive objects like `DateFormatter`, `JSONEncoder`, and `JSONDecoder` are repeatedly created in methods that are called multiple times. These objects are resource-intensive to instantiate, and their repeated creation—especially within loops or frequently-called methods—introduces unnecessary CPU overhead and memory allocations.
+This micro-optimization addresses performance issues in the `UserEventNetworkService` and `UserEventStorageService` classes where expensive objects like `DateFormatter`, `JSONEncoder`, and `JSONDecoder` are repeatedly created in methods that are called multiple times. These objects are resource-intensive to instantiate, and their repeated creation (especially within loops or frequently-called methods) introduces unnecessary CPU overhead and memory allocations.
 
-The core problem manifests in two critical areas. First, in the network service, a `DateFormatter` is created every time the `isTimeInRange` method is called, which happens inside triple-nested loops when filtering events. Second, in the storage service, `JSONEncoder` and `JSONDecoder` objects are created fresh on every save and load operation. When users interact with the available events feature—loading their personalized schedule, refreshing data, or filtering events—these operations can trigger dozens or hundreds of object instantiations within seconds.
+The core problem manifests in two critical areas. First, in the network service, a `DateFormatter` is created every time the `isTimeInRange` method is called, which happens inside triple-nested loops when filtering events. Second, in the storage service, `JSONEncoder` and `JSONDecoder` objects are created fresh on every save and load operation. When users interact with the available events feature (loading their personalized schedule, refreshing data, or filtering events) these operations can trigger dozens or hundreds of object instantiations within seconds.
 
 This micro-optimization is particularly important for mobile applications where efficiency directly impacts battery life and user experience. DateFormatter creation is known to be one of the more expensive operations in iOS development, and JSON encoding/decoding objects also carry non-trivial initialization costs. Reusing these objects through lazy properties provides significant performance gains with minimal code changes.
 
@@ -292,7 +313,7 @@ The optimization targets two service classes with different but related issues:
 
 **Issue #1: DateFormatter Creation in Nested Loops**
 
-The `isTimeInRange` method creates a fresh `DateFormatter` every time it's called. This is particularly problematic because the method is invoked within a triple-nested loop structure in the `filterEvents` method. For each event in the system, for each day that event occurs, for each time slot the event has, and for each of the user's free time slots, the formatter is recreated. With even modest data sets—say 50 events, averaging 2 days and 2 times each, checked against 5 user free time slots—this results in 1,000 DateFormatter instantiations for a single filtering operation.
+The `isTimeInRange` method creates a fresh `DateFormatter` every time it's called. This is particularly problematic because the method is invoked within a triple-nested loop structure in the `filterEvents` method. For each event in the system, for each day that event occurs, for each time slot the event has, and for each of the user's free time slots, the formatter is recreated. With even modest data sets (say 50 events, averaging 2 days and 2 times each, checked against 5 user free time slots) this results in 1,000 DateFormatter instantiations for a single filtering operation.
 
 DateFormatter initialization is expensive because it involves setting up locale-specific parsing rules, date format patterns, and internal caching structures. Each instantiation performs these setup operations from scratch, despite the format pattern never changing. The formatter is always configured identically with the pattern "h:mm a" for parsing 12-hour time strings.
 
@@ -1102,7 +1123,7 @@ For user badges, an LRU cache with a one-hour expiration is implemented to store
 The quiz result is also stored using an LRU cache, allowing immediate access after completion without recalculating or re-fetching data. For news browsing, Firebase cache is used to manage pagination in the quiz, reusing previously marked answers to avoid the need for the user to mark them again. Additionally, a local network image cache is applied for profile image to improve loading performance and support offline or low-connectivity scenarios.
 
 
-# <a id="8"></a> 4.d & 7.c Eventual Connectivity Strategies
+# <a id="9"></a> 4.d & 7.c Eventual Connectivity Strategies
 
 | ID | Title                    |                                                   Event Description                                                  |                                                 System Response                                                 |                     Possible Antipatterns                     | Caching and Retrieving Strategy | Stored Data Type |
 |----|--------------------------|:--------------------------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------------------------:|:-------------------------------------------------------------:|:-------------------------------:|:----------------:|
@@ -1123,10 +1144,10 @@ The eventual connectivity diagrams show how the application behaves on the event
 ### Scenario 3
 ![Scenario3](https://github.com/user-attachments/assets/2c8838f0-27ae-4595-8a2f-3246228895e8)
 
-# <a id="9"></a> 8. Ethics Video
+# <a id="10"></a> 8. Ethics Video
 [Link Video](https://youtu.be/tMpRLCz__HQ)
 
-# <a id="10"></a> 9. Work distribution
+# <a id="11"></a> 9. Work distribution
 Our team intentionally divided the work equitably across all members. Because many deliverables were co-created, raw activity metrics (such as number of: commits, pull requests, and issues) are not reliable indicators of individual contribution. Working styles varied: some teammates made fewer, larger commits while others preferred many small commits; some split tasks into granular bug-fix issues, while others addressed multiple items in a single PR. We also paired on tasks and invested time in reviews and coordination, which those metrics don’t fully capture.
 
 To provide a fair, transparent view, we compiled the contribution matrix in the linked Excel file. It itemizes deliverables and ownership, and shows that responsibilities were planned and executed evenly. Every teammate contributed meaningfully across research, design, implementation, and documentation.
