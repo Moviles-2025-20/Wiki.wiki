@@ -497,7 +497,23 @@ This repeated entry/exit pattern stresses the event-filtering logic (where `isTi
 
 #### Before Micro-optimization
 
+![DebugRam](https://github.com/user-attachments/assets/3830cf6b-62a3-4938-ab5c-1f42ee294aad)
+
+![MemoryUsage](https://github.com/user-attachments/assets/00d9c8b7-8d3d-4a55-aaed-b4aa87dca102)
+
+![TimeProfiler](https://github.com/user-attachments/assets/34e079fb-f273-43c8-95b5-9c3b18d394c3)
+
+![Allocation](https://github.com/user-attachments/assets/06bcf96c-86f7-4c44-a0d4-c8d88af26f2e)
+
 #### After Micro-Optimization
+
+![DebugRam-After](https://github.com/user-attachments/assets/17e2e387-9939-498f-a999-1876aa543e8b)
+
+![MemoryUsage-After](https://github.com/user-attachments/assets/45b616fe-8475-4fec-9142-71ea1d92953f)
+
+![TimeProfiler-After](https://github.com/user-attachments/assets/74d7eaca-eccd-499d-a59b-7ff93f794a16)
+
+![Allocation-After](https://github.com/user-attachments/assets/2351098b-24be-49ad-b016-948d4aaab561)
 
 ## <a id="33"></a> Swift App Micro-optimization: Guard Debug Prints with `#if DEBUG` to Avoid Production Logging Overhead
 ### Overview
