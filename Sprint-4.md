@@ -839,6 +839,7 @@ The following table contains the business questions that were implemented for th
 # <a id="6"></a> 4.a & 7.e Multi-threading Strategy for Sprint 4
 ## Swift
 For multithreading, the DispatchQueue was used, following design patterns used in past sprints and following the best practices. This means, using asynchronous queues whenever a task takes a long time, a network fetch is required, or simply the task has a ton of sub-divisions, best handled by multiple worker threads. Additionally, the GUI updates remain on the main thread to prioritize the presentation of the interactive screens. Most asynchronous queues meant for the types of tasks mentioned before, use a mix of "userInteractive" and "background" types to best realize the tasks they are meant to focus on. 
+Some async-await instances are also found, as well as Task usage. All corresponding to their appropriate functionalities and limitations. Depending on the case, one is used over the other. In some cases, even multiple were used in a single function to accelerate speed without risking consistency (by using weak references, object creation outside of loops, etc). 
 
 ## Flutter
 To implement multi-threading in the Flutter app, several concurrency mechanisms were integrated to ensure smooth UI performance and efficient background processing. The app uses a combination of Future with Handler, Future with Handler and async–await, and Isolate to handle different asynchronous tasks depending on their complexity and resource usage. 
