@@ -480,92 +480,147 @@ This repeated entry/exit pattern stresses the event-filtering logic (where `isTi
 #### After Micro-Optimization
 
 ## <a id="32"></a> Flutter App Micro-optimization
-## <a id="fl-01"></a> Flutter App Micro-optimization: Isolate Rebuilds Using `RepaintBoundary` for `RecommendationsSection`
+## <a id="fl-01"></a> Flutter App Micro-optimizations: Reducing Unnecessary Work in UI Rendering and Map Processing
 ### Overview
-
-This micro-optimization focuses on reducing unnecessary UI repaints within the `Home View` by isolating the `RecommendationsSection` widget inside a `RepaintBoundary`. In the original implementation, the entire Home screen was repainted every time the user navigated to it—even though only the recommendations area contained data that actually changed.
-
-The repainting process can introduce performance overhead. When the Home screen includes multiple static sections (buttons, headers, navigation prompts) and only the recommendation list changes, forcing the whole widget tree to repaint wastes GPU time, increases rasterization cost, and worsening the user experience.
-
-By wrapping `RecommendationsSection` in a `RepaintBoundary`, we isolate its repaint operations from the rest of the Home screen. This ensures that only the recommendation list is repainted when new data arrives, while the rest of the Home UI remains untouched.
-
+This group of micro-optimizations focuses on improving performance and responsiveness within multiple sections of the Flutter application. While each optimization targets a different component—Home view rendering, Google Maps marker creation, and tab navigation—the goal is the same: avoid unnecessary rebuilds, repaints, and object recreations to improve the user experience. Flutter’s rendering pipeline is efficient, but when widgets rebuild frequently or expensive operations are executed repeatedly (such as generating marker icons or constructing heavy tabs), the application incurs CPU, GPU, and memory load that impacts frame performance and user experience. By isolating repaint-heavy widgets, caching expensive objects, and lazily building views only when needed, these optimizations collectively reduce wasted work and deliver smoother UI interactions.
 ---
-
 ### Problem Identification
-
-#### Affected Widget
-
-The optimization targets the `RecommendationsSection` widget within the `HomeView`. This widget displays event recommendations that update frequently based on network or cached data. The rest of the Home screen, however, remains static and does not change across navigations.
-
-#### Specific Issues
-
+#### 1. Isolating Repaints in `HomeView` Using `RepaintBoundary`
+##### 1.1 Problem Identification
+The `HomeView` consists mostly of static UI elements:
+- Custom header (user info)
+- Navigation buttons (Weekly Challenge, Wish Me Luck, etc.)
+- Static layout structure
+- `RecommendationsSection` — updated every time the user opens or refreshes the Home screen
+Because this widget was embedded directly inside the Home view without isolation, any update to the recommendations forced the entire Home screen to repaint, wasting GPU work and causing slowdowns on mid-range devices.
+##### 1.2 Specific Issues
+-	** Issue #1 — Entire Home View Repaints**
+For the structure when the user change to the home view all the view is repaints but only the recommendation section change. 
+-	**Issue #2 — Frequent Navigation Makes It Worse**
+Users often:
+- Switch between views
+- Return to Home repeatedly
+- Trigger the recommendations reload multiple times per session
+This amplified repaint cost across the entire screen.
 ---
-
-### **Issue #1: Entire HomeView Repaints When Only One Section Changes**
-
-Before the optimization, the Home screen structure looked conceptually like this:
-
-HomeView
-├── AppBar (CustomHeader: User name and profile Image)
-├── User Actions (Navigation Buttons to Weekly challenge, Free time view, Wish me luck)
-└── RecommendationsSection ← Only section with dynamic changes
-
-### **Issue #2: Repeated Navigations Amplify the Inefficiency**
-
-In the user flow, every time the user returns to the Home screen, the recommendations are fetched again.
-
-This causes:
-
-- The *exact same* static widgets (header, buttons, icons) to repaint over and over  
-- Increased memory churn from new render objects  
-
-Repeated unnecessary painting becomes more noticeable when the user:
-
-- Switches between tabs  
-- Returns from other pages  
-- Performs rapid navigation within a session  
-
----
-
-## Code Changes
-
-### Before Optimization
-
+##### 1.3 Code Changes
+###### Before Optimization
 ```dart
 // Carga dinámica de recomendaciones con FutureBuilder
 RecommendationsSection(),
 ```
-In this version, the recommendations widget was part of the parent’s repaint cycle, forcing the whole UI subtree to repaint whenever it changed.
-
-### After Optimization
+###### After Optimization
 ```dart
-// Carga dinámica de recomendaciones con FutureBuilder
+// Carga dinámica de recomendaciones
 // Optimización
 RepaintBoundary(
   child: RecommendationsSection(),
 ),
 ```
-This creates a separate compositing layer in Flutter’s render tree.
-When the recommendation list updates:
+#### 2. Caching BitmapDescriptor Icons and Avoiding Marker Recreation
+##### 1.1 Problem Identification
+Creating BitmapDescriptor objects is expensive because it involves:
+•	Image decoding
+•	Hue processing
+•	GPU texture uploads
+In the original implementation, marker icons were regenerated every time _getMarkerIcon() was called, even though they always produced the same two or three icon variants.
+Likewise, markers were being recreated unnecessarily, even when the event data did not change.
+##### 1.2 Specific Issues
+-	**Issue #1: Marker icons recreated every time**
+-	**Issue #2: Marker objects rebuilt even if identical to the previous build**
+-	**Issue #3: Nearby/normal markers caused repeated defaultMarkerWithHue() calls**
+##### 1.3 Code Changes
+###### Before Optimization
+```dart
+BitmapDescriptor _getMarkerIcon(Event event, bool isNearby) {
+  if (isNearby) {
+    return BitmapDescriptor.defaultMarkerWithHue(BitmapDescriptor.hueRose);
+  }
+  return BitmapDescriptor.defaultMarkerWithHue(BitmapDescriptor.hueOrange);
+}
+```
+###### After Optimization
+```dart
+static final BitmapDescriptor _nearbyIcon =
+    BitmapDescriptor.defaultMarkerWithHue(BitmapDescriptor.hueRose);
 
-- Only the content inside the boundary repaints
-- All other siblings remain unchanged
-- Rasterization cost is significantly reduced
+static final BitmapDescriptor _normalIcon =
+    BitmapDescriptor.defaultMarkerWithHue(BitmapDescriptor.hueOrange);
 
-### Testing Scenario Description (RepaintBoundary Isolation)
-This scenario simulates a user who frequently enters and leaves the Home screen during a normal app session. The goal is to compare repaint behavior and rendering cost before and after isolating the recommendations widget.
+static final BitmapDescriptor _userIcon =
+    BitmapDescriptor.defaultMarkerWithHue(BitmapDescriptor.hueAzure);
 
-#### Scenario Execution
-1. Open the app.
-2. Navigate to the Home screen.
-3. Wait for recommendations to load.
-4. Leave the Home screen.
-5. Immediately return to the Home screen.
+// Optimization: return static cached icon
+BitmapDescriptor _getMarkerIcon(Event event, bool isNearby) {
+  return isNearby ? _nearbyIcon : _normalIcon;
+}
+```
 
-#### Results
-**Before Micro-optimization**
+#### 3. Lazy Tab Construction and Preventing Unnecessary Rebuilds in Navigation
+##### 1.1 Problem Identification
+The application uses a BottomNavigationBar to switch between views. Originally:
+•	All tab views were constructed at startup.
+•	Even tabs the user never visited were created.
+•	Navigating between tabs caused full widget rebuilds.
+•	Heavy views (like maps or long lists) were reprocessed every time their tab became active.
+This caused unnecessary CPU usage and GC pressure.
+##### 1.2 Specific Issues
+-	**Issue #1 — Rebuilds on every tab change**
+-	**Issue #2 — Costly views (Map, Home) rebuilt unnecessarily**
+##### 1.3 Code Changes
+###### Before Optimization
+```dart
+int _currentIndex = 0;
 
-**After Micro-optimization**
+final List<Widget> _screens = [
+  HomeView(),
+  EventsView(),
+  ProfileView(),
+];
+
+@override
+Widget build(BuildContext context) {
+  return Scaffold(
+    body: _screens[_currentIndex], // Rebuilds entire screen on tab change
+    bottomNavigationBar: BottomNavigationBar(
+      currentIndex: _currentIndex,
+      onTap: (index) {
+        setState(() {
+          _currentIndex = index;
+        });
+      },
+      items: [...],
+    ),
+  );
+}
+```
+
+###### After Optimization
+```dart
+             ? Navigator(
+                    key: _navigatorKeys[1],
+                    onGenerateRoute: (settings) {
+                      // Optimization: Check for pending args or settings.arguments
+                      final args = _pendingMapArgs ?? 
+                          ((settings.arguments is Map)
+                              ? Map<String, dynamic>.from(settings.arguments as Map)
+                              : null);
+                              
+                      // Clear pending args after use to avoid reusing them unexpectedly
+                      if (_pendingMapArgs != null) {
+                         _pendingMapArgs = null;
+                      }
+                      final startWithMap =
+                          args?['startWithMapView'] as bool? ?? false;
+                          
+                      return MaterialPageRoute(
+                        builder: (_) =>
+                            EventsMapListView(startWithMapView: startWithMap),
+                      );
+                    },
+                  )
+
+```
 
 
 # <a id="4"></a> 5. View Catalogue
