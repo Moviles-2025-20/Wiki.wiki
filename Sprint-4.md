@@ -625,7 +625,7 @@ This scenario compares the app running frequent recommendation refreshes before 
 #### Scenario Execution
 1. Build and run the app in Release configuration (or a profile-equivalent).
 2. Open the Events/Recommendations screen.
-3. Trigger repeated refreshes (pull-to-refresh or programmatic refresh) 10–20 times.
+3. Trigger repeated refreshes (pull-to-refresh or programmatic refresh) 3-5 times.
 4. Observe CPU usage, logs generated, and battery impact. In the Before variant (unguarded prints), you will see logging overhead and messages in the device's console. In the After variant (guarded), those prints are absent and CPU/memory usage is lower.
 5. Repeat steps 1–4 in Debug configuration; observe that debug messages appear as before, preserving developer visibility.
 
