@@ -227,9 +227,25 @@ This scenario simulates a student who frequently checks the Weekly Challenge dur
 
 This repeated entry/exit pattern stresses the cache-related methods (getCachedChallenge, cacheChallenge, clearCache, debugCache) and makes it possible to compare performance and resource usage before vs. after the micro-optimization, while keeping the user-facing behavior unchanged.
 
+
 #### Before Micro-optimization
+![DebugRam](https://github.com/user-attachments/assets/93507768-a9f3-41a7-baef-4bd1c1067199)
+
+![MemoryUsage](https://github.com/user-attachments/assets/826bdb16-cdae-4f9e-928e-42aed4cb862b)
+
+![CPUUsage](https://github.com/user-attachments/assets/d746b588-4864-4f89-948c-967672601258)
+
+![StatisticBefore](https://github.com/user-attachments/assets/8c9f3fbe-4fb8-4aad-945a-7bf56450fb65)
 
 #### After Micro-Optimization
+
+![DebugRam-After](https://github.com/user-attachments/assets/3d225863-b0ec-4ffb-bc3a-708832f448d9)
+
+![MemoryUsage-After](https://github.com/user-attachments/assets/b6526f1e-ec71-416b-b7c2-c9db090a484a)
+
+![CPU After](https://github.com/user-attachments/assets/28ce6e69-80ad-4c40-877d-abdb2050ad23)
+
+![Statistics](https://github.com/user-attachments/assets/79e08443-221f-47f6-8d13-2882f314bda3)
 
 
 ## <a id="32"></a> Swift App Micro-optimization: Avoid Frequent Formatter and Encoder Creation
