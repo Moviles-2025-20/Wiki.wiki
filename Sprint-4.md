@@ -480,7 +480,155 @@ This repeated entry/exit pattern stresses the event-filtering logic (where `isTi
 
 #### After Micro-Optimization
 
-## <a id="32"></a> Flutter App Micro-optimization
+## <a id="33"></a> Swift App Micro-optimization: Guard Debug Prints with `#if DEBUG` to Avoid Production Logging Overhead
+### Overview
+This micro-optimization fixes a common performance and operational issue: unguarded `print()` debug statements that execute in production builds. Early development code often uses `print()` liberally to inspect failures and payloads. If those prints are left unguarded, they execute at runtime in release builds and cause unnecessary CPU work, string allocations, and possible information leakage.
+
+The targeted example is the recommendation-fetching network callback where multiple `print()` statements occur for error handling and success logging. In the original (pre-optimization) state, every branch printed messages unconditionally. After the optimization, each `print()` call is wrapped with `#if DEBUG` so logs are only compiled into debug builds — eliminating runtime cost and accidental production logging.
+
+This micro-optimization is especially valuable in mobile apps where network-heavy features or high-frequency polling can amplify minor overheads into noticeable battery and CPU impact. It also reduces the risk of verbose logs filling device log stores or leaking sensitive information in production.
+
+### Problem Identification
+#### Affected Components
+The optimization targets the recommendation fetching workflow inside the event loading service, specifically within the error-handling branches of the network request callback. The recommendation network response handler contains several `print()` calls covering:
+* Network transport errors
+* Invalid or missing HTTPURLResponse
+* HTTP status codes outside of `200`
+* Missing data payloads
+* JSON decoding failures
+* Successful decode events (logging count of recommendations)
+These debug messages appear frequently when developers test network behavior, mock responses, or use breakpoints to step through the API flow. This was also fixed in various files, other than `RecommendationResponse`; however, we have decided to focus on showcasing this section specifically.
+
+### Specific Issues
+#### Issue #1: Production Logging and Overhead
+When `print()` runs in release builds, it:
+* Allocates and formats strings (including interpolated values)
+* Uses CPU cycles for I/O and serialization of the message to the console/log system
+* Potentially increases app responsiveness lag and battery usage when called frequently
+
+#### Issue #2: Risk of Information Leakage
+Excessive or unguarded logs can expose internal errors or IDs in production logs, making leak risk non-trivial, but especially for apps that ship in regulated environments.
+
+### Code Changes
+#### Before Optimization
+Each error state or validation failure prints its own message without checking if it is necessary:
+```swift
+if let error = error {
+    print("❌ Network error: \(error.localizedDescription) — using defaults")
+    self.loadEvents(from: defaultResults, completion: completion)
+    return
+}
+
+guard let httpResponse = response as? HTTPURLResponse else {
+    print("❌ Invalid response — using defaults")
+    self.loadEvents(from: defaultResults, completion: completion)
+    return
+}
+
+guard httpResponse.statusCode == 200 else {
+    print("⚠️ Server responded with \(httpResponse.statusCode) — using defaults")
+    self.loadEvents(from: defaultResults, completion: completion)
+    return
+}
+
+guard let data = data else {
+    print("❌ No data received — using defaults")
+    self.loadEvents(from: defaultResults, completion: completion)
+    return
+}
+
+do {
+    let decoded = try JSONDecoder().decode(RecommendationResponse.self, from: data)
+    let eventIDs = decoded.recommendations.map { $0.id }
+    print("✅ Received \(eventIDs.count) recommendations from API")
+    self.loadEvents(from: eventIDs, completion: completion)
+} catch {
+    print("❌ Error decoding response: \(error.localizedDescription) — using defaults")
+    self.loadEvents(from: defaultResults, completion: completion)
+}
+```
+
+Problems visible in this "Before" code:
+All string interpolations (`error.localizedDescription`, `httpResponse.statusCode`, `eventIDs.count`) are evaluated at runtime, in every build. Printing executes even in release builds, causing the overhead described above.
+
+#### After Optimization
+Conditionally check for debug sessions all over to reduce memory use beforehand
+``` swift
+if let error = error {
+    #if DEBUG
+    print("❌ Network error: \(error.localizedDescription) — using defaults")
+    #endif
+    self.loadEvents(from: defaultResults, completion: completion)
+    return
+}
+
+guard let httpResponse = response as? HTTPURLResponse else {
+    #if DEBUG
+    print("❌ Invalid response — using defaults")
+    #endif
+    self.loadEvents(from: defaultResults, completion: completion)
+    return
+}
+
+guard httpResponse.statusCode == 200 else {
+    #if DEBUG
+    print("⚠️ Server responded with \(httpResponse.statusCode) — using defaults")
+    #endif
+    self.loadEvents(from: defaultResults, completion: completion)
+    return
+}
+
+guard let data = data else {
+    #if DEBUG
+    print("❌ No data received — using defaults")
+    #endif
+    self.loadEvents(from: defaultResults, completion: completion)
+    return
+}
+
+do {
+    let decoded = try JSONDecoder().decode(RecommendationResponse.self, from: data)
+    let eventIDs = decoded.recommendations.map { $0.id }
+    #if DEBUG
+    print("✅ Received \(eventIDs.count) recommendations from API")
+    #endif
+    self.loadEvents(from: eventIDs, completion: completion)
+} catch {
+    #if DEBUG
+    print("❌ Error decoding response: \(error.localizedDescription) — using defaults")
+    #endif
+    self.loadEvents(from: defaultResults, completion: completion)
+}
+```
+
+Key outcomes of this change:
+All string interpolation and `print()` execution is removed from release builds at compile time. No runtime cost for debug messages in production. Behavior in debug builds stays identical for developers.
+
+### Optimization Logic and Implementation Details
+#### 1. `#if DEBUG` Eliminates Compilation of Debug Statements
+`#if DEBUG` is a compile-time conditional. Any code inside the `#if DEBUG` / `#endif` block is excluded from release builds, where the standard `DEBUG` Swift flag is set for the Debug configuration. This means:
+* The message string interpolation expressions are not evaluated in release builds.
+* The compiled binary contains none of the guarded `print()` calls, removing the instruction and data overhead.
+* No runtime check is required — the optimization is purely static and zero-cost at runtime in production.
+
+#### 2. Minimal Invasiveness and High Safety
+Wrapping existing `print()` calls in `#if DEBUG` is non-invasive: it keeps development-time logging intact while eliminating production impact. It's a low-risk change with immediate benefits:
+* Performance: reduces CPU and memory allocations for common code paths.
+* Security & Privacy: avoids accidental exposure of error messages or IDs in production logs.
+* Maintainability: keeps logs close to the code that generates them; developers still see helpful messages in debug sessions.
+
+### Testing Scenario Description (Guarded Debug Prints)
+This scenario compares the app running frequent recommendation refreshes before and after applying `#if DEBUG` guards to `print()`.
+#### Scenario Execution
+1. Build and run the app in Release configuration (or a profile-equivalent).
+2. Open the Events/Recommendations screen.
+3. Trigger repeated refreshes (pull-to-refresh or programmatic refresh) 10–20 times.
+4. Observe CPU usage, logs generated, and battery impact. In the Before variant (unguarded prints), you will see logging overhead and messages in the device's console. In the After variant (guarded), those prints are absent and CPU/memory usage is lower.
+5. Repeat steps 1–4 in Debug configuration; observe that debug messages appear as before, preserving developer visibility.
+
+This scenario (if tested) would demonstrates the optimization's effect on production builds (no debug overhead) while keeping development behavior unchanged.
+
+## <a id="34"></a> Flutter App Micro-optimization
 ## <a id="fl-01"></a> Flutter App Micro-optimizations: Reducing Unnecessary Work in UI Rendering and Map Processing
 ### Overview
 This group of micro-optimizations focuses on improving performance and responsiveness within multiple sections of the Flutter application. While each optimization targets a different component—Home view rendering, Google Maps marker creation, and tab navigation—the goal is the same: avoid unnecessary rebuilds, repaints, and object recreations to improve the user experience. Flutter’s rendering pipeline is efficient, but when widgets rebuild frequently or expensive operations are executed repeatedly (such as generating marker icons or constructing heavy tabs), the application incurs CPU, GPU, and memory load that impacts frame performance and user experience. By isolating repaint-heavy widgets, caching expensive objects, and lazily building views only when needed, these optimizations collectively reduce wasted work and deliver smoother UI interactions.
