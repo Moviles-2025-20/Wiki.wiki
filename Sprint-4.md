@@ -241,7 +241,7 @@ This repeated entry/exit pattern stresses the cache-related methods (getCachedCh
 
 ![DebugRam-After](https://github.com/user-attachments/assets/3d225863-b0ec-4ffb-bc3a-708832f448d9)
 
-![MemoryUsage-After](https://github.com/user-attachments/assets/b6526f1e-ec71-416b-b7c2-c9db090a484a)
+![MemoryUsage-After](https://github.com/user-attachments/assets/71cec1f5-2c6e-4bde-a6d6-7f1ed6efcdee)
 
 ![CPU After](https://github.com/user-attachments/assets/28ce6e69-80ad-4c40-877d-abdb2050ad23)
 
