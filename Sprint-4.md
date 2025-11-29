@@ -830,6 +830,12 @@ _Interaction between the home, events, map and wish me luck views_
 <img width="939" height="423" alt="image" src="https://github.com/user-attachments/assets/31ba5098-ca4e-455f-8245-64c6a0237a70" />
 _Interaction between the home, events, map and wish me luck views_
 ##### After Micro-optimization
+<img width="940" height="437" alt="image" src="https://github.com/user-attachments/assets/c1be6475-0a58-479d-9915-81eb4df9bc5f" />
+_Results after to apply the microoptimization_
+<img width="940" height="417" alt="image" src="https://github.com/user-attachments/assets/c632d698-ea70-49d0-af7a-3fee2885eacc" />
+_Results after to apply the microoptimization_
+
+The collected performance data compares the application’s rendering and CPU behavior before vs. after introducing microoptimizations. The optimization aims to prevent unnecessary repaints when navigating between windows (Home → Events → Map → Profile → Home), which previously triggered full-screen repaints even though only the recommendations widget changed, additionally It prevents the constant creation of markers on the map and the constant building of windows. The results show substantial improvements in UI thread execution time, rasterization time, jank frequency, and CPU load. Together, these indicate that isolating the recommendations list prevented the rest of the Home UI tree from being rebuilt and repainted on every navigation event.
 
 
 #### 4. Accelerometer Optimization and Sensor Lifecycle Management
