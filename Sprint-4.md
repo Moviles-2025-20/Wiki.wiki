@@ -833,12 +833,11 @@ The following table contains the business questions that were implemented for th
 |11| How many times do users start and complete the Mood/Personality Quiz?| Type 3 | This question measures real engagement with the Mood/Personality Quiz feature. By comparing how often users start and successfully complete the quiz, the team can determine if the feature is valuable and easy to use, or if it needs changes (shorter flow, better UI, different placement) or even deprecation. The insights support decisions about updating, promoting, or replacing this feature.|Analytics Dashboard.|
 |12| Which are the top 3 most liked event categories shown in the News section? | Type 4 | Because news are meant to be rotated very often, knowing the most liked event categories can help managers and event creators know what is most likely to be well received by users in the app. |Analytics Dashboard|
 
-
-
 # <a id="6"></a> 4.a & 7.e Multi-threading Strategy for Sprint 4
+## Swift
+For multithreading, the DispatchQueue was used, following design patterns used in past sprints and following the best practices. This means, using asynchronous queues whenever a task takes a long time, a network fetch is required, or simply the task has a ton of sub-divisions, best handled by multiple worker threads. Additionally, the GUI updates remain on the main thread to prioritize the presentation of the interactive screens. Most asynchronous queues meant for the types of tasks mentioned before, use a mix of "userInteractive" and "background" types to best realize the tasks they are meant to focus on. 
 
-
-### Flutter
+## Flutter
 To implement multi-threading in the Flutter app, several concurrency mechanisms were integrated to ensure smooth UI performance and efficient background processing. The app uses a combination of Future with Handler, Future with Handler and async–await, and Isolate to handle different asynchronous tasks depending on their complexity and resource usage. 
 
 The app uses Future with Handler and Async–Await to manage key asynchronous tasks such as news listing, saving data from the quiz and fetching the badges information. In these tasks, this approach loads cached elements instantly, keeping the UI responsive. This structure provides smooth, error-tolerant performance across all modules 
@@ -846,8 +845,7 @@ The app uses Future with Handler and Async–Await to manage key asynchronous ta
 Additionally, the app uses Isolate to calculate the result obtained on the quiz and to update the data of the badges. By running these tasks independently using Flutter’s compute() function, the app can fetch data, process information, and store new results efficiently without affecting responsiveness. Once the isolate completes its work, the updated recommendations are sent back to the main thread to refresh the UI seamlessly.
 
 # <a id="7"></a> 4.b & 7.d Local Storage Strategy for Sprint 4
-
-### Flutter
+## Flutter
 For the Flutter application, the main strategy implemented for local storage is the use of a local database (SQLite3) to save the questions used on the quiz, the badges, and detailed information about each news. This ensures that users can still access important content even when offline, maintaining a smooth and consistent experience. 
 
 Additionally, we use local JSON files to store the specific user-badges data that is displayed on the app. Also, it is used to store the result of the quiz. This helps manage dynamic or temporary information efficiently without overloading the database. 
@@ -855,8 +853,7 @@ Additionally, we use local JSON files to store the specific user-badges data tha
 Finally, we implemented the SharedPreferences strategy to store essential user preferences, such as the number of badges the user has unlocked and the category of the result of the last quiz. These elements enhance personalization and ensure a consistent experience across sessions, even without internet access. 
 
 # <a id="8"></a> 4.c & 7.f Caching Strategy for Sprint 4
-
-Flutter
+## Flutter
 
 For this sprint, the caching strategy focuses on separating lightweight data from heavy media content. An LRU cache is used to store the news metadata, specifically the news name, description, and ranking. This allows the app to quickly display information without repeatedly querying the network or local database. In contrast, Flutter’s default image cache is used to handle the news images, relying on the framework’s built-in optimization for image loading and memory management.
 
