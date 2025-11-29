@@ -877,6 +877,10 @@ The quiz result is also stored using an LRU cache, allowing immediate access aft
 ## Eventual Connectivity Diagrams
 The eventual connectivity diagrams show how the application behaves on the eventual connectivity scenarios.
 
+### Scenario 1
+![Scenario1](https://github.com/user-attachments/assets/2c8838f0-27ae-4595-8a2f-3246228895e8)
+
+
 ### Scenario 2
 ![Scenario2](https://github.com/user-attachments/assets/2c8838f0-27ae-4595-8a2f-3246228895e8)
 
