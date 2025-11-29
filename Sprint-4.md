@@ -667,11 +667,16 @@ This scenario would demonstrates the optimization's effect on production builds 
 
 ![DebugRamS3](https://github.com/user-attachments/assets/d2a8cf0d-62f4-4abb-b6d2-dde1c6f7cf9f)
 
-![MemoryUsageS3](https://github.com/user-attachments/assets/76acd5ac-3211-4214-ab0b-6471778fae48)
+![MemoryUsageS3](https://github.com/user-attachments/assets/1e489c34-1370-43d8-ba46-b5305c2e976a)
 
 ![TimeProfilerS3](https://github.com/user-attachments/assets/848c52b8-08fc-4f44-a020-2d757912f196)
 
 #### After Micro-Optimization
+![DebugRamS3-After](https://github.com/user-attachments/assets/0127f501-9f52-46b2-9b99-9f510138f9b3)
+
+![MemoryUsageS3-After](https://github.com/user-attachments/assets/76acd5ac-3211-4214-ab0b-6471778fae48)
+
+![TimeProfilerS3-After](https://github.com/user-attachments/assets/ba216865-6532-46a0-a443-4dc3ce1e6a2a)
 
 ## <a id="34"></a> Flutter App Micro-optimization
 ## <a id="fl-01"></a> Flutter App Micro-optimizations: Reducing Unnecessary Work in UI Rendering and Map Processing
