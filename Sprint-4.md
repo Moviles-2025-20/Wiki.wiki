@@ -801,7 +801,7 @@ This section shows (in a table) all the views created in the app. All the views 
 | Recommendations based on free time View     |           |
 | Weekly Challenge View     |           |
 | Mood/Personality questionnaire View            | X         |
-| Monthly Highlighted event               | X         |
+| User Badges View               | X         |
 | News View                  | X         |
 
 # <a id="5"></a> 6 & 7b. Business Questions
