@@ -683,7 +683,7 @@ The following table contains the business questions that were implemented for th
 # <a id="6"></a> 4.a & 7.e Multi-threading Strategy for Sprint 4
 
 
-**Flutter**
+### Flutter
 To implement multi-threading in the Flutter app, several concurrency mechanisms were integrated to ensure smooth UI performance and efficient background processing. The app uses a combination of Future with Handler, Future with Handler and async–await, and Isolate to handle different asynchronous tasks depending on their complexity and resource usage. 
 
 The app uses Future with Handler and Async–Await to manage key asynchronous tasks such as news listing, saving data from the quiz and fetching the badges information. In these tasks, this approach loads cached elements instantly, keeping the UI responsive. This structure provides smooth, error-tolerant performance across all modules 
@@ -692,7 +692,7 @@ Additionally, the app uses Isolate to calculate the result obtained on the quiz 
 
 # <a id="7"></a> 4.b & 7.d Local Storage Strategy for Sprint 4
 
-**Flutter**
+### Flutter
 For the Flutter application, the main strategy implemented for local storage is the use of a local database (SQLite3) to save the questions used on the quiz, the badges, and detailed information about each news. This ensures that users can still access important content even when offline, maintaining a smooth and consistent experience. 
 
 Additionally, we use local JSON files to store the specific user-badges data that is displayed on the app. Also, it is used to store the result of the quiz. This helps manage dynamic or temporary information efficiently without overloading the database. 
