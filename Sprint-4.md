@@ -890,6 +890,9 @@ The eventual connectivity diagrams show how the application behaves on the event
 [Link Video](https://youtu.be/tMpRLCz__HQ)
 
 # <a id="10"></a> 9. Work distribution
+Our team intentionally divided the work equitably across all members. Because many deliverables were co-created, raw activity metrics (such as number of: commits, pull requests, and issues) are not reliable indicators of individual contribution. Working styles varied: some teammates made fewer, larger commits while others preferred many small commits; some split tasks into granular bug-fix issues, while others addressed multiple items in a single PR. We also paired on tasks and invested time in reviews and coordination, which those metrics don’t fully capture.
+
+To provide a fair, transparent view, we compiled the contribution matrix in the linked Excel file. It itemizes deliverables and ownership, and shows that responsibilities were planned and executed evenly. Every teammate contributed meaningfully across research, design, implementation, and documentation.
 
 [Excel link](https://uniandes-my.sharepoint.com/:x:/g/personal/n_villegasc_uniandes_edu_co/IQCbC6lb0zTASrNfYtDdQrLDAX-UGMTY9adY7vknttAJ_O0?e=Bm6p02)
 
