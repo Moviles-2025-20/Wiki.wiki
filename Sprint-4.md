@@ -867,6 +867,12 @@ The quiz result is also stored using an LRU cache, allowing immediate access aft
 
 # <a id="8"></a> 4.d & 7.c Eventual Connectivity Strategies
 
+| ID | Title                    |                                                   Event Description                                                  |                                                 System Response                                                 |                     Possible Antipatterns                     | Caching and Retrieving Strategy | Stored Data Type |
+|----|--------------------------|:--------------------------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------------------------:|:-------------------------------------------------------------:|:-------------------------------:|:----------------:|
+| 1  | Mood Quiz | hjuyg| Network only: The system does not allow login and informs the user to try again when a connection is available. | Anti-pattern #6 & #10: Redirection without connectivity check | Doesn't apply | Doesn't apply|
+| 4   |    badges    |  The user loads the home page but has no internet connection (Wi-Fi or mobile).  | Cache then network: The app caches and saves in local storage the recommended events that were at least once fetched from the back end. The app looks first if the recommended events are in cache, if not it looks in local storage and finally on the network. If the events are either on cache or local storage, the app does a background fetch to update the events.    |  Anti-pattern #3 Non-informative message | Cache recommended events information using LRU/NSCache, and update when the app has access to the internet.  |   Save the information related to the recommended events in a NoSQL local file in flutter, and the relational database in iOS (SQLite). The events were also saved in cache.  |
+| 3 | News | User is trying to verify their email, but because of internet connection, cannot receive nor send it again. | As it is impossible to send an email via Firebase to the email, the app simply shows an unavailability message. | Anti-pattern #6 & #10: Redirection without connectivity check. | Doesn't apply. | Doesn't apply. |
+
 
 # <a id="9"></a> 8. Ethics Video
 [Link Video](https://youtu.be/tMpRLCz__HQ)
