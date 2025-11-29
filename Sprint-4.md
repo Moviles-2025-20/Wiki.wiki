@@ -874,6 +874,13 @@ The quiz result is also stored using an LRU cache, allowing immediate access aft
 | 3 | News |  |  | Anti-pattern  |  |  |
 
 
+## Eventual Connectivity Diagrams
+The eventual connectivity diagrams show how the application behaves on the eventual connectivity scenarios.
+
+### Scenario 2
+![Scenario2](https://github.com/user-attachments/assets/2c8838f0-27ae-4595-8a2f-3246228895e8)
+
+
 # <a id="9"></a> 8. Ethics Video
 [Link Video](https://youtu.be/tMpRLCz__HQ)
 
