@@ -780,6 +780,103 @@ Widget build(BuildContext context) {
 
 ```
 
+#### 4. Accelerometer Optimization and Sensor Lifecycle Management
+
+##### 1.1 Problem Identification
+
+The application uses the accelerometer to trigger actions such as shake-to-activate (e.g. “Wish Me Luck”). Originally, the accelerometer listener remained active regardless of the app state, causing sensor events to be processed even when:
+•	The relevant view was not visible
+•	The feature was disabled (offline or restricted state)
+•	The user was navigating other tabs
+•	This resulted in unnecessary continuous sensor processing and unintended triggers.
+This caused unnecessary CPU usage and GC pressure.
+
+##### 1.2 Specific Issues
+-	**Issue #1 — Sensor always active**
+
+Accelerometer events were processed even when the feature could not be executed.
+
+-	**Issue #2 — Redundant CPU work**
+
+High-frequency sensor updates generated unnecessary computations every frame.
+
+-	**Issue #3 — Accidental triggers**
+ 
+Shakes could be detected when the action was not allowed, leading to confusing UX.
+
+##### 1.3 Code Changes
+###### Before Optimization
+```dart
+ @override
+  void initState() {
+    super.initState();
+```
+
+```dart
+ @override
+  void dispose() {
+    _shakeController.dispose();
+    super.dispose();
+  }
+```
+```dart
+void _initAccelerometer() {
+    // The sensors_plus package is constantly updated, so we use the event stream to get real-time data of the accelerometer
+    _accelerometerSubscription = accelerometerEventStream().listen( 
+          (AccelerometerEvent event) {
+        _detectShake(event);
+      },
+      onError: (error) {
+        debugPrint('Error en acelerómetro: $error');
+      },
+    );
+  }
+```
+
+###### After Optimization
+```dart
+  @override
+  void initState() {
+    super.initState();
+    _isActive = true;
+    _initAccelerometer();
+
+```
+```dart
+   @override
+  void dispose() {
+    _isActive = false;
+    _accelerometerSubscription?.cancel();
+    _shakeController.dispose();
+    super.dispose();
+  }
+
+```
+
+```dart
+   void _initAccelerometer() {
+    _accelerometerSubscription?.cancel();
+    // The sensors_plus package is constantly updated, so we use the event stream to get real-time data of the accelerometer
+    _accelerometerSubscription = accelerometerEventStream().listen( 
+          (AccelerometerEvent event) {
+        _detectShake(event);
+      },
+      onError: (error) {
+        debugPrint('Error en acelerómetro: $error');
+      },
+    );
+  }
+```
+
+The accelerometer logic was refactored to follow proper widget lifecycle management:
+
+* The accelerometer stream is initialized once during initState.
+* Any existing subscription is canceled before creating a new one.
+* An _isActive flag prevents unnecessary processing when the widget is inactive.
+* All subscriptions and animation controllers are properly disposed in dispose().
+
+This ensures that sensor events are processed only when the screen is active.
+
 
 # <a id="4"></a> 5. View Catalogue
 
