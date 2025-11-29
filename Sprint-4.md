@@ -703,8 +703,7 @@ This scenario would demonstrates the optimization's effect on production builds 
 ## <a id="fl-01"></a> Flutter App Micro-optimizations: Reducing Unnecessary Work in UI Rendering and Map Processing
 ### Overview
 
-This group of micro-optimizations focuses on improving performance and responsiveness within multiple sections of the Flutter application. While each optimization targets a different component—Home view rendering, Google Maps marker creation, and tab navigation—the goal is the same: avoid unnecessary rebuilds, repaints, and object recreations to improve the user experience. Flutter’s rendering pipeline is efficient, but when widgets rebuild frequently or expensive operations are executed repeatedly (such as generating marker icons or constructing heavy tabs), the application incurs CPU, GPU, and memory load that impacts frame performance and user experience. By isolating repaint-heavy widgets, caching expensive objects, and lazily building views only when needed, these optimizations collectively reduce wasted work and deliver smoother UI interactions.
-
+This set of micro-optimizations focuses on improving performance and responsiveness across various sections of the Flutter application. These optimizations minimize view repainting, the constant creation of components, and the use of sensors. By improving Flutter's rendering flow, we prevent widgets from being frequently rebuilt or expensive operations (such as generating bookmark icons or creating heavy tabs) from being repeatedly executed. These operations can put a heavy load on the CPU, GPU, and memory, impacting frame performance and the user experience. By isolating widgets that require intensive repainting, caching expensive objects, and deferred view creation only when needed, these optimizations reduce unnecessary work and deliver smoother user interface interactions.
 ---
 
 ### Problem Identification
