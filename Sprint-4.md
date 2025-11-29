@@ -661,7 +661,17 @@ This scenario compares the app running frequent recommendation refreshes before 
 4. Observe CPU usage, logs generated,etc. 
 5. Repeat steps 1–4 in Debug configuration.
 
-This scenario (if tested) would demonstrates the optimization's effect on production builds (no debug overhead) while keeping development behavior unchanged.
+This scenario would demonstrates the optimization's effect on production builds (no debug overhead) while keeping development behavior unchanged.
+
+#### Before Micro-optimization
+
+![DebugRamS3](https://github.com/user-attachments/assets/d2a8cf0d-62f4-4abb-b6d2-dde1c6f7cf9f)
+
+![MemoryUsageS3](https://github.com/user-attachments/assets/76acd5ac-3211-4214-ab0b-6471778fae48)
+
+![TimeProfilerS3](https://github.com/user-attachments/assets/848c52b8-08fc-4f44-a020-2d757912f196)
+
+#### After Micro-Optimization
 
 ## <a id="34"></a> Flutter App Micro-optimization
 ## <a id="fl-01"></a> Flutter App Micro-optimizations: Reducing Unnecessary Work in UI Rendering and Map Processing
