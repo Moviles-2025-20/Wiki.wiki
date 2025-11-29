@@ -708,18 +708,18 @@ RepaintBoundary(
 ),
 ```
 #### 2. Caching BitmapDescriptor Icons and Avoiding Marker Recreation
-##### 1.1 Problem Identification
+##### 2.1 Problem Identification
 Creating BitmapDescriptor objects is expensive because it involves:
 •	Image decoding
 •	Hue processing
 •	GPU texture uploads
 In the original implementation, marker icons were regenerated every time _getMarkerIcon() was called, even though they always produced the same two or three icon variants.
 Likewise, markers were being recreated unnecessarily, even when the event data did not change.
-##### 1.2 Specific Issues
+##### 2.2 Specific Issues
 -	**Issue #1: Marker icons recreated every time**
 -	**Issue #2: Marker objects rebuilt even if identical to the previous build**
 -	**Issue #3: Nearby/normal markers caused repeated defaultMarkerWithHue() calls**
-##### 1.3 Code Changes
+##### 2.3 Code Changes
 ###### Before Optimization
 ```dart
 BitmapDescriptor _getMarkerIcon(Event event, bool isNearby) {
@@ -747,17 +747,17 @@ BitmapDescriptor _getMarkerIcon(Event event, bool isNearby) {
 ```
 
 #### 3. Lazy Tab Construction and Preventing Unnecessary Rebuilds in Navigation
-##### 1.1 Problem Identification
+##### 3.1 Problem Identification
 The application uses a BottomNavigationBar to switch between views. Originally:
 •	All tab views were constructed at startup.
 •	Even tabs the user never visited were created.
 •	Navigating between tabs caused full widget rebuilds.
 •	Heavy views (like maps or long lists) were reprocessed every time their tab became active.
 This caused unnecessary CPU usage and GC pressure.
-##### 1.2 Specific Issues
+##### 3.2 Specific Issues
 -	**Issue #1 — Rebuilds on every tab change**
 -	**Issue #2 — Costly views (Map, Home) rebuilt unnecessarily**
-##### 1.3 Code Changes
+##### 3.3 Code Changes
 ###### Before Optimization
 ```dart
 int _currentIndex = 0;
