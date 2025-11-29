@@ -876,7 +876,26 @@ The accelerometer logic was refactored to follow proper widget lifecycle managem
 * All subscriptions and animation controllers are properly disposed in dispose().
 
 This ensures that sensor events are processed only when the screen is active.
+#### Test Scenario Description (Wish me Luck)
+This scenario simulates a student frequently checking the "Wish Me Luck" section. The user opens the application, navigates to the "Wish Me Luck" section, and shakes their phone to see what event it recommends. They then return to the home screen and repeat the process. This way, we aim to evaluate the application's call and accelerometer performance and whether it improved after applying the optimization.
 
+#### Scenario Execution
+1. Open the application.
+
+2. Navigate from the home screen to the "Wish Me Luck" screen.
+
+3. Remain on the "Wish Me Luck" screen and shake the phone.
+4. Return to the previous screen (exit the "Wish Me Luck" screen).
+
+5. Immediately navigate back to the Weekly Challenge screen. 6. Repeat steps 3 through 5 until the Wish Me Luck screen has been accessed a total of 10 times in the same session.
+
+This repeated entry/exit pattern overloads the accelerometer-related methods and allows for a comparison of performance and resource usage before and after micro-optimization, while maintaining the user experience unchanged.
+
+##### Before Micro-optimization
+<img width="939" height="428" alt="image" src="https://github.com/user-attachments/assets/55706899-eaa2-4ad1-b33a-815272feb702" />
+
+##### After Micro-optimization
+<img width="940" height="440" alt="image" src="https://github.com/user-attachments/assets/23c48566-b30f-4bb8-afc4-6a137722e7e4" />
 
 # <a id="4"></a> 5. View Catalogue
 
