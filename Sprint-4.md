@@ -631,18 +631,24 @@ This scenario (if tested) would demonstrates the optimization's effect on produc
 ## <a id="34"></a> Flutter App Micro-optimization
 ## <a id="fl-01"></a> Flutter App Micro-optimizations: Reducing Unnecessary Work in UI Rendering and Map Processing
 ### Overview
+
 This group of micro-optimizations focuses on improving performance and responsiveness within multiple sections of the Flutter application. While each optimization targets a different component—Home view rendering, Google Maps marker creation, and tab navigation—the goal is the same: avoid unnecessary rebuilds, repaints, and object recreations to improve the user experience. Flutter’s rendering pipeline is efficient, but when widgets rebuild frequently or expensive operations are executed repeatedly (such as generating marker icons or constructing heavy tabs), the application incurs CPU, GPU, and memory load that impacts frame performance and user experience. By isolating repaint-heavy widgets, caching expensive objects, and lazily building views only when needed, these optimizations collectively reduce wasted work and deliver smoother UI interactions.
+
 ---
+
 ### Problem Identification
 #### 1. Isolating Repaints in `HomeView` Using `RepaintBoundary`
 ##### 1.1 Problem Identification
+
 The `HomeView` consists mostly of static UI elements:
 - Custom header (user info)
 - Navigation buttons (Weekly Challenge, Wish Me Luck, etc.)
 - Static layout structure
 - `RecommendationsSection` — updated every time the user opens or refreshes the Home screen
 Because this widget was embedded directly inside the Home view without isolation, any update to the recommendations forced the entire Home screen to repaint, wasting GPU work and causing slowdowns on mid-range devices.
+
 ##### 1.2 Specific Issues
+
 -	** Issue #1 — Entire Home View Repaints**
 For the structure when the user change to the home view all the view is repaints but only the recommendation section change. 
 -	**Issue #2 — Frequent Navigation Makes It Worse**
