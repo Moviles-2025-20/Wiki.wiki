@@ -33,7 +33,10 @@ Because we did such a big quantity of features for Sprint 2, we didn't add any n
 | 15 | News Feed | Accesible from most screens, by tapping the bell icon, a view where 3 news at least will be presented. | This view provides a visualization of upcoming events that have been sponsored or are recommended for the user. Each will have its description, linked event and a like button to show interest. You can also unlike (not dislike, but "toggle" the like state) posts. | This view features a simple caching strategy for Swift (NSCache with adaptations and differences to the standard implementations), as well as local storage (SQLite with a few adjustments) meant for a longer period of time. It also has a dataSource indicator to show where data comes from and eventual connectivity checks. |
 
 # <a id="2"></a> 2. Value Proposition
-Parchandes provides a solution to free-time boredom and the desire to explore and connect with other users via events for the public, with the perk of being just a few taps away and with multiple interactive features to match. No purchases, no ads, just a new opportunity to connect and grow at a glance. 
+Parchandes provides a solution to free-time boredom and the desire to explore and connect with other users via events for the public, with the perk of being just a few taps away, and multiple interactive features to match. No in-app purchases, no ads, just a new opportunity to connect and grow at a glance with a single one-time purchase.
+
+## Justification
+In this case, the value proposition's selling point has to do with the fact that the app is incredibly easy to use, giving users a ton of options for event-related visualization. It also has a lot of interactive features for users to use, making it more accesible and fun at the same time. Also, it capitalizes on the fact that the app does not feature any ads: a very annoying inconvenience for a lot of people. Thus, the app focuses on the one-time purchase method, which will guarantee users an ad-free experience and a more comfortable navigation.
 
 # <a id="3"></a> 3. Micro-optimization Strategies
 ## <a id="31"></a> Swift App Micro-optimization: Reuse Created Objects Instead of Recreating Them
