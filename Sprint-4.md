@@ -702,6 +702,13 @@ Finally, we implemented the SharedPreferences strategy to store essential user p
 
 # <a id="8"></a> 4.c & 7.f Caching Strategy for Sprint 4
 
+Flutter
+For this sprint, the caching strategy focuses on separating lightweight data from heavy media content. An LRU cache is used to store the news metadata, specifically the news name, description, and ranking. This allows the app to quickly display information without repeatedly querying the network or local database. In contrast, Flutter’s default image cache is used to handle the news images, relying on the framework’s built-in optimization for image loading and memory management.
+
+For user badges, an LRU cache with a one-hour expiration is implemented to store the user’s badge data that is frequently accessed by the UI. When a full or updated list of badges is required, the application relies on Firebase’s cache, ensuring that badge information is retrieved efficiently while remaining up to date.
+
+The quiz result is also stored using an LRU cache, allowing immediate access after completion without recalculating or re-fetching data. For news browsing, Firebase cache is used to manage pagination in the quiz, reusing previously marked answers to avoid the need for the user to mark them again. Additionally, a local network image cache is applied for profile image to improve loading performance and support offline or low-connectivity scenarios.
+
 
 # <a id="8"></a> 4.d & 7.c Eventual Connectivity Strategies
 
