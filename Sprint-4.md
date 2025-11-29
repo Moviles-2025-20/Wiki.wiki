@@ -897,6 +897,9 @@ This repeated entry/exit pattern overloads the accelerometer-related methods and
 ##### After Micro-optimization
 <img width="940" height="440" alt="image" src="https://github.com/user-attachments/assets/23c48566-b30f-4bb8-afc4-6a137722e7e4" />
 
+Based on the tests performed, it can be observed that with the micro-optimizations implemented, the number of accelerometer instances decreased considerably, as did the size used by each instance, suggesting improved application performance. The number of instances was reduced to approximately one-quarter of the unoptimized instances, demonstrating a significant improvement in application functionality. 
+
+---
 # <a id="4"></a> 5. View Catalogue
 
 This section shows (in a table) all the views created in the app. All the views mentioned, were implemented in both the Swift and Flutter apps. The views created for this Sprint 4 are marked. 
