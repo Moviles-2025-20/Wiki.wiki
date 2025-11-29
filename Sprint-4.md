@@ -795,10 +795,27 @@ Widget build(BuildContext context) {
                   )
 
 ```
+#### Test Scenario Description (Reducing Unnecessary Work in UI Rendering and Map Processing)
+This scenario will evaluate the application's performance by having the student interact between different windows and functionalities, such as the recommendations list, the map, and window-to-window interaction. The scenario involves opening the application and having the student interact between the weekly challenge, events, and profile windows, as well as interacting with nearby events, while the application's performance metrics are measured.
+#### Scenario Execution
+1. Open the application.
+
+2. Navigate between the event view, map within events, and wish me luck.
+
+3. Interact between views.
+
+4. Return to the home window.
+ 6. Repeat steps 3 through 4 until each view has been accessed a total of 3 times in the same session.
+
+The goal of entering and exiting is to evaluate whether the optimization improved application performance by avoiding repainting views or the recurring construction of bookmarks, as well as window reconstruction.
+##### Before Micro-optimization
+
+##### After Micro-optimization
+
 
 #### 4. Accelerometer Optimization and Sensor Lifecycle Management
 
-##### 1.1 Problem Identification
+##### 4.1 Problem Identification
 
 The application uses the accelerometer to trigger actions such as shake-to-activate (e.g. “Wish Me Luck”). Originally, the accelerometer listener remained active regardless of the app state, causing sensor events to be processed even when:
 •	The relevant view was not visible
@@ -807,7 +824,7 @@ The application uses the accelerometer to trigger actions such as shake-to-activ
 •	This resulted in unnecessary continuous sensor processing and unintended triggers.
 This caused unnecessary CPU usage and GC pressure.
 
-##### 1.2 Specific Issues
+##### 4.2 Specific Issues
 -	**Issue #1 — Sensor always active**
 
 Accelerometer events were processed even when the feature could not be executed.
@@ -820,7 +837,7 @@ High-frequency sensor updates generated unnecessary computations every frame.
  
 Shakes could be detected when the action was not allowed, leading to confusing UX.
 
-##### 1.3 Code Changes
+##### 4.3 Code Changes
 ###### Before Optimization
 ```dart
  @override
@@ -892,7 +909,7 @@ The accelerometer logic was refactored to follow proper widget lifecycle managem
 * All subscriptions and animation controllers are properly disposed in dispose().
 
 This ensures that sensor events are processed only when the screen is active.
-#### Test Scenario Description (Wish me Luck)
+#### 4.4 Test Scenario Description (Wish me Luck)
 This scenario simulates a student frequently checking the "Wish Me Luck" section. The user opens the application, navigates to the "Wish Me Luck" section, and shakes their phone to see what event it recommends. They then return to the home screen and repeat the process. This way, we aim to evaluate the application's call and accelerometer performance and whether it improved after applying the optimization.
 
 #### Scenario Execution
