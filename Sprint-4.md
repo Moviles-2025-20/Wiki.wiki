@@ -655,11 +655,11 @@ Wrapping existing `print()` calls in `#if DEBUG` is non-invasive: it keeps devel
 ### Testing Scenario Description (Guarded Debug Prints)
 This scenario compares the app running frequent recommendation refreshes before and after applying `#if DEBUG` guards to `print()`.
 #### Scenario Execution
-1. Build and run the app in Release configuration (or a profile-equivalent).
+1. Build and run the app in Release configuration.
 2. Open the Events/Recommendations screen.
 3. Trigger repeated refreshes (pull-to-refresh or programmatic refresh) 3-5 times.
-4. Observe CPU usage, logs generated, and battery impact. In the Before variant (unguarded prints), you will see logging overhead and messages in the device's console. In the After variant (guarded), those prints are absent and CPU/memory usage is lower.
-5. Repeat steps 1–4 in Debug configuration; observe that debug messages appear as before, preserving developer visibility.
+4. Observe CPU usage, logs generated,etc. 
+5. Repeat steps 1–4 in Debug configuration.
 
 This scenario (if tested) would demonstrates the optimization's effect on production builds (no debug overhead) while keeping development behavior unchanged.
 
