@@ -831,7 +831,7 @@ The following table contains the business questions that were implemented for th
 |--|----|----|---|---|
 |10| How many badges has the user unlocked since joining the app? | Type 2 | Knowing how many badges a user has unlocked helps assess whether the badge system effectively motivates exploration and progress. If users unlock few badges, the experience may feel unrewarding or unclear. However, if they unlock many, it indicates the system is boosting engagement and guiding users through the app in a meaningful, enjoyable way.  | On the badges view |
 |11| How many times do users start and complete the Mood/Personality Quiz?| Type 3 | This question measures real engagement with the Mood/Personality Quiz feature. By comparing how often users start and successfully complete the quiz, the team can determine if the feature is valuable and easy to use, or if it needs changes (shorter flow, better UI, different placement) or even deprecation. The insights support decisions about updating, promoting, or replacing this feature.|Analytics Dashboard.|
-|12| Which are the top 3 most liked event categories shown in the News section? | Type 4 | x |Analytics Dashboard|
+|12| Which are the top 3 most liked event categories shown in the News section? | Type 4 | Because news are meant to be rotated very often, knowing the most liked event categories can help managers and event creators know what is most likely to be well received by users in the app. |Analytics Dashboard|
 
 
 
