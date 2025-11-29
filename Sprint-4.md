@@ -946,6 +946,11 @@ The app uses Future with Handler and Async–Await to manage key asynchronous ta
 Additionally, the app uses Isolate to calculate the result obtained on the quiz and to update the data of the badges. By running these tasks independently using Flutter’s compute() function, the app can fetch data, process information, and store new results efficiently without affecting responsiveness. Once the isolate completes its work, the updated recommendations are sent back to the main thread to refresh the UI seamlessly.
 
 # <a id="7"></a> 4.b & 7.d Local Storage Strategy for Sprint 4
+## Swift
+In this sprint we reused the same three local-storage strategies to balance performance, offline support, and data complexity: SQLite, Realm, and UserDefaults. SQLite is still our backbone for big, structured datasets that need filtering, sorting, and efficient queries. We persist these larger collections locally so the app can load fast, work reliably with hundreds of records, and remain responsive even when the user is offline or the network is slow.
+
+For smaller pieces of information, we rely on Realm and UserDefaults. Realm is used for complex, interrelated objects that change frequently, taking advantage of its object relationships and live updates without extra synchronization code. UserDefaults is reserved for tiny, user-scoped values (flags, timestamps, preferences) that need instant access and are easy to store and retrieve. Together, these three layers let us store just the right data in the right place, keeping the app lightweight, reactive, and ready for future recommendations and analytics.
+
 ## Flutter
 For the Flutter application, the main strategy implemented for local storage is the use of a local database (SQLite3) to save the questions used on the quiz, the badges, and detailed information about each news. This ensures that users can still access important content even when offline, maintaining a smooth and consistent experience. 
 
