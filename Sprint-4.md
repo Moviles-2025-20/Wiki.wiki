@@ -460,7 +460,20 @@ The `UserEventNetworkService.isTimeInRange` method is called during the synchron
 
 If future requirements introduce concurrent access patterns, the implementation would need to be modified to either use thread-local formatters, create formatters on-demand within synchronized blocks, or use the newer `ISO8601DateFormatter` and `DateFormatter` with appropriate thread-safety measures.
 
-### Testing Scenario description
+### Testing Scenario description (User Events Formatter & Storage Reuse)
+
+This scenario simulates a student who frequently checks the **Events for Your Free Time** feature to see which activities fit into their schedule. Each time the student opens the **User Events** screen, the app loads the user’s events and free time slots, filters them using `UserEventNetworkService` (calling `isTimeInRange` many times inside nested loops), and reads or writes data through `UserEventStorageService`. Before the micro-optimization, every filtering and storage operation created new `DateFormatter`, `JSONEncoder`, and `JSONDecoder` instances, multiplying CPU work and memory allocations whenever the student refreshed or revisited the screen. After the optimization, these expensive objects are created once as lazy properties and reused across calls. From the student’s perspective, the flow is unchanged—they just open the events for their free time—but internally the app performs far fewer formatter and encoder/decoder allocations during repeated use.
+
+### Scenario Execution
+
+1. Open the app.  
+2. Navigate from the home view to the **User Events / Events for Your Free Time** screen.  
+3. Stay on the User Events screen for approximately **2 seconds** (allowing the view to fully load, filter events, and perform any storage reads/writes).  
+4. Navigate back to the previous screen (leave the User Events screen).  
+5. Immediately navigate again to the **User Events / Events for Your Free Time** screen.  
+6. Repeat steps **3–5** until the User Events screen has been entered a total of **10 times** in the same session.  
+
+This repeated entry/exit pattern stresses the event-filtering logic (where `isTimeInRange` is called inside nested loops) and the storage methods (`saveUserEventsToStorage`, `loadUserEventsFromStorage`, `debugStorage`), making it possible to compare performance and resource usage **before vs. after** the formatter/encoder reuse micro-optimization while keeping the user-facing behavior identical.
 
 #### Before Micro-optimization
 
