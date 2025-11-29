@@ -959,8 +959,13 @@ Additionally, we use local JSON files to store the specific user-badges data tha
 Finally, we implemented the SharedPreferences strategy to store essential user preferences, such as the number of badges the user has unlocked and the category of the result of the last quiz. These elements enhance personalization and ensure a consistent experience across sessions, even without internet access. 
 
 # <a id="8"></a> 4.c & 7.f Caching Strategy for Sprint 4
-## Flutter
 
+## Swift
+In this sprint we kept the same multi-layered caching architecture and focused on applying it consistently across the new features. We continue to rely on Firebase/Firestore’s built-in offline persistence for fast, reliable syncing of remote data, letting the SDK handle transparent caching, conflict resolution, and background refresh. On top of that, we complement it with our own in-memory caches (NSCache and lightweight dictionaries) so the most frequently accessed data can be served instantly without hitting the network or disk.
+
+NSCache is tuned per use case by adjusting size limits, expiration windows, and maximum item counts depending on each feature’s data volatility and memory footprint. More static or reusable assets (like images, precomputed results, or quiz configuration) are allowed to live longer in cache, while highly dynamic data is given shorter TTLs to stay fresh. Together, Firebase’s built-in cache and our configurable NSCache layer let us trade off freshness vs. speed feature-by-feature, reducing unnecessary calls while keeping the UI responsive and data consistent.
+
+## Flutter
 For this sprint, the caching strategy focuses on separating lightweight data from heavy media content. An LRU cache is used to store the news metadata, specifically the news name, description, and ranking. This allows the app to quickly display information without repeatedly querying the network or local database. In contrast, Flutter’s default image cache is used to handle the news images, relying on the framework’s built-in optimization for image loading and memory management.
 
 For user badges, an LRU cache with a one-hour expiration is implemented to store the user’s badge data that is frequently accessed by the UI. When a full or updated list of badges is required, the application relies on Firebase’s cache, ensuring that badge information is retrieved efficiently while remaining up to date.
